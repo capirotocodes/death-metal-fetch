@@ -2,8 +2,124 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3dats5dgceg",
-  "updatedAt": "2026-11-28T13:40:54.137Z",
+  "updatedAt": "2026-11-28T21:25:00.470Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96307",
+      "text": "Apotemnophilia - Demo 2026\nBands: Apotemnophilia | Genres: Death Metal, Hardcore | Countries: DE",
+      "artist": "Apotemnophilia",
+      "title": "Demo 2026",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96307",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T19:56:32.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/rjeY9w_zVqd.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1321,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96306",
+      "text": "Vulture - Test Of Fire (2005)\nBands: Vulture | Genres: Death Metal | Countries: BR",
+      "artist": "Vulture",
+      "title": "Test Of Fire (2005)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96306",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T19:43:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/6gDLw-Bnomj.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1320,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96305",
+      "text": "Vulture - Abandoned Haunt Of Cosmic Hate (2015)\nBands: Vulture | Genres: Death Metal | Countries: BR",
+      "artist": "Vulture",
+      "title": "Abandoned Haunt Of Cosmic Hate (2015)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96305",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T19:29:52.000Z",
+      "notified": false,
+      "coverUrl": "covers/z_pYoKYXN99.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1319,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96302",
+      "text": "Bastard Of Bethlehem - Such Is Life (2026)\nBands: Bastard Of Bethlehem | Genres: Death Metal | Countries: US",
+      "artist": "Bastard Of Bethlehem",
+      "title": "Such Is Life (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96302",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T16:46:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/NJkvvoPNwPo.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1318,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96303",
+      "text": "Mausolent - Morbid Incarnation (2026)\nBands: Mausolent | Genres: Death Metal, Old School Death Metal | Countries: CR",
+      "artist": "Mausolent",
+      "title": "Morbid Incarnation (2026)",
+      "genres": [
+        "Death Metal",
+        "Old School Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96303",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T16:45:32.000Z",
+      "notified": false,
+      "coverUrl": "covers/beLYYpbyAVO.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1317,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96301",
+      "text": "Ludra - Preludrium [EP] (2022)\nBands: Ludra | Genres: Grindcore | Countries: CZ",
+      "artist": "Ludra",
+      "title": "Preludrium [EP] (2022)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96301",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-28T13:48:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/kw6Yz-PMdzX.webp",
+      "createdAt": "2026-11-28T21:25:00.470Z",
+      "source": "deathgrind",
+      "id": 1316,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96300",
       "text": "Imperial Triumphant - Live At Olympia [Live] (2026)\nBands: Imperial Triumphant | Genres: Blackened Death Metal | Countries: US",
@@ -17,7 +133,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-11-28T11:57:00.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/JldoA8OMwwn.webp",
+      "coverUrl": "covers/JldoA8OMwwn.webp",
       "createdAt": "2026-11-28T13:40:54.137Z",
       "source": "deathgrind",
       "id": 1315,
