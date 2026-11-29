@@ -2,8 +2,183 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3gvmq5bakrh",
-  "updatedAt": "2026-11-29T11:02:38.047Z",
+  "updatedAt": "2026-11-29T19:18:28.994Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96311",
+      "text": "Architect of Suffering - Rough Demo 2008 [Demo] (2008)\nBands: Architect of Suffering | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Architect of Suffering",
+      "title": "Rough Demo 2008 [Demo] (2008)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96311",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T18:56:37.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/n698nXAxqRv.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1337,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96318",
+      "text": "Tumor - Martírio [EP] (2026)\nBands: Tumor | Genres: Grindcore, Crust, Goregrind | Countries: BR",
+      "artist": "Tumor",
+      "title": "Martírio [EP] (2026)",
+      "genres": [
+        "Grindcore",
+        "Crust",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96318",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T18:00:44.000Z",
+      "notified": false,
+      "coverUrl": "covers/aNKEd-KVWQ6.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1336,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96317",
+      "text": "Angel&apos;s Sperm - One Cortex To Rule Them All [EP] (2026)\nBands: Angel&apos;s Sperm | Genres: Blackened Death Metal | Countries: FR",
+      "artist": "Angel&apos;s Sperm",
+      "title": "One Cortex To Rule Them All [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96317",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T17:30:15.000Z",
+      "notified": false,
+      "coverUrl": "covers/YxyvEOWj_Xb.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1335,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96316",
+      "text": "Spectral Despair - Break The Cycle (2026)\nBands: Spectral Despair | Genres: Death Metal | Countries: HU",
+      "artist": "Spectral Despair",
+      "title": "Break The Cycle (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96316",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T16:04:25.000Z",
+      "notified": false,
+      "coverUrl": "covers/eDO_pGOJoGA.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1334,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96308",
+      "text": "Tainted DickMen - Tornado Thrashing Bomber (2016)\nBands: Tainted DickMen | Genres: Thrash Metal, Grindcore | Countries: JP",
+      "artist": "Tainted DickMen",
+      "title": "Tornado Thrashing Bomber (2016)",
+      "genres": [
+        "Thrash Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96308",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T15:22:06.000Z",
+      "notified": false,
+      "coverUrl": "covers/o7aY6XdeJl7.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1333,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96315",
+      "text": "Vephar - Pilgrimage To CzĘStochowa [Live] (2023)\nBands: Vephar | Genres: Death Metal | Countries: PL",
+      "artist": "Vephar",
+      "title": "Pilgrimage To CzĘStochowa [Live] (2023)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96315",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T11:43:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/vZlkZZBRpGX.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1332,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96314",
+      "text": "Vephar - Mental Flesh Decay [EP] (2026)\nBands: Vephar | Genres: Death Metal | Countries: PL",
+      "artist": "Vephar",
+      "title": "Mental Flesh Decay [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96314",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T11:32:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/z_poqyxWwKy.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1331,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96312",
+      "text": "Anéantix - Domination D&apos;une Terre Condamnée (2026)\nBands: Anéantix | Genres: Death Metal, Crust | Countries: CA",
+      "artist": "Anéantix",
+      "title": "Domination D&apos;une Terre Condamnée (2026)",
+      "genres": [
+        "Death Metal",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96312",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T11:22:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/aNKEjEOj7LA.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1330,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96313",
+      "text": "Macabre Demise - Smile While You Rot [EP] (2026)\nBands: Macabre Demise | Genres: Brutal Death Metal | Countries: DE",
+      "artist": "Macabre Demise",
+      "title": "Smile While You Rot [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96313",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T11:18:38.000Z",
+      "notified": false,
+      "coverUrl": "covers/beLGOGog-na.webp",
+      "createdAt": "2026-11-29T19:18:28.994Z",
+      "source": "deathgrind",
+      "id": 1329,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3guc7jwhcrh",
       "text": "👑MOUNTAIN KINGS3⃣7⃣4⃣👑\n\nSINISTER - Cross The Styx 🇳🇱 (1992)\n\nOne of the darkest pillars of Dutch Death Metal, Cross the Styx unleashed a barrage of brutality, menace, and unholy intensity. A savage classic that helped put the Dutch scene on the extreme metal map. #MK374👑",
@@ -53,7 +228,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-11-29T07:28:05.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/dwNYJaZQgke.webp",
+      "coverUrl": "covers/dwNYJaZQgke.webp",
       "createdAt": "2026-11-29T11:02:38.047Z",
       "source": "deathgrind",
       "id": 1328,
