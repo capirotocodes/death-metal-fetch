@@ -1,9 +1,28 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3gvmq5bakrh",
-  "updatedAt": "2026-11-29T19:18:28.994Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3hzjgulpsrh",
+  "updatedAt": "2026-11-30T01:32:48.061Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96319",
+      "text": "Slaminem - The Slam Shady LP (2026)\nBands: Slaminem | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Slaminem",
+      "title": "The Slam Shady LP (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96319",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-29T20:41:22.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/7zEyPY9kq86.webp",
+      "createdAt": "2026-11-30T01:32:48.061Z",
+      "source": "deathgrind",
+      "id": 1338,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96311",
       "text": "Architect of Suffering - Rough Demo 2008 [Demo] (2008)\nBands: Architect of Suffering | Genres: Brutal Death Metal | Countries: US",
@@ -17,7 +36,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-11-29T18:56:37.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/n698nXAxqRv.webp",
+      "coverUrl": "covers/n698nXAxqRv.webp",
       "createdAt": "2026-11-29T19:18:28.994Z",
       "source": "deathgrind",
       "id": 1337,
