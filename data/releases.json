@@ -1,9 +1,260 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3hzjgulpsrh",
-  "updatedAt": "2026-11-30T10:39:39.548Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3kkaulwhcey",
+  "updatedAt": "2026-11-30T23:44:49.545Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96336",
+      "text": "Gore Carnage - Stormbound Butchery (2026)\nBands: Gore Carnage | Genres: Death Metal | Countries: UA",
+      "artist": "Gore Carnage",
+      "title": "Stormbound Butchery (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96336",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T23:34:00.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/z_poRjP8_jl.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1352,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96335",
+      "text": "Nekrocake - Hombre torso (2026)\nBands: Nekrocake | Genres: Death Metal | Countries: ES",
+      "artist": "Nekrocake",
+      "title": "Hombre torso (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96335",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T23:19:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/qgdbNaeGx8n.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1351,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96334",
+      "text": "Nekrocake - Sucio humano (2020)\nBands: Nekrocake | Genres: Death Metal | Countries: ES",
+      "artist": "Nekrocake",
+      "title": "Sucio humano (2020)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96334",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T23:17:20.000Z",
+      "notified": false,
+      "coverUrl": "covers/8ZGzQRBGvd-.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1350,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96331",
+      "text": "Cremation - Welcome [Demo] (1992)\nBands: Cremation | Genres: Death Metal | Countries: CA",
+      "artist": "Cremation",
+      "title": "Welcome [Demo] (1992)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96331",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T20:19:36.000Z",
+      "notified": false,
+      "coverUrl": "covers/O9lgLexdPBW.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1349,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96330",
+      "text": "Bred For Slaughter - Kill For Satan [EP] (2024)\nBands: Bred For Slaughter | Genres: Deathgrind | Countries: US",
+      "artist": "Bred For Slaughter",
+      "title": "Kill For Satan [EP] (2024)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96330",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T18:46:18.000Z",
+      "notified": false,
+      "coverUrl": "covers/WBwqRdoWGKg.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1348,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96329",
+      "text": "Suppuration - Bloodthirsty And Putrid Rituals (2026)\nBands: Suppuration | Genres: Brutal Death Metal | Countries: CO",
+      "artist": "Suppuration",
+      "title": "Bloodthirsty And Putrid Rituals (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96329",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T18:11:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/dwNK7O-Jekn.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1347,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96327",
+      "text": "3XA - Mucopurulent Epysiliamsa [Compilation] (2015)\nBands: 3XA | Genres: Goregrind, Noise | Countries: US",
+      "artist": "3XA",
+      "title": "Mucopurulent Epysiliamsa [Compilation] (2015)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96327",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T17:53:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/O9lgvrmNZ6g.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1346,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96328",
+      "text": "Sabbatory - Endless Asphyxiating Gloom [Reissue] (2014)\nBands: Sabbatory | Genres: Death Metal | Countries: CA",
+      "artist": "Sabbatory",
+      "title": "Endless Asphyxiating Gloom [Reissue] (2014)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96328",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T17:52:11.000Z",
+      "notified": false,
+      "coverUrl": "covers/o7a9mwbwqrP.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1345,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96325",
+      "text": "Pyre - Human Hecatomb [Reissue] (2018)\nBands: Pyre | Genres: Death Metal | Countries: RU",
+      "artist": "Pyre",
+      "title": "Human Hecatomb [Reissue] (2018)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96325",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T16:18:09.000Z",
+      "notified": false,
+      "coverUrl": "covers/6gDxjrnRkEa.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1344,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96322",
+      "text": "Necroripper - The Premonitions About His Final Hour [Demo] (2010)\nBands: Necroripper | Genres: Death Metal, Thrash Metal | Countries: CL",
+      "artist": "Necroripper",
+      "title": "The Premonitions About His Final Hour [Demo] (2010)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96322",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T13:45:17.000Z",
+      "notified": false,
+      "coverUrl": "covers/rjedVreEmwL.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1343,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96321",
+      "text": "Necroripper - Necrometal [Demo] (2008)\nBands: Necroripper | Genres: Death Metal, Thrash Metal | Countries: CL",
+      "artist": "Necroripper",
+      "title": "Necrometal [Demo] (2008)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96321",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T13:45:05.000Z",
+      "notified": false,
+      "coverUrl": "covers/8ZGzKPmq8N-.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1342,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96320",
+      "text": "Yirat - Violência [EP] (2026)\nBands: Yirat | Genres: Deathgrind, Goregrind | Countries: BR",
+      "artist": "Yirat",
+      "title": "Violência [EP] (2026)",
+      "genres": [
+        "Deathgrind",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96320",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T13:44:48.000Z",
+      "notified": false,
+      "coverUrl": "covers/z_pobW8Aqnl.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1341,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96324",
+      "text": "Anathame - No Peace Amongst The Stars [EP] (2026)\nBands: Anathame | Genres: Death Metal | Countries: AU",
+      "artist": "Anathame",
+      "title": "No Peace Amongst The Stars [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96324",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-11-30T12:36:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/YxyvPDjMROb.webp",
+      "createdAt": "2026-11-30T23:44:49.545Z",
+      "source": "deathgrind",
+      "id": 1340,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96323",
       "text": "Gouted Corpse - Grave Failure [EP] (2026)\nBands: Gouted Corpse | Genres: Death Metal | Countries: US",
@@ -17,7 +268,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-11-30T07:38:03.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/7zEyDX_-Day.webp",
+      "coverUrl": "covers/7zEyDX_-Day.webp",
       "createdAt": "2026-11-30T10:39:39.548Z",
       "source": "deathgrind",
       "id": 1339,
