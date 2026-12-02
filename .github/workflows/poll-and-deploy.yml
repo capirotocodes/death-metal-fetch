@@ -35,12 +35,11 @@ jobs:
 
       - run: npm ci
 
+      # WhatsApp alerts are off: CALLMEBOT_PHONE / CALLMEBOT_APIKEY are not passed,
+      # so the poll dry-runs alerts instead of failing on CallMeBot's quota.
       - name: Poll Bluesky
         id: poll
         continue-on-error: true
-        env:
-          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
-          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: npm run poll
 
       - name: Commit archive (or keep-alive)
@@ -81,7 +80,7 @@ jobs:
       - name: Build site
         if: steps.live.outputs.stale == 'true' || github.event_name == 'workflow_dispatch'
         env:
-          NEXT_PUBLIC_ALERTS_ENABLED: ${{ secrets.CALLMEBOT_PHONE != '' && secrets.CALLMEBOT_APIKEY != '' && '1' || '0' }}
+          NEXT_PUBLIC_ALERTS_ENABLED: "0"
         run: |
           npm run build
           npm run check:basepath
