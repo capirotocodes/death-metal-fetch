@@ -2,8 +2,85 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3sqyjzw7t2f",
-  "updatedAt": "2026-12-04T08:25:31.509Z",
+  "updatedAt": "2026-12-04T17:19:19.670Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96383",
+      "text": "Strychnos / Lie In Ruins - Paralyzing Visions/Theodicy Of The Seven Mile Scythe [Split] (2026)\nBands: Strychnos, Lie In Ruins | Genres: Blackened Death Metal, Death Metal | Countries: DK, FI",
+      "artist": "Strychnos / Lie In Ruins",
+      "title": "Paralyzing Visions/Theodicy Of The Seven Mile Scythe [Split] (2026)",
+      "genres": [
+        "Blackened Death Metal",
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96383",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-04T16:14:50.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/eDOJNY9Wd9Q.webp",
+      "createdAt": "2026-12-04T17:19:19.670Z",
+      "source": "deathgrind",
+      "id": 1437,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96382",
+      "text": "Corpse Cleanup - Third Serve [EP] (2026)\nBands: Corpse Cleanup | Genres: Slamming Brutal Death Metal | Countries: AU",
+      "artist": "Corpse Cleanup",
+      "title": "Third Serve [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96382",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-04T15:31:39.000Z",
+      "notified": false,
+      "coverUrl": "covers/beLDrm9obyv.webp",
+      "createdAt": "2026-12-04T17:19:19.670Z",
+      "source": "deathgrind",
+      "id": 1436,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96381",
+      "text": "Cemetery Rot - Decomposing Bodies Upon The Altar Of Sacrifice (2026)\nBands: Cemetery Rot | Genres: Death Metal | Countries: US",
+      "artist": "Cemetery Rot",
+      "title": "Decomposing Bodies Upon The Altar Of Sacrifice (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96381",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-04T15:08:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/QNng6M8n6e9.webp",
+      "createdAt": "2026-12-04T17:19:19.670Z",
+      "source": "deathgrind",
+      "id": 1435,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96380",
+      "text": "Putrid Rotting Pit - Days of Our Rotting Lives (2026)\nBands: Putrid Rotting Pit | Genres: Deathgrind | Countries: US",
+      "artist": "Putrid Rotting Pit",
+      "title": "Days of Our Rotting Lives (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96380",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-04T12:27:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/qgd8oaw_qkE.webp",
+      "createdAt": "2026-12-04T17:19:19.670Z",
+      "source": "deathgrind",
+      "id": 1434,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96376",
       "text": "Casket Sealed Shut - The Strength Of Death [EP] (2026)\nBands: Casket Sealed Shut | Genres: Death Metal, Crust | Countries: US",
@@ -18,7 +95,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-04T06:58:24.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/z_plrwaPxEO.webp",
+      "coverUrl": "covers/z_plrwaPxEO.webp",
       "createdAt": "2026-12-04T08:25:31.509Z",
       "source": "deathgrind",
       "id": 1433,
