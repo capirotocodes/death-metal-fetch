@@ -1,9 +1,66 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3vdjbdctsqf",
-  "updatedAt": "2026-12-05T16:57:15.967Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3xeop34ecja",
+  "updatedAt": "2026-12-05T23:02:11.008Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/95490",
+      "text": "Vorus - Of Visions Conjured (2026)\nBands: Vorus | Genres: Death Metal | Countries: RO",
+      "artist": "Vorus",
+      "title": "Of Visions Conjured (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/95490",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-05T20:36:48.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/rjeLo8MzxGg.webp",
+      "createdAt": "2026-12-05T23:02:11.008Z",
+      "source": "deathgrind",
+      "id": 1474,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96399",
+      "text": "Ingrowing - Disbalance (2026)\nBands: Ingrowing | Genres: Deathgrind | Countries: CZ",
+      "artist": "Ingrowing",
+      "title": "Disbalance (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96399",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-05T20:35:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/GQ9RB98njyw.webp",
+      "createdAt": "2026-12-05T23:02:11.008Z",
+      "source": "deathgrind",
+      "id": 1473,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96397",
+      "text": "Kitty Kitty Meow Meow - Mauled And Left To Rot [EP] (2026)\nBands: Kitty Kitty Meow Meow | Genres: Goregrind | Countries: US",
+      "artist": "Kitty Kitty Meow Meow",
+      "title": "Mauled And Left To Rot [EP] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96397",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-05T17:14:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/ZJzrX8Mm7WD.webp",
+      "createdAt": "2026-12-05T23:02:11.008Z",
+      "source": "deathgrind",
+      "id": 1472,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96396",
       "text": "Tu Carne / Mixomatosis / Voice Of Hate - 3 Way Split CD [Split] (2005)\nBands: Tu Carne, Mixomatosis, Voice Of Hate | Genres: Death Metal, Goregrind, Grindcore | Countries: ES",
@@ -19,7 +76,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-05T11:22:01.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/_KGz7VGqqDx.webp",
+      "coverUrl": "covers/_KGz7VGqqDx.webp",
       "createdAt": "2026-12-05T16:57:15.967Z",
       "source": "deathgrind",
       "id": 1471,
