@@ -1,9 +1,354 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3xli5fwasja",
-  "updatedAt": "2026-12-06T03:59:18.261Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3ymnnje2cra",
+  "updatedAt": "2026-12-06T13:15:49.947Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96404",
+      "text": "Cordyceptomy - B.B.C [Single] (2026)\nBands: Cordyceptomy | Genres: Slamming Brutal Deathcore | Countries: AR",
+      "artist": "Cordyceptomy",
+      "title": "B.B.C [Single] (2026)",
+      "genres": [
+        "Slamming Brutal Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96404",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T13:03:51.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/beLDnYWMqZZ.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1492,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96416",
+      "text": "Antropofagore - Defleshed And Eaten [Demo] (2026)\nBands: Antropofagore | Genres: Goregrind | Countries: GB",
+      "artist": "Antropofagore",
+      "title": "Defleshed And Eaten [Demo] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96416",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T13:00:40.000Z",
+      "notified": false,
+      "coverUrl": "covers/vZler9yWgkZ.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1491,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96415",
+      "text": "Psudoku / Parlamentarisk Sodomi - Report From The 10th Dimension / Demo 2018 [Split] (2019)\nBands: Psudoku, Parlamentarisk Sodomi | Genres: Grindcore | Countries: NO",
+      "artist": "Psudoku / Parlamentarisk Sodomi",
+      "title": "Report From The 10th Dimension / Demo 2018 [Split] (2019)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96415",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T12:40:05.000Z",
+      "notified": false,
+      "coverUrl": "covers/jjWOEQEgw7v.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1490,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96414",
+      "text": "Mephobia - Tides Of Decadence [EP] (2026)\nBands: Mephobia | Genres: Death Metal, Deathcore | Countries: AT",
+      "artist": "Mephobia",
+      "title": "Tides Of Decadence [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96414",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T11:28:26.000Z",
+      "notified": false,
+      "coverUrl": "covers/eDOJyRePLAR.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1489,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96413",
+      "text": "Mephobia - Reign Of The Degenerates (2021)\nBands: Mephobia | Genres: Death Metal, Thrash Metal, Deathcore | Countries: AT",
+      "artist": "Mephobia",
+      "title": "Reign Of The Degenerates (2021)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal",
+        "Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96413",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T11:25:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/Dw6OKbp8WZK.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1488,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96406",
+      "text": "Excremental Slut Orgy - Gross Genital Defragmentation (2016)\nBands: Excremental Slut Orgy | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Excremental Slut Orgy",
+      "title": "Gross Genital Defragmentation (2016)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96406",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:34:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/RKojlgPJY_y.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1487,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96411",
+      "text": "Left to Starve - Vapaj Za Mogućim (2023)\nBands: Left to Starve | Genres: Doom Metal, Sludge | Countries: HR",
+      "artist": "Left to Starve",
+      "title": "Vapaj Za Mogućim (2023)",
+      "genres": [
+        "Doom Metal",
+        "Sludge"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96411",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:33:07.000Z",
+      "notified": false,
+      "coverUrl": "covers/Jld7vmjkXNa.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1486,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96410",
+      "text": "Left to Starve - Nikada Se Nisam Bojao Zmija (2019)\nBands: Left to Starve | Genres: Doom Metal, Sludge | Countries: HR",
+      "artist": "Left to Starve",
+      "title": "Nikada Se Nisam Bojao Zmija (2019)",
+      "genres": [
+        "Doom Metal",
+        "Sludge"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96410",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:32:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/6gDwWaQVJb-.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1485,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96403",
+      "text": "Banzai / Miserable Fuck - Split EP [EP] (2026)\nBands: Banzai, Miserable Fuck | Genres: Grindcore, Goregrind | Countries: CA",
+      "artist": "Banzai / Miserable Fuck",
+      "title": "Split EP [EP] (2026)",
+      "genres": [
+        "Grindcore",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96403",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:31:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/lG_QAylNMNN.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1484,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96402",
+      "text": "Parlamentarisk Sodomi - Regnskog, Fred Og Vegetarmat [EP] (2009)\nBands: Parlamentarisk Sodomi | Genres: Grindcore | Countries: NO",
+      "artist": "Parlamentarisk Sodomi",
+      "title": "Regnskog, Fred Og Vegetarmat [EP] (2009)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96402",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:31:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/mm8RBkONL7J.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1483,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96401",
+      "text": "Parlamentarisk Sodomi - Har Du Sagt \"A\" Får Du Si \"Nal\" [Compilation] (2026)\nBands: Parlamentarisk Sodomi | Genres: Grindcore | Countries: NO",
+      "artist": "Parlamentarisk Sodomi",
+      "title": "Har Du Sagt \"A\" Får Du Si \"Nal\" [Compilation] (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96401",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:31:14.000Z",
+      "notified": false,
+      "coverUrl": "covers/-xqk-vrN_W_.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1482,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96400",
+      "text": "Dismembered - Demo &apos;26 [Demo] (2026)\nBands: Dismembered | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Dismembered",
+      "title": "Demo &apos;26 [Demo] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96400",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T10:30:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/pxb7ZNj-Mde.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1481,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3ymd2mhw2ra",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nEXISTHOR - Ars Moriendi 🇵🇱⚛️\n\nDebut album from Lublin, Polish Brutal Death Metal outfit⚛️\n\nBC➡️existhor.bandcamp.com/album/ars-mo...⚛️\n\n#Existhor #ArsMoriendi #BrutalDeathMetal #DDDDec6 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3ymd2mhw2ra",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T10:28:30.256Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreic4woutmetucxjn633rhsm6fvbs4lz46ilars4et3gn33hkydkh4i",
+      "createdAt": "2026-12-06T13:15:49.511Z",
+      "id": 1478,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3ym53j6hkra",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️February 6th, 2027⬅️\n\nBEYOND THE DARK - Circe's Last Will 🇮🇹💢\n\nDebut album from Rome, Italian Melodic Death/Black Metal outfit💢\n\nBC➡️fetznerdeathrecords.bandcamp.com/album/beyond...💢\n\n#BeyondTheDark #CircesLastWill #AlexFetzner #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3ym53j6hkra",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T10:25:09.870Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibi52fqwhfjagafz7vicafwb62dwq3kjrbga6htwfayogqwvqgfhi",
+      "createdAt": "2026-12-06T13:15:49.511Z",
+      "id": 1477,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3yl32lfz2ra",
+      "text": "👑MOUNTAIN KINGS3⃣7⃣7⃣👑\n\nAMORPHIS - The Karelian Isthmus 🇫🇮 (1992)\n\nTKI captured Amorphis in their early Death Metal form, combining crushing riffs, cavernous vocals and dark atmosphere. Less progressive than later releases but an essential chapter in their evolution. #MK377👑",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": false,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3yl32lfz2ra",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T10:06:08.044Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibg4myi6oa5olyhxybrkuvzz4u5mwlgr2nsicd7by7ky2cgkny7wm",
+      "createdAt": "2026-12-06T13:15:49.511Z",
+      "id": 1476,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3yjqiw2e2ra",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nTOWER (PL) - Zbiór EP 🇵🇱⚛️\n\n4 Track EP from Warmia-Masuria, Polish Gothic/Death Metal outfit⚛️\n\nBC➡️towerpl.bandcamp.com/album/zbi-r⚛️\n\n#Tower #Zbior #GothicMetal #DeathMetal #GothicDeathMetal #DDDDec6 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3yjqiw2e2ra",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T09:42:20.232Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiacph7ewbhvfvy6ts6sorhkiflyqobjmomaz4mglzlwsnjlyfdig4",
+      "createdAt": "2026-12-06T13:15:49.511Z",
+      "id": 1475,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96409",
+      "text": "Antropofagore - Left To Drip Through The Floor [Demo] (2026)\nBands: Antropofagore | Genres: Goregrind | Countries: GB",
+      "artist": "Antropofagore",
+      "title": "Left To Drip Through The Floor [Demo] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96409",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T09:41:13.000Z",
+      "notified": false,
+      "coverUrl": "covers/VWvnLNxdJdd.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1480,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96408",
+      "text": "Elevated Intestines - Carnivorous Orgasmic Psychosis (2026)\nBands: Elevated Intestines | Genres: Blasting Brutal Death Metal | Countries: US",
+      "artist": "Elevated Intestines",
+      "title": "Carnivorous Orgasmic Psychosis (2026)",
+      "genres": [
+        "Blasting Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96408",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T07:48:14.000Z",
+      "notified": false,
+      "coverUrl": "covers/vZlelRdNkgZ.webp",
+      "createdAt": "2026-12-06T13:15:49.947Z",
+      "source": "deathgrind",
+      "id": 1479,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/95490",
       "text": "Vorus - Of Visions Conjured (2026)\nBands: Vorus | Genres: Death Metal | Countries: RO",
@@ -17,7 +362,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-05T20:36:48.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/rjeLo8MzxGg.webp",
+      "coverUrl": "covers/rjeLo8MzxGg.webp",
       "createdAt": "2026-12-05T23:02:11.008Z",
       "source": "deathgrind",
       "id": 1474,
