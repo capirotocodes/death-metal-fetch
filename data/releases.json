@@ -1,9 +1,101 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3ymnnje2cra",
-  "updatedAt": "2026-12-06T21:23:19.501Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3zv62oolsr4",
+  "updatedAt": "2026-12-07T02:48:32.581Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96423",
+      "text": "Doomscroller - Shrouded In Darkness (2026)\nBands: Doomscroller | Genres: Old School Death Metal | Countries: DE",
+      "artist": "Doomscroller",
+      "title": "Shrouded In Darkness (2026)",
+      "genres": [
+        "Old School Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96423",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T00:58:22.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/WBwwAa7bEEL.webp",
+      "createdAt": "2026-12-07T02:48:32.581Z",
+      "source": "deathgrind",
+      "id": 1502,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96422",
+      "text": "Galactomyces / Infanticide - Ingestion of the Innocent Flesh [Split] (2026)\nBands: Galactomyces, Infanticide | Genres: Slamming Brutal Death Metal | Countries: RU",
+      "artist": "Galactomyces / Infanticide",
+      "title": "Ingestion of the Innocent Flesh [Split] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96422",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-06T23:58:09.000Z",
+      "notified": false,
+      "coverUrl": "covers/kw66OkekgGd.webp",
+      "createdAt": "2026-12-07T02:48:32.581Z",
+      "source": "deathgrind",
+      "id": 1501,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3zv62oolsr4",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️February 26th, 2027⬅️\n\nGUDERRHA - Caverns Of The Undying 🇮🇹💢\n\nDebut album from Catanzaro, Italian Death Metal outfit💢\n\nBC➡️greatdanerecords.bandcamp.com/album/cavern...💢\n\n#Guderrha #CavernsOfTheUndying #DeathMetal #Greatdanerecs #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3zv62oolsr4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T22:39:25.971Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiadx7gbjvwyo6ebbwqcbg32pdxurt4vanu4whog23pyxq4ga35awi",
+      "createdAt": "2026-12-07T02:48:32.200Z",
+      "id": 1500,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3ztsqi7vcr4",
+      "text": "👑MOUNTAIN KINGS3⃣8⃣3⃣👑\n\nVED BUENS ENDE - Written in Waters 🇳🇴 (1995)\n\nWIW shattered Black Metal conventions with dissonant riffs, eerie clean vocals and wildly unconventional songwriting. A challenging but visionary album that helped shape Avant-Garde Black Metal. #MK383👑",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3ztsqi7vcr4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T22:15:12.433Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiba2nyut3zoewqlhot6joxdpmnacmfuytis6yhi3oqpfjuwqypj5q",
+      "createdAt": "2026-12-07T02:48:32.200Z",
+      "id": 1499,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3zt4luitsr4",
+      "text": "👑MOUNTAIN KINGS3⃣8⃣2⃣👑\n\nCANNIBAL CORPSE - Tomb of the Mutilated 🇺🇸 (1992)\n\nTOTM refined C.C's signature blend of crushing riffs, relentless grooves and guttural brutality. Controversial and influential in equal measure, it's one of Death Metal's most iconic releases.#MK382👑",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": false,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n3zt4luitsr4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-06T22:02:49.395Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiffydv4f4hxjn726236yryq4bbrdozucjqs554hnydiweymuh3bty",
+      "createdAt": "2026-12-07T02:48:32.200Z",
+      "id": 1498,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96421",
       "text": "Flesh Feast - Feast Eternal: The Complete Slaughter [Compilation] (2026)\nBands: Flesh Feast | Genres: Brutal Death Metal | Countries: CA",
@@ -17,7 +109,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-06T21:01:41.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/dwNNwgnR9VO.webp",
+      "coverUrl": "covers/dwNNwgnR9VO.webp",
       "createdAt": "2026-12-06T21:23:19.501Z",
       "source": "deathgrind",
       "id": 1497,
