@@ -1,9 +1,85 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n3zv62oolsr4",
-  "updatedAt": "2026-12-07T02:48:32.581Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n437r2vdo2li",
+  "updatedAt": "2026-12-07T12:58:28.230Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96426",
+      "text": "Necrotized - Machine Politics [EP] (2025)\nBands: Necrotized | Genres: Death Metal, Crust | Countries: GB",
+      "artist": "Necrotized",
+      "title": "Machine Politics [EP] (2025)",
+      "genres": [
+        "Death Metal",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96426",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T11:58:02.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/Jldd8-OAdqP.webp",
+      "createdAt": "2026-12-07T12:58:28.230Z",
+      "source": "deathgrind",
+      "id": 1506,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96425",
+      "text": "Zarathoss - Alignment Of Chaos (2026)\nBands: Zarathoss | Genres: Death Metal | Countries: RO",
+      "artist": "Zarathoss",
+      "title": "Alignment Of Chaos (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96425",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T09:47:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/z_pp8rwagZ_.webp",
+      "createdAt": "2026-12-07T12:58:28.230Z",
+      "source": "deathgrind",
+      "id": 1505,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96424",
+      "text": "Carnivorous - Cisma Transdimensional [EP] (2026)\nBands: Carnivorous | Genres: Slamming Brutal Death Metal | Countries: PE",
+      "artist": "Carnivorous",
+      "title": "Cisma Transdimensional [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96424",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T09:45:47.000Z",
+      "notified": false,
+      "coverUrl": "covers/eDOOGoQ7geL.webp",
+      "createdAt": "2026-12-07T12:58:28.230Z",
+      "source": "deathgrind",
+      "id": 1504,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n42pjwq56cli",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️February 9th, 2027⬅️\n\nHYL - A Sacrifice Under the Black Sun of Apocalypse 🇮🇹 🇵🇱💢\n\n2nd album from Italian/Polish Black Metal outfit💢\n\nBC➡️odiumrecords.bandcamp.com/album/hyl-a-...💢\n\n#HYL #ASacrificeUnderTheBlackSunOf #OdiumRec #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n42pjwq56cli",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-07T06:31:21.765Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreic6nzarm6gkgugimjm5656c3bzc62w2vr53rqpeu3zktzqeq7nsoi",
+      "createdAt": "2026-12-07T12:58:27.960Z",
+      "id": 1503,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96423",
       "text": "Doomscroller - Shrouded In Darkness (2026)\nBands: Doomscroller | Genres: Old School Death Metal | Countries: DE",
@@ -17,7 +93,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-07T00:58:22.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/WBwwAa7bEEL.webp",
+      "coverUrl": "covers/WBwwAa7bEEL.webp",
       "createdAt": "2026-12-07T02:48:32.581Z",
       "source": "deathgrind",
       "id": 1502,
