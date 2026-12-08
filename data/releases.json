@@ -1,9 +1,161 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n437r2vdo2li",
-  "updatedAt": "2026-12-08T02:54:40.309Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n45oo2l4pkfc",
+  "updatedAt": "2026-12-08T14:08:11.524Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96444",
+      "text": "Corporate Death - Terminate Existence [Remastered] (2019)\nBands: Corporate Death | Genres: Death Metal | Countries: BR",
+      "artist": "Corporate Death",
+      "title": "Terminate Existence [Remastered] (2019)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96444",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T12:08:02.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/xpnnqObWkmk.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1522,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96439",
+      "text": "Interface - More Things That Don&apos;t Fucking Work [EP] (2013)\nBands: Interface | Genres: Deathgrind | Countries: GB",
+      "artist": "Interface",
+      "title": "More Things That Don&apos;t Fucking Work [EP] (2013)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96439",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T11:51:35.000Z",
+      "notified": false,
+      "coverUrl": "covers/EB77bpqgZ_D.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1521,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96443",
+      "text": "Sadocum - Demo 26 [Demo] (2026)\nBands: Sadocum | Genres: Brutal Death Metal | Countries: AU",
+      "artist": "Sadocum",
+      "title": "Demo 26 [Demo] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96443",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T11:50:24.000Z",
+      "notified": false,
+      "coverUrl": "covers/AeRRGlkAoLJ.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1520,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96442",
+      "text": "Totenschlag - The Last Law Of War [EP] (2026)\nBands: Totenschlag | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Totenschlag",
+      "title": "The Last Law Of War [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96442",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T11:19:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/kw-r9DmhxtN.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1519,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96441",
+      "text": "Chthonian - Excoriate [EP] (2026)\nBands: Chthonian | Genres: Blackened Death Metal | Countries: FI",
+      "artist": "Chthonian",
+      "title": "Excoriate [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96441",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T10:29:36.000Z",
+      "notified": false,
+      "coverUrl": "covers/RKoov6QYB6X.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1518,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n45mhe6idcfc",
+      "text": "👑MOUNTAIN KINGS3⃣9⃣2⃣👑\n\nDEATH - Spiritual Healing 🇺🇸 (1990)\n\nSpiritual Healing was the missing link in Death's evolution. Bridging the gap between raw early Death Metal and the progressive brilliance to come, it's a landmark album in the band and genre's development. #MK392👑",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n45mhe6idcfc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-08T10:14:13.193Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihaswby7xstrsdlqbbulknxjmwx4rdxi4p5n2muf7kfspbreodj3q",
+      "createdAt": "2026-12-08T14:08:11.148Z",
+      "id": 1515,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96440",
+      "text": "Fearer - No Compromise (2000)\nBands: Fearer | Genres: Death Metal | Countries: DE",
+      "artist": "Fearer",
+      "title": "No Compromise (2000)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96440",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T10:14:12.000Z",
+      "notified": false,
+      "coverUrl": "covers/6gDDkklkKQZ.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1517,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96438",
+      "text": "Crevure - V - Schwarzes Lothringen (2026)\nBands: Crevure | Genres: Black Metal, Grindcore | Countries: FR",
+      "artist": "Crevure",
+      "title": "V - Schwarzes Lothringen (2026)",
+      "genres": [
+        "Black Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96438",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T09:53:15.000Z",
+      "notified": false,
+      "coverUrl": "covers/9x__jQxRpE_.webp",
+      "createdAt": "2026-12-08T14:08:11.524Z",
+      "source": "deathgrind",
+      "id": 1516,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96435",
       "text": "Bolt Stein - Insanity Warriors [EP] (2026)\nBands: Bolt Stein | Genres: Grindcore | Countries: JP",
@@ -17,7 +169,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-08T01:28:24.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/lG__r_mGWP8.webp",
+      "coverUrl": "covers/lG__r_mGWP8.webp",
       "createdAt": "2026-12-08T02:54:40.309Z",
       "source": "deathgrind",
       "id": 1514,
