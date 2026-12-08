@@ -2,8 +2,163 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n437r2vdo2li",
-  "updatedAt": "2026-12-07T12:58:28.230Z",
+  "updatedAt": "2026-12-08T02:54:40.309Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96435",
+      "text": "Bolt Stein - Insanity Warriors [EP] (2026)\nBands: Bolt Stein | Genres: Grindcore | Countries: JP",
+      "artist": "Bolt Stein",
+      "title": "Insanity Warriors [EP] (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96435",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T01:28:24.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/lG__r_mGWP8.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1514,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96432",
+      "text": "Hydrocephalus - Grand Theft Autopsy [EP] (2016)\nBands: Hydrocephalus | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Hydrocephalus",
+      "title": "Grand Theft Autopsy [EP] (2016)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96432",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T01:27:27.000Z",
+      "notified": false,
+      "coverUrl": "covers/dwNNkdqN-ee.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1513,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96431",
+      "text": "Hydrocephalus - Abnormal Mesenteric Insertion In Right Visceral Isomerism With Asplenia [EP] (2014)\nBands: Hydrocephalus | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Hydrocephalus",
+      "title": "Abnormal Mesenteric Insertion In Right Visceral Isomerism With Asplenia [EP] (2014)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96431",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T01:26:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/wKmmbJgRYDA.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1512,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96436",
+      "text": "Necrotizing - Crossroads Of Homicide [EP] (2026)\nBands: Necrotizing | Genres: Brutal Deathcore | Countries: US",
+      "artist": "Necrotizing",
+      "title": "Crossroads Of Homicide [EP] (2026)",
+      "genres": [
+        "Brutal Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96436",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T23:33:16.000Z",
+      "notified": false,
+      "coverUrl": "covers/7zEEKqLWrjp.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1511,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96433",
+      "text": "Melted Eyes - Melted Eyes [EP] (2025)\nBands: Melted Eyes | Genres: Death Metal | Countries: US",
+      "artist": "Melted Eyes",
+      "title": "Melted Eyes [EP] (2025)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96433",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T19:33:42.000Z",
+      "notified": false,
+      "coverUrl": "covers/ZJzzE87WWxE.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1510,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96430",
+      "text": "Jakubysko - Jakubysko [EP] (2022)\nBands: Jakubysko | Genres: Deathgrind, Hardcore | Countries: SK",
+      "artist": "Jakubysko",
+      "title": "Jakubysko [EP] (2022)",
+      "genres": [
+        "Deathgrind",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96430",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T17:58:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/_KGGbJ7-8OG.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1509,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96429",
+      "text": "Existhor - Ars Moriendi (2026)\nBands: Existhor | Genres: Death Metal | Countries: PL",
+      "artist": "Existhor",
+      "title": "Ars Moriendi (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96429",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T17:35:59.000Z",
+      "notified": false,
+      "coverUrl": "covers/aNKKeLQ7jxL.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1508,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96428",
+      "text": "D.E.R. - Rancor [EP] (2017)\nBands: D.E.R. | Genres: Grindcore | Countries: BR",
+      "artist": "D.E.R.",
+      "title": "Rancor [EP] (2017)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96428",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-07T17:06:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/o7aaDkldXvK.webp",
+      "createdAt": "2026-12-08T02:54:40.309Z",
+      "source": "deathgrind",
+      "id": 1507,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96426",
       "text": "Necrotized - Machine Politics [EP] (2025)\nBands: Necrotized | Genres: Death Metal, Crust | Countries: GB",
@@ -18,7 +173,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-07T11:58:02.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/Jldd8-OAdqP.webp",
+      "coverUrl": "covers/Jldd8-OAdqP.webp",
       "createdAt": "2026-12-07T12:58:28.230Z",
       "source": "deathgrind",
       "id": 1506,
