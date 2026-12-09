@@ -1,9 +1,47 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n45oo2l4pkfc",
-  "updatedAt": "2026-12-08T14:08:11.524Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n46wczb4r2fc",
+  "updatedAt": "2026-12-09T00:46:38.231Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96446",
+      "text": "Cthonica - Cthonic Lore [Compilation] (2024)\nBands: Cthonica | Genres: Blackened Death Metal | Countries: VE",
+      "artist": "Cthonica",
+      "title": "Cthonic Lore [Compilation] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96446",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T18:35:09.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/aCYwAN86HBj.webp",
+      "createdAt": "2026-12-09T00:46:38.231Z",
+      "source": "deathgrind",
+      "id": 1524,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96445",
+      "text": "Interitvm - Anthropocide Temple (2026)\nBands: Interitvm | Genres: Blackened Death Metal | Countries: CL",
+      "artist": "Interitvm",
+      "title": "Anthropocide Temple (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96445",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-08T15:44:52.000Z",
+      "notified": false,
+      "coverUrl": "covers/jjWWDxmK_pA.webp",
+      "createdAt": "2026-12-09T00:46:38.231Z",
+      "source": "deathgrind",
+      "id": 1523,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96444",
       "text": "Corporate Death - Terminate Existence [Remastered] (2019)\nBands: Corporate Death | Genres: Death Metal | Countries: BR",
@@ -17,7 +55,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-08T12:08:02.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/xpnnqObWkmk.webp",
+      "coverUrl": "covers/xpnnqObWkmk.webp",
       "createdAt": "2026-12-08T14:08:11.524Z",
       "source": "deathgrind",
       "id": 1522,
