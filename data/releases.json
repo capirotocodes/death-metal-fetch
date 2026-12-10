@@ -1,9 +1,321 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bmkpxf42fc",
-  "updatedAt": "2026-12-10T03:44:19.218Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4cpufpduse6",
+  "updatedAt": "2026-12-10T18:59:39.172Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96474",
+      "text": "Alien Fucker - Birth Sex Death (2026)\nBands: Alien Fucker | Genres: Goregrind, Porngrind | Countries: IL",
+      "artist": "Alien Fucker",
+      "title": "Birth Sex Death (2026)",
+      "genres": [
+        "Goregrind",
+        "Porngrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96474",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T18:00:19.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/TSfqIBRL9o1.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1560,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96471",
+      "text": "Scourging - Demo 2024\nBands: Scourging | Genres: Brutal Death Metal | Countries: PH",
+      "artist": "Scourging",
+      "title": "Demo 2024",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96471",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T17:38:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/8fsuG9Be7my.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1559,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96472",
+      "text": "Angles Morts - Black Walloon [Demo] (2025)\nBands: Angles Morts | Genres: Death Metal, Hardcore | Countries: NL",
+      "artist": "Angles Morts",
+      "title": "Black Walloon [Demo] (2025)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96472",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T17:28:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/-RdCsBk1hAM.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1558,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96470",
+      "text": "Gräuel - Gula (2026)\nBands: Gräuel | Genres: Blackened Death Metal, Doom Metal | Countries: DE",
+      "artist": "Gräuel",
+      "title": "Gula (2026)",
+      "genres": [
+        "Blackened Death Metal",
+        "Doom Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96470",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T16:42:42.000Z",
+      "notified": false,
+      "coverUrl": "covers/wUORYRSr9op.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1557,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96469",
+      "text": "Legista - Para Mim Sua Alma E Sua Carne [Demo] (2024)\nBands: Legista | Genres: Death Metal | Countries: BR",
+      "artist": "Legista",
+      "title": "Para Mim Sua Alma E Sua Carne [Demo] (2024)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96469",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T16:26:37.000Z",
+      "notified": false,
+      "coverUrl": "covers/926Ezod-r1g.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1556,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96465",
+      "text": "Exterminated - Demo 2016\nBands: Exterminated | Genres: Brutal Death Metal | Countries: PH",
+      "artist": "Exterminated",
+      "title": "Demo 2016",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96465",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T16:25:34.000Z",
+      "notified": false,
+      "coverUrl": "covers/IWQgReEKIqH.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1555,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96468",
+      "text": "Pigto - Rarezas [EP] (2022)\nBands: Pigto | Genres: Death Metal, Goregrind | Countries: MX",
+      "artist": "Pigto",
+      "title": "Rarezas [EP] (2022)",
+      "genres": [
+        "Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96468",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T16:09:17.000Z",
+      "notified": false,
+      "coverUrl": "covers/RqoI9d3LZHd.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1554,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/94924",
+      "text": "Balance Of Terror - Addicted To Any Kind Of Rot (2026)\nBands: Balance Of Terror | Genres: Brutal Death Metal, Grindcore | Countries: FR",
+      "artist": "Balance Of Terror",
+      "title": "Addicted To Any Kind Of Rot (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/94924",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T16:03:23.000Z",
+      "notified": false,
+      "coverUrl": "covers/NJkYdLbEwaZ.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1553,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96467",
+      "text": "Endless Wound - Void Of The Damned [EP] (2026)\nBands: Endless Wound | Genres: Death Metal, Hardcore | Countries: US",
+      "artist": "Endless Wound",
+      "title": "Void Of The Damned [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96467",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T15:54:07.000Z",
+      "notified": false,
+      "coverUrl": "covers/2rw2wqpgMO4.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1552,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96464",
+      "text": "1000 Kadaveres - Parásitos Mentales [EP] (2014)\nBands: 1000 Kadaveres | Genres: Brutal Death Metal | Countries: CL",
+      "artist": "1000 Kadaveres",
+      "title": "Parásitos Mentales [EP] (2014)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96464",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T15:44:09.000Z",
+      "notified": false,
+      "coverUrl": "covers/CNjda-r6Oye.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1551,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96466",
+      "text": "Bred For Slaughter - Horrid Display Of Death [EP] (2026)\nBands: Bred For Slaughter | Genres: Black Metal, Deathgrind | Countries: US",
+      "artist": "Bred For Slaughter",
+      "title": "Horrid Display Of Death [EP] (2026)",
+      "genres": [
+        "Black Metal",
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96466",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T15:24:05.000Z",
+      "notified": false,
+      "coverUrl": "covers/jo064SSXYeX.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1550,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96463",
+      "text": "Mortuary Remains - A Pleasure... Most Dangerous [Demo] (2026)\nBands: Mortuary Remains | Genres: Deathgrind | Countries: US",
+      "artist": "Mortuary Remains",
+      "title": "A Pleasure... Most Dangerous [Demo] (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96463",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T14:22:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/BORbHkWfjSc.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1549,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96462",
+      "text": "Angles Morts - Piece Of Me [EP] (2026)\nBands: Angles Morts | Genres: Death Metal, Hardcore | Countries: NL",
+      "artist": "Angles Morts",
+      "title": "Piece Of Me [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96462",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T13:28:33.000Z",
+      "notified": false,
+      "coverUrl": "covers/oexpyXo9kZu.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1548,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96461",
+      "text": "Sol De Sangre - Feral [EP] (2026)\nBands: Sol De Sangre | Genres: Death Metal | Countries: CO",
+      "artist": "Sol De Sangre",
+      "title": "Feral [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96461",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T06:10:46.000Z",
+      "notified": false,
+      "coverUrl": "covers/GFEHp1ZzCmG.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1547,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96460",
+      "text": "Spawn - Excessively Rotted [Demo] (2024)\nBands: Spawn | Genres: Death Metal | Countries: US",
+      "artist": "Spawn",
+      "title": "Excessively Rotted [Demo] (2024)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96460",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T04:29:18.000Z",
+      "notified": false,
+      "coverUrl": "covers/523KoRA6JD6.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1546,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96459",
+      "text": "Slambulance / Pulsating Wound / Fetal Chunk Deformation - Cannibalistic Demonic Infestation [Split] (2026)\nBands: Slambulance, Pulsating Wound, Fetal Chunk Deformation | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Slambulance / Pulsating Wound / Fetal Chunk Deformation",
+      "title": "Cannibalistic Demonic Infestation [Split] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96459",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-10T04:29:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/7UnjsuI8OgF.webp",
+      "createdAt": "2026-12-10T18:59:39.172Z",
+      "source": "deathgrind",
+      "id": 1545,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bhqil532fc",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nUMBRA CONSCIENTIA - The Shrine Of Thagirion 🇨🇷 🇩🇪⚛️\n\n3rd album from Costa Rican/German Black Metal outfit⚛️\n\nBC➡️terraturpossessions.bandcamp.com/album/the-sh... ⚛️\n\n#UmbraConscientia #TheShrineOfThagirion #BlackMetal #TerraturPossessions #DDDDec9 #KMäN",
@@ -71,7 +383,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-09T22:33:25.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/Zw7LFTunkX7.webp",
+      "coverUrl": "covers/Zw7LFTunkX7.webp",
       "createdAt": "2026-12-10T03:44:19.218Z",
       "source": "deathgrind",
       "id": 1544,
