@@ -1,9 +1,233 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4a6n2hlwkfc",
-  "updatedAt": "2026-12-09T12:31:23.974Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bmkpxf42fc",
+  "updatedAt": "2026-12-10T03:44:19.218Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bhqil532fc",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nUMBRA CONSCIENTIA - The Shrine Of Thagirion 🇨🇷 🇩🇪⚛️\n\n3rd album from Costa Rican/German Black Metal outfit⚛️\n\nBC➡️terraturpossessions.bandcamp.com/album/the-sh... ⚛️\n\n#UmbraConscientia #TheShrineOfThagirion #BlackMetal #TerraturPossessions #DDDDec9 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4bhqil532fc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T23:00:30.036Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreicxkatd3an5j2wwje5zq3egec7rfjpmn52xf3guif4ockwpfjylqa",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1538,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bhdnh5ucfc",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nNEKYIAN - Impure Stargazing 🇳🇴⚛️\n\nDebut album from Trondheim, Norwegian Transcendental Black Metal outfit⚛️\n\nBC➡️terraturpossessions.bandcamp.com/album/impure...⚛️\n\n#Nekyian #ImpureStargazing #BlackMetal #TerraturPossessions #DDDDec9 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4bhdnh5ucfc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T22:53:18.941Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigyt2sz4ixjyct3vkedvxbl5hkqcxcj7xqsehxmtmqukjpyhdxt5e",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1537,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bgz2omfkfc",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️\n➡️January 12th, 2027⬅️\n\nAVGRUM - Womb Of Death 🇺🇸💢   \n\nDebut album from Denver, Colorado, US Black Metal outfit💢   \n\nYT➡️'Born of the Rope' youtu.be/RSAyv8X2l0A...💢*\n\n#Avgrum #WombOfDeath #BlackMetal #WTCProductions #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4bgz2omfkfc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T22:47:23.718Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidp23iao5vau55pq4vknwesoesrrsafp2ndyncg757h3emifkjyh4",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1536,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96458",
+      "text": "Vomitolepsia - Szakadatlan Traumatikus Émelyülés [EP] (2026)\nBands: Vomitolepsia | Genres: Goregrind | Countries: HU",
+      "artist": "Vomitolepsia",
+      "title": "Szakadatlan Traumatikus Émelyülés [EP] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96458",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T22:33:25.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/Zw7LFTunkX7.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1544,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4beb3y4k2fc",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️February 12th, 2027⬅️\n\nHEMOTOXIN - The Vicious Cycle 🇺🇸💢\n\n5th album from SF, CA, U.S Death/Thrash Metal outfit💢\n\nYT➡️youtu.be/jzwZun46IHI...💢*\n\n#Hemotoxin #TheViciousCycle #DeathMetal #ThrashMetal #PulverisedRecs #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4beb3y4k2fc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T21:58:12.288Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiherte5dbzywuqqjilxd4nzh3yknnvh76qmntqe6w5x7rqlabsnom",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1535,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bdjhrh4kfc",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️January 15th, 2027⬅️\n\nBLUTNACHT - Cursed Aristocratic Blood 🇨🇱💢\n\nDebut album from Chilean Vampiric Black Metal outfit💢\n\nBC➡️vampiricmilitantlegions.bandcamp.com/album/cursed...💢\n\n#Blutnacht #CursedAristocraticBlood #VampiricBlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4bdjhrh4kfc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T21:44:59.346Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiaqkxjppcqycowtqqdzrmic65woamz3ztrdiekv7jdwneq3mrc2aa",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1534,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4bcvmje3sfc",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️ \n➡️February 5th, 2027⬅️\n\nSKAPHOS - Summoning Old Kuma 🇫🇷💢\n\n5th album from Lyon, French Black/Death Metal outfit💢\n\nBC➡️ladlo.bandcamp.com/album/summon...💢\n\n#Skaphos #SummoningOldKuma #BlackMetal #DeathMetal #Ladlo_prod #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal",
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4bcvmje3sfc",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-09T21:33:53.235Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidtcmvtmbpbtatrdfnrrivohcqmgseggpcuomb6u4dvqyfsgoorl4",
+      "createdAt": "2026-12-10T03:44:18.889Z",
+      "id": 1533,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96457",
+      "text": "Aborting The Miscreant - Random Acts Of Violence [EP] (2026)\nBands: Aborting The Miscreant | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Aborting The Miscreant",
+      "title": "Random Acts Of Violence [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96457",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T19:58:13.000Z",
+      "notified": false,
+      "coverUrl": "covers/Ob33H0eHjJR.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1543,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96456",
+      "text": "F.U.B.A.R. - Weltschmerz (2017)\nBands: F.U.B.A.R. | Genres: Grindcore | Countries: NL",
+      "artist": "F.U.B.A.R.",
+      "title": "Weltschmerz (2017)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96456",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T19:45:12.000Z",
+      "notified": false,
+      "coverUrl": "covers/B66kMW2ldn8.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1542,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96455",
+      "text": "Anointing Of The Sick - God Money [EP] (2026)\nBands: Anointing Of The Sick | Genres: Slamming Brutal Death Metal, Hardcore | Countries: PH",
+      "artist": "Anointing Of The Sick",
+      "title": "God Money [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96455",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T18:49:05.000Z",
+      "notified": false,
+      "coverUrl": "covers/voa4Y9pOus1.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1541,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/95223",
+      "text": "Decarabion - Desacralization (2026)\nBands: Decarabion | Genres: Blasting Brutal Death Metal | Countries: CO",
+      "artist": "Decarabion",
+      "title": "Desacralization (2026)",
+      "genres": [
+        "Blasting Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/95223",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T16:19:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/O9l6DMqxJ-g.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1540,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96451",
+      "text": "Bacteremia - Cult Of Deception (2026)\nBands: Bacteremia | Genres: Brutal Death Metal | Countries: CO",
+      "artist": "Bacteremia",
+      "title": "Cult Of Deception (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96451",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-09T16:13:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/qY2vp0cKkht.webp",
+      "createdAt": "2026-12-10T03:44:19.218Z",
+      "source": "deathgrind",
+      "id": 1539,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96454",
       "text": "Karnage787 - Korrupt Mindz (2026)\nBands: Karnage787 | Genres: Slamming Deathcore | Countries: PR",
@@ -17,7 +241,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-09T11:10:11.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/v5IOi6OHC6x.webp",
+      "coverUrl": "covers/v5IOi6OHC6x.webp",
       "createdAt": "2026-12-09T12:31:23.974Z",
       "source": "deathgrind",
       "id": 1532,
