@@ -1,9 +1,415 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4cpufpduse6",
-  "updatedAt": "2026-12-10T18:59:39.172Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4f2chbs4ce6",
+  "updatedAt": "2026-12-11T09:41:06.091Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96476",
+      "text": "Uteral Regurgity - Demo 2008\nBands: Uteral Regurgity | Genres: Deathgrind | Countries: PH",
+      "artist": "Uteral Regurgity",
+      "title": "Demo 2008",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96476",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T06:42:00.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/aI6SsHYxHp7.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1582,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96475",
+      "text": "Fetal Butchery - Facial Paralysis [Demo] (2005)\nBands: Fetal Butchery | Genres: Brutal Death Metal, Goregrind | Countries: US",
+      "artist": "Fetal Butchery",
+      "title": "Facial Paralysis [Demo] (2005)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96475",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T06:41:42.000Z",
+      "notified": false,
+      "coverUrl": "covers/cbM0bqg_dZ7.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1581,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96477",
+      "text": "Plaga - Degenerate Abusing a Decomposing Corpse [Demo] (2026)\nBands: Plaga | Genres: Brutal Death Metal | Countries: AR",
+      "artist": "Plaga",
+      "title": "Degenerate Abusing a Decomposing Corpse [Demo] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96477",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T06:41:27.000Z",
+      "notified": false,
+      "coverUrl": "covers/Il27FQTAhKF.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1580,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96478",
+      "text": "Poacher - Predatory Mutation [EP] (2026)\nBands: Poacher | Genres: Death Metal, Hardcore | Countries: US",
+      "artist": "Poacher",
+      "title": "Predatory Mutation [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96478",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T06:12:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/XOHlYFo9Pp3.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1579,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/95300",
+      "text": "Pamatih - Criminal Atrocities (2026)\nBands: Pamatih | Genres: Brutal Death Metal | Countries: ID",
+      "artist": "Pamatih",
+      "title": "Criminal Atrocities (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/95300",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T04:45:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/6h7o1m4vn8H.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1578,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96420",
+      "text": "Abomination Putridus - Last Survivor Of The Nostromo (2026)\nBands: Abomination Putridus | Genres: Slamming Brutal Death Metal, Slamming Brutal Deathcore | Countries: US",
+      "artist": "Abomination Putridus",
+      "title": "Last Survivor Of The Nostromo (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal",
+        "Slamming Brutal Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96420",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-11T04:44:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/4kJ9nR1dWNJ.webp",
+      "createdAt": "2026-12-11T09:41:06.091Z",
+      "source": "deathgrind",
+      "id": 1577,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4efsxgje32f",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 3️⃣9️⃣🎧\n\nDRUADAN FOREST - North 🇫🇮⚛️\n\nSixth album from Tampere, Finnish Atmospheric Black Metal/Dungeon Synth project⚛️\n\nYT➡️youtu.be/oibN8Fl-kKM... ⚛️*Track Only ATM\n\n#DruadanForest #North #AtmosphericBlackMetal #WerewolfRec #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4efsxgje32f",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T03:04:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigzryk2beiqoat27esoxingwaxzfnh2ojimu6unt7xnz4wzp7wiq4",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1576,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4edzq3gij2t",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 3⃣5⃣🎧\n\nANGLES MORTS - Piece of Me EP 🇳🇱⚛️\n\n4 Track EP from Rotterdam, Dutch Death Metal/Hardcore outfit⚛️\n\nBC➡️anglesmorts010.bandcamp.com/album/piece-...⚛️\n\n#AnglesMorts #PieceOfMe #DeathMetal #Hardcore #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4edzq3gij2t",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T02:32:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreicfclv2wsqthptgxsjzdxh2itlptr4qqhecqjzvgpfm74e5ts3lyu",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1575,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ecaki5lx2n",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 3⃣1⃣🎧\n\nEXCRUCIATIONS - Eucharist of Ash 🇺🇸⚛️\n\n2nd album from State College, Pennsylvania, U.S Brutal Death Metal project⚛️\n\nBC➡️excruciations.bandcamp.com/album/euchar...⚛️\n\n#Excruciations #EucharistOfAsh #BrutalDeathMetal #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4ecaki5lx2n",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T02:00:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihkcrreumd6k523ovbjgbqpgsjfjjpplrh5a3egzxaty3pkyn2upy",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1574,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ebsbod3c2n",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 3⃣0⃣🎧\n\nOBITUARY - Xecutioner's Return/Darkest Day (Remastered) 🇺🇸⚛️\n\nRemastered 7th & 8th albums ('07 & '09) from FL, U.S Death Metal Masters!⚛️\n\nBC➡️obituary.bandcamp.com/album/darkes...⚛️\n\n#obituarytheband #Darkest #Executioner #DeathMetal #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4ebsbod3c2n",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T01:52:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreic3a6bb3e6jsfhg4vinkuxj6pj4sfwncpqldtrtg5galgxcskdhau",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1573,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ebdvlors2f",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣9⃣🎧\n\nPAMATIH - Criminal Atrocities 🇮🇩⚛️\n\n2nd album from Sukabumi, Indonesian Brutal Death Metal/Slam outfit⚛️\n\nBC➡️amputatedveinrecords.bandcamp.com/album/crimin...⚛️\n\n#Pamatih #CriminalAtrocities #BrutalDeathMetal #AmputatedVein #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4ebdvlors2f",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T01:44:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibtzgia2dqrhnbycx7iedjy3llhyphjfwtnia5f6pf6ojiq2dfnoq",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1572,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4eahc74h325",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣7⃣🎧\n\nHYPERTRICHOSIS - Ultraterrestrial Flesh Destruction 🇺🇸⚛️\n\n5 Track EP from Minsk, Belarusian Brutal Death Metal outfit⚛️\n\nBC➡️coyoterecords.bandcamp.com/album/ultrat...⚛️\n\n#Hypertrichosis #UltraterrestrialFleshDestruction #CoyoteRec666 #BrutalDeath #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4eahc74h325",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T01:28:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreid4lfkcjzif2dvdsuhwab57f73pprie4nej7n2fx7icjsn5xwltra",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1571,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e74fjrdp2n",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣4⃣🎧\n\nSCHISMS - All The Light That Dies 🇺🇸⚛️\n\nNew album from Rapid City, SK, U.S Black/Death Metal outfit⚛️\n\nBC➡️schismsband.bandcamp.com/album/all-th...⚛️\n\n#Schisms #AllTheLightThatDies #BlackDeath #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e74fjrdp2n",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T01:04:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibypr2mt5jmz6vr5j6yocmi4u2pm6mj6cwhgi6wtd76qanycnbupm",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1570,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e6o2xllm22",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣3⃣🎧\n\nSEID - Dystopolis 🇸🇪⚛️\n\n6th album from Stockholm, Swedish Black Metal outfit⚛️\n\nBC➡️seid.bandcamp.com/album/dystop...⚛️\n\n#Seid #Dystopolis #BlackMetal #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e6o2xllm22",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T00:56:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreietyjugyxfufl42bwiphszasmhdpidxbfotm4uehmkoezdvilb3be",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1569,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e67r77mj2r",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣2⃣🎧\n\nBRED FOR SLAUGHTER - Horrid Display Of Death EP 🇺🇸⚛️\n\n6 Track EP from CA, U.S Death Metal/Grindcore outfit⚛️\n\nBC➡️hpgd.bandcamp.com/album/horrid...⚛️\n\n#BredForSlaughter #HorridDisplayOfDeath #DeathGrind #hpgd666 #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e67r77mj2r",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T00:48:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidpl52arva74sslsfmqs4xecgbzewpd43ei6dc4bntkme7l5qebvy",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1568,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e5d64vyl2u",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 2⃣0⃣🎧\n\nBALANCE OF TERROR - Addicted To Any Kind Of Rot 🇺🇸⚛️\n\n2nd album from French Brutal Death/Grindcore outfit⚛️\n\nBC➡️balanceofterror-label.bandcamp.com/album/addict...⚛️\n\n#BalanceOfTerror #AddictedToAnyKindOfRot #transcendingobs #BrutalDeath #Grindcore #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e5d64vyl2u",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T00:32:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreib35nz4ylijzbtu4v7sptte4ek5rvtjc7fup3ytszfrb4hoqddf3e",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1567,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e4gkbwaz2b",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 1⃣8⃣🎧\n\nNΩX - Stases 🇫🇷⚛️\n\nDebut album from Mondeville, French Dissonant Black Metal project⚛️*Vindsval of Blut Aus Nord\n\nBC➡️blutausnord.bandcamp.com/album/stases ⚛️\n\n#NOX #Stases #DissonantBlackMetal #BlutAusNord #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e4gkbwaz2b",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-11T00:16:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreieiinz3xsvjhpgvatpycytcycoqtsqnvlrr7sbrhzr3h2crpdgt2u",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1566,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e33mulcn2b",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 1⃣5⃣🎧\n\nDISSECT THE MASSES - A Vile Disfigurement 🇺🇸⚛️\n\nDebut album from U.S Blackened Technical Death Metal outfit⚛️\n\nBC➡️dissectthemasses-label.bandcamp.com/album/a-vile...⚛️\n\n#DissectTheMasses #AVileDisfigurement #BlackenedTechnicalDeath #transcendingobs #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e33mulcn2b",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-10T23:52:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreih4ujp2ep2sqgahymiqkno4jlcoyh5hormigko7dsjqdtpwe3r7ni",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1565,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4e2ndfgck25",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 1⃣4⃣🎧\n\nDECARABION - Desacralization 🇺🇸⚛️\n\n2nd album from Bogotá, Colombian Brutal Death Metal outfit⚛️\n\nBC➡️comatosemusic.bandcamp.com/album/desacr...⚛️\n\n#Decarabion #Desacralization #BrutalDeathMetal @Comatose_Music #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4e2ndfgck25",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-10T23:44:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiebv5zrpucxw6pgu23jpt4eqgyvilyhnfgtewbjpb5ziw24ed73uq",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1564,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4dzchbdk42b",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 1⃣1⃣🎧\n\nAGRIMONIA - Of the Shadows 🇸🇪⚛️\n\n5th album from Gothenburg, Swedish Atmospheric Death/Black Metal outfit⚛️\n\nBC➡️agrimoniaswe.bandcamp.com/album/of-the...⚛️\n\n#Agrimonia #OfTheShadows #AtmoBlackDeath #DeNihilRec #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4dzchbdk42b",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-10T23:20:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiaj436x7he5e72wymvxwzpn43ekcnkkzr23kdk2fktrsa7um5kszu",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1563,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4dxj75mht24",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 7⃣🎧\n\nBEYOND MORTAL DREAMS - Devastation Hymns 🇦🇺⚛️\n\n6 Track MLP from Adelaide, Australian Death Metal veterans⚛️*Vinyl release!\n\nBC➡️sentientruin.bandcamp.com/album/devast... ⚛️\n\n#BeyondMortalDreams #DevastationHymns #DeathMetal #SentientRuin #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4dxj75mht24",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-10T22:48:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibuebn4y44finhkfzomkpt65etnbb5jyclqgtaafr257t5yylpjti",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1562,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4dwmler4k2u",
+      "text": "FULL FORCE FRIDAY:🆕December 11th 5⃣🎧\n\nNORDJEVEL - Damnous 🇳🇴⚛️\n\n4th album from Oslo, Norwegian Black Metal outfit⚛️\n\nBC➡️nordjevel.bandcamp.com/album/damnous⚛️\n\n#Nordjevel #Damnous #BlackMetal #SeasonOfMist #FFFDec11 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4dwmler4k2u",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-10T22:32:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiau7xpfjl2n5fkcm2ptqer37qyjhr326pqgmswqrx6ug6tp46t5rm",
+      "createdAt": "2026-12-11T09:41:05.835Z",
+      "id": 1561,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96474",
       "text": "Alien Fucker - Birth Sex Death (2026)\nBands: Alien Fucker | Genres: Goregrind, Porngrind | Countries: IL",
@@ -18,7 +424,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-10T18:00:19.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/TSfqIBRL9o1.webp",
+      "coverUrl": "covers/TSfqIBRL9o1.webp",
       "createdAt": "2026-12-10T18:59:39.172Z",
       "source": "deathgrind",
       "id": 1560,
