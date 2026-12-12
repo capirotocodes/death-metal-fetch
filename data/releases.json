@@ -2,8 +2,278 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4gjrpkph22f",
-  "updatedAt": "2026-12-12T02:54:15.459Z",
+  "updatedAt": "2026-12-12T17:55:59.511Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96504",
+      "text": "xUxRxExSxIxAxSxPx / Fetophagia - xUxRxExSxIxAxSxPx / Fetophagia [Split] (2026)\nBands: xUxRxExSxIxAxSxPx, Fetophagia | Genres: Goregrind, Noise | Countries: CH",
+      "artist": "xUxRxExSxIxAxSxPx / Fetophagia",
+      "title": "xUxRxExSxIxAxSxPx / Fetophagia [Split] (2026)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96504",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T17:18:27.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/260skb0TNtj.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1623,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96499",
+      "text": "Cryptic Brood / Execration - Cryptic Brood / Execration [Split] (2026)\nBands: Cryptic Brood, Execration | Genres: Death Metal, Doom Metal | Countries: NO, DE",
+      "artist": "Cryptic Brood / Execration",
+      "title": "Cryptic Brood / Execration [Split] (2026)",
+      "genres": [
+        "Death Metal",
+        "Doom Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96499",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T15:54:40.000Z",
+      "notified": false,
+      "coverUrl": "covers/iDU6tJxHeZM.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1622,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96502",
+      "text": "Dissociated - Dissociated (2026)\nBands: Dissociated | Genres: Death Metal, Thrash Metal | Countries: PL",
+      "artist": "Dissociated",
+      "title": "Dissociated (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96502",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T14:58:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/XX6QtxwSw4k.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1621,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96501",
+      "text": "Sexual Disfunction - Born In A Mess [EP] (2007)\nBands: Sexual Disfunction | Genres: Brutal Death Metal | Countries: CH",
+      "artist": "Sexual Disfunction",
+      "title": "Born In A Mess [EP] (2007)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96501",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T13:57:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/odPtP2WdoB_.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1620,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96500",
+      "text": "Pileguts - Gutterfilth [EP] (2026)\nBands: Pileguts | Genres: Slamming Brutal Death Metal | Countries: ID",
+      "artist": "Pileguts",
+      "title": "Gutterfilth [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96500",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:28:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/kwLtI3Fatpd.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1619,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96488",
+      "text": "Phagocyte Dysfunction - Putrefaction In Stasis [Demo] (2026)\nBands: Phagocyte Dysfunction | Genres: Goregrind | Countries: IE",
+      "artist": "Phagocyte Dysfunction",
+      "title": "Putrefaction In Stasis [Demo] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96488",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:15:16.000Z",
+      "notified": false,
+      "coverUrl": "covers/EcXY_nbFI0s.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1618,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96495",
+      "text": "Rotten Tomb - Eternal Cycle Of Death [EP] (2017)\nBands: Rotten Tomb | Genres: Death Metal | Countries: CL",
+      "artist": "Rotten Tomb",
+      "title": "Eternal Cycle Of Death [EP] (2017)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96495",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:13:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/P_YEmDRen61.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1617,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96493",
+      "text": "Loudblast - Original Album Classics [Boxed Set] (2009)\nBands: Loudblast | Genres: Death Metal, Thrash Metal | Countries: FR",
+      "artist": "Loudblast",
+      "title": "Original Album Classics [Boxed Set] (2009)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96493",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:13:48.000Z",
+      "notified": false,
+      "coverUrl": "covers/i4d1sVRh5Yf.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1616,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96492",
+      "text": "Vômito - Gore Mutilation [EP] (2001)\nBands: Vômito | Genres: Goregrind | Countries: BR",
+      "artist": "Vômito",
+      "title": "Gore Mutilation [EP] (2001)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96492",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:12:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/KNLqX7s11Um.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1615,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96491",
+      "text": "Regnant - Eyes Of Suffering [Demo] (1996)\nBands: Regnant | Genres: Death Metal | Countries: CL",
+      "artist": "Regnant",
+      "title": "Eyes Of Suffering [Demo] (1996)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96491",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T11:12:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/f2xFwDt4oNx.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1614,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96498",
+      "text": "Hacked Cadaver - Cataclysmic Premonition (2026)\nBands: Hacked Cadaver | Genres: Brutal Death Metal | Countries: CO",
+      "artist": "Hacked Cadaver",
+      "title": "Cataclysmic Premonition (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96498",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T10:48:44.000Z",
+      "notified": false,
+      "coverUrl": "covers/sQ2YzcIOKHr.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1613,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96497",
+      "text": "Praesepultus - Punishment (2026)\nBands: Praesepultus | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Praesepultus",
+      "title": "Punishment (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96497",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T09:53:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/NgwkxWcE80y.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1612,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96496",
+      "text": "Utterances - Cavernous Sky [EP] (2026)\nBands: Utterances | Genres: Blackened Death Metal | Countries: AE",
+      "artist": "Utterances",
+      "title": "Cavernous Sky [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96496",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T08:56:35.000Z",
+      "notified": false,
+      "coverUrl": "covers/osmVzfOb0kH.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1611,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96494",
+      "text": "Aš-Šur - Rites Of Retaliation [EP] (2026)\nBands: Aš-Šur | Genres: Technical Death Metal | Countries: EE",
+      "artist": "Aš-Šur",
+      "title": "Rites Of Retaliation [EP] (2026)",
+      "genres": [
+        "Technical Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96494",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T08:45:38.000Z",
+      "notified": false,
+      "coverUrl": "covers/KCcryfToSBb.webp",
+      "createdAt": "2026-12-12T17:55:59.511Z",
+      "source": "deathgrind",
+      "id": 1610,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96490",
       "text": "Promethean Parallax - Contrarian Absolute [EP] (2015)\nBands: Promethean Parallax | Genres: Death Metal | Countries: US",
@@ -17,7 +287,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-12T01:46:07.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/VTaavUGHWSM.webp",
+      "coverUrl": "covers/VTaavUGHWSM.webp",
       "createdAt": "2026-12-12T02:54:15.459Z",
       "source": "deathgrind",
       "id": 1609,
