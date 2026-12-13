@@ -1,9 +1,101 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4gjrpkph22f",
-  "updatedAt": "2026-12-12T17:55:59.511Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ixnxwrzck4",
+  "updatedAt": "2026-12-13T07:27:15.449Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ixnxwrzck4",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nDUSK CHAPEL - Asleep 🇺🇦⚛️\n\n5th album from Donetsk, Ukrainian Progressive Death Metal outfit⚛️FFO: Cynic/Death/Sadist\n\nBC➡️duskchapel.bandcamp.com/album/asleep ⚛️\n\n#DuskChapel #Asleep #ProgressiveDeathMetal #DDDDec12 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4ixnxwrzck4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-12T22:34:03.521Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihel32nx3gsfsjfsbrglbqkpnyig7vh2w4dxqoprh3xqdgwoqlkva",
+      "createdAt": "2026-12-13T07:27:14.914Z",
+      "id": 1626,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4iwn4ga4ck4",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️February 12th, 2027⬅️\n\nTRANSGRESSIVE - Not Even Death Is Sacred 🇺🇸💢\n\n2nd album from Arizona, US Thrash/Death Metal outfit💢\n\nBC➡️transgressivethrash.bandcamp.com/album/not-ev...💢\n\n#Transgressive #NotEvenDeathIsSacred #ThrashDeathMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4iwn4ga4ck4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-12T22:15:40.925Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiblvup4ca2cy3xq7zbmaqj35qrncyw43abixllxo7whs7fcjc22a4",
+      "createdAt": "2026-12-13T07:27:14.914Z",
+      "id": 1625,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4iweofpzck4",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nMELANCHOLIC SEASONS - Past Seasons Pt.2 - Graves In Mind 🇩🇪⚛️\n\n7th album from Frankfurt, German Melodic Death Metal outfit⚛️\n\nBC➡️melancholicseasons.bandcamp.com/album/past-s...⚛️\n\n#MelancholicSeasons #PastSeasonsPt2GravesInMind #MelodicDeathMetal #DDDDec12 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4iweofpzck4",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-12T22:10:57.793Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigaxkjgvl3v4mkwocq2m2nidtzw7xuiovnw5byzlqryktqwwwfi6q",
+      "createdAt": "2026-12-13T07:27:14.914Z",
+      "id": 1624,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96507",
+      "text": "Nuclear Prey - 1949 [EP] (2026)\nBands: Nuclear Prey | Genres: Death Metal | Countries: KZ",
+      "artist": "Nuclear Prey",
+      "title": "1949 [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96507",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T20:09:40.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/UCe2wK0Ra5a.webp",
+      "createdAt": "2026-12-13T07:27:15.449Z",
+      "source": "deathgrind",
+      "id": 1628,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96506",
+      "text": "F.U.B.A.R. - Lead Us To War (2012)\nBands: F.U.B.A.R. | Genres: Grindcore | Countries: NL",
+      "artist": "F.U.B.A.R.",
+      "title": "Lead Us To War (2012)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96506",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-12T18:45:58.000Z",
+      "notified": false,
+      "coverUrl": "covers/bSLzleptYFB.webp",
+      "createdAt": "2026-12-13T07:27:15.449Z",
+      "source": "deathgrind",
+      "id": 1627,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96504",
       "text": "xUxRxExSxIxAxSxPx / Fetophagia - xUxRxExSxIxAxSxPx / Fetophagia [Split] (2026)\nBands: xUxRxExSxIxAxSxPx, Fetophagia | Genres: Goregrind, Noise | Countries: CH",
@@ -18,7 +110,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-12T17:18:27.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/260skb0TNtj.webp",
+      "coverUrl": "covers/260skb0TNtj.webp",
       "createdAt": "2026-12-12T17:55:59.511Z",
       "source": "deathgrind",
       "id": 1623,
