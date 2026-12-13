@@ -1,9 +1,284 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ixnxwrzck4",
-  "updatedAt": "2026-12-13T07:27:15.449Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4lehaeekkk4",
+  "updatedAt": "2026-12-13T23:03:04.204Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96519",
+      "text": "Soul Harvester - Terminal Sanity Part I [EP] (2026)\nBands: Soul Harvester | Genres: Death Metal, Thrash Metal, Hardcore | Countries: US",
+      "artist": "Soul Harvester",
+      "title": "Terminal Sanity Part I [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96519",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T18:14:42.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/0ZKQvBnt8pa.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1642,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96518",
+      "text": "Soul Harvester - Death By Scythe [EP] (2026)\nBands: Soul Harvester | Genres: Death Metal, Thrash Metal, Hardcore | Countries: US",
+      "artist": "Soul Harvester",
+      "title": "Death By Scythe [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96518",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T18:10:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/7JSKQYy6Gzx.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1641,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96248",
+      "text": "Sanguinary Execution - Defacement Corpses On Rivers (2026)\nBands: Sanguinary Execution | Genres: Blasting Brutal Death Metal | Countries: EC",
+      "artist": "Sanguinary Execution",
+      "title": "Defacement Corpses On Rivers (2026)",
+      "genres": [
+        "Blasting Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96248",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T17:36:24.000Z",
+      "notified": false,
+      "coverUrl": "covers/XGxkjzPwE8q.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1640,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96517",
+      "text": "Sapraemia - Voidbirth of the Pleroma [EP] (2026)\nBands: Sapraemia | Genres: Technical Brutal Death Metal | Countries: US",
+      "artist": "Sapraemia",
+      "title": "Voidbirth of the Pleroma [EP] (2026)",
+      "genres": [
+        "Technical Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96517",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T14:23:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/IKa3MbuiEGu.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1639,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96516",
+      "text": "Gate - Early Works [Compilation] (2013)\nBands: Gate | Genres: Grindcore | Countries: JP",
+      "artist": "Gate",
+      "title": "Early Works [Compilation] (2013)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96516",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T14:23:18.000Z",
+      "notified": false,
+      "coverUrl": "covers/IKo0Oleunjw.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1638,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96508",
+      "text": "Gangrene Discharge / Vomiting Shit - Gangrene Discharge / Vomiting Shit [Split] (2025)\nBands: Gangrene Discharge, Vomiting Shit | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Gangrene Discharge / Vomiting Shit",
+      "title": "Gangrene Discharge / Vomiting Shit [Split] (2025)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96508",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T13:15:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/ifRbtxgeYBm.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1637,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96505",
+      "text": "3XA - Face Removed [EP] (2025)\nBands: 3XA | Genres: Goregrind, Noise | Countries: US",
+      "artist": "3XA",
+      "title": "Face Removed [EP] (2025)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96505",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T13:14:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/H2AqweyE2aT.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1636,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96515",
+      "text": "BxSxRx / Parlamentarisk Sodomi - Small Acts Of Pig / Untitled [Split] (2017)\nBands: BxSxRx, Parlamentarisk Sodomi | Genres: Grindcore, Hardcore | Countries: NO",
+      "artist": "BxSxRx / Parlamentarisk Sodomi",
+      "title": "Small Acts Of Pig / Untitled [Split] (2017)",
+      "genres": [
+        "Grindcore",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96515",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T12:45:18.000Z",
+      "notified": false,
+      "coverUrl": "covers/e37gJk7lw3N.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1635,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96514",
+      "text": "Parlamentarisk Sodomi - Krig Mot Norge [EP] (2018)\nBands: Parlamentarisk Sodomi | Genres: Grindcore, Hardcore | Countries: NO",
+      "artist": "Parlamentarisk Sodomi",
+      "title": "Krig Mot Norge [EP] (2018)",
+      "genres": [
+        "Grindcore",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96514",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T12:01:38.000Z",
+      "notified": false,
+      "coverUrl": "covers/G-doe-o-MjU.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1634,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96513",
+      "text": "Xoth - Interdimensional Invocations (2019)\nBands: Xoth | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Xoth",
+      "title": "Interdimensional Invocations (2019)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96513",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T11:40:21.000Z",
+      "notified": false,
+      "coverUrl": "covers/pFY7lgq-6f_.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1633,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96512",
+      "text": "Xoth - Hostile Terraforming [EP] (2014)\nBands: Xoth | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Xoth",
+      "title": "Hostile Terraforming [EP] (2014)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96512",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T11:32:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/YKi5YJg_2gq.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1632,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96511",
+      "text": "Jakubysko - Jakubysko [EP] (2026)\nBands: Jakubysko | Genres: Deathgrind, Hardcore | Countries: SK",
+      "artist": "Jakubysko",
+      "title": "Jakubysko [EP] (2026)",
+      "genres": [
+        "Deathgrind",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96511",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T11:23:58.000Z",
+      "notified": false,
+      "coverUrl": "covers/0mc6KK533BM.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1631,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96510",
+      "text": "Lucerne Hammer - Vermilion Pyre [EP] (2025)\nBands: Lucerne Hammer | Genres: Black Metal | Countries: CA",
+      "artist": "Lucerne Hammer",
+      "title": "Vermilion Pyre [EP] (2025)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96510",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T11:08:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/dajyBuizCqK.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1630,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96509",
+      "text": "Civil Carnage - Abomination In The House Of God (1998)\nBands: Civil Carnage | Genres: Brutal Death Metal | Countries: CA",
+      "artist": "Civil Carnage",
+      "title": "Abomination In The House Of God (1998)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96509",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-13T09:42:46.000Z",
+      "notified": false,
+      "coverUrl": "covers/gMd2YDSVFSF.webp",
+      "createdAt": "2026-12-13T23:03:04.204Z",
+      "source": "deathgrind",
+      "id": 1629,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ixnxwrzck4",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nDUSK CHAPEL - Asleep 🇺🇦⚛️\n\n5th album from Donetsk, Ukrainian Progressive Death Metal outfit⚛️FFO: Cynic/Death/Sadist\n\nBC➡️duskchapel.bandcamp.com/album/asleep ⚛️\n\n#DuskChapel #Asleep #ProgressiveDeathMetal #DDDDec12 #KMäN",
@@ -71,7 +346,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-12T20:09:40.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/UCe2wK0Ra5a.webp",
+      "coverUrl": "covers/UCe2wK0Ra5a.webp",
       "createdAt": "2026-12-13T07:27:15.449Z",
       "source": "deathgrind",
       "id": 1628,
