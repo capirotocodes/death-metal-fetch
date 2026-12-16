@@ -1,9 +1,67 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4rm7oqvjklv",
-  "updatedAt": "2026-12-16T15:14:19.615Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4swfnwxaslv",
+  "updatedAt": "2026-12-16T22:40:22.061Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96571",
+      "text": "Nailgut - Distorted Perceptions Of Reality [EP] (2024)\nBands: Nailgut | Genres: Deathgrind | Countries: CA",
+      "artist": "Nailgut",
+      "title": "Distorted Perceptions Of Reality [EP] (2024)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96571",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T22:35:48.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/e2lVuC5wIf4.webp",
+      "createdAt": "2026-12-16T22:40:22.061Z",
+      "source": "deathgrind",
+      "id": 1705,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96570",
+      "text": "Dissolved - Fervorlously Decapitated With Instant Precision [EP] (2016)\nBands: Dissolved | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Dissolved",
+      "title": "Fervorlously Decapitated With Instant Precision [EP] (2016)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96570",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T19:00:39.000Z",
+      "notified": false,
+      "coverUrl": "covers/D4uCeEU5Zap.webp",
+      "createdAt": "2026-12-16T22:40:22.061Z",
+      "source": "deathgrind",
+      "id": 1704,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96569",
+      "text": "Tormento - Massacre Malígno Dos Tolos - Moribundos Decompostos Exumados (2026)\nBands: Tormento | Genres: Grindcore | Countries: BR",
+      "artist": "Tormento",
+      "title": "Massacre Malígno Dos Tolos - Moribundos Decompostos Exumados (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96569",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T17:59:53.000Z",
+      "notified": false,
+      "coverUrl": "covers/Gc0p44s-oY6.webp",
+      "createdAt": "2026-12-16T22:40:22.061Z",
+      "source": "deathgrind",
+      "id": 1703,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96561",
       "text": "Gorelust - Sorry For Goregrinding (2026)\nBands: Gorelust | Genres: Goregrind | Countries: TR",
@@ -17,7 +75,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-16T14:55:20.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/colon6uDQu6.webp",
+      "coverUrl": "covers/colon6uDQu6.webp",
       "createdAt": "2026-12-16T15:14:19.615Z",
       "source": "deathgrind",
       "id": 1702,
