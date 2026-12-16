@@ -1,9 +1,105 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qmtc6o62lv",
-  "updatedAt": "2026-12-16T03:53:51.844Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4rm7oqvjklv",
+  "updatedAt": "2026-12-16T15:14:19.615Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96561",
+      "text": "Gorelust - Sorry For Goregrinding (2026)\nBands: Gorelust | Genres: Goregrind | Countries: TR",
+      "artist": "Gorelust",
+      "title": "Sorry For Goregrinding (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96561",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T14:55:20.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/colon6uDQu6.webp",
+      "createdAt": "2026-12-16T15:14:19.615Z",
+      "source": "deathgrind",
+      "id": 1702,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96568",
+      "text": "Necrosectomy - Live At The Roisin Dubh 27/10/26 [Live] (2026)\nBands: Necrosectomy | Genres: Goregrind, Deathgrind | Countries: IE",
+      "artist": "Necrosectomy",
+      "title": "Live At The Roisin Dubh 27/10/26 [Live] (2026)",
+      "genres": [
+        "Goregrind",
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96568",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T14:47:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/Mq8EJHGBbLn.webp",
+      "createdAt": "2026-12-16T15:14:19.615Z",
+      "source": "deathgrind",
+      "id": 1701,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96567",
+      "text": "Rotify - From Flesh To Ashes (2026)\nBands: Rotify | Genres: Death Metal | Countries: ES",
+      "artist": "Rotify",
+      "title": "From Flesh To Ashes (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96567",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T12:05:23.000Z",
+      "notified": false,
+      "coverUrl": "covers/wC6vEOEXTpS.webp",
+      "createdAt": "2026-12-16T15:14:19.615Z",
+      "source": "deathgrind",
+      "id": 1700,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96565",
+      "text": "Corpse Knife - Advanced Stages Of Decomposition (2023)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Advanced Stages Of Decomposition (2023)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96565",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T08:06:20.000Z",
+      "notified": false,
+      "coverUrl": "covers/GhjNWi_Znqt.webp",
+      "createdAt": "2026-12-16T15:14:19.615Z",
+      "source": "deathgrind",
+      "id": 1699,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96566",
+      "text": "Cellar Fluids - Agonising Hymms To Horror [EP] (2026)\nBands: Cellar Fluids | Genres: Deathgrind | Countries: US",
+      "artist": "Cellar Fluids",
+      "title": "Agonising Hymms To Horror [EP] (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96566",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T07:39:12.000Z",
+      "notified": false,
+      "coverUrl": "covers/9Xmcyo5-Hh3.webp",
+      "createdAt": "2026-12-16T15:14:19.615Z",
+      "source": "deathgrind",
+      "id": 1698,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96564",
       "text": "A Walk Through Hell - Abusive Psychosis (2026)\nBands: A Walk Through Hell | Genres: Slamming Brutal Deathcore | Countries: US",
@@ -17,7 +113,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-16T01:10:11.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/tym2oqKF4dY.webp",
+      "coverUrl": "covers/tym2oqKF4dY.webp",
       "createdAt": "2026-12-16T03:53:51.844Z",
       "source": "deathgrind",
       "id": 1697,
