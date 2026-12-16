@@ -1,9 +1,352 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4nxkpohi2za",
-  "updatedAt": "2026-12-15T08:26:32.134Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qmtc6o62lv",
+  "updatedAt": "2026-12-16T03:53:51.844Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96564",
+      "text": "A Walk Through Hell - Abusive Psychosis (2026)\nBands: A Walk Through Hell | Genres: Slamming Brutal Deathcore | Countries: US",
+      "artist": "A Walk Through Hell",
+      "title": "Abusive Psychosis (2026)",
+      "genres": [
+        "Slamming Brutal Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96564",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T01:10:11.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/tym2oqKF4dY.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1697,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96563",
+      "text": "Low Budget Amputation - Bong Rips And Blast Beats [EP] (2026)\nBands: Low Budget Amputation | Genres: Slamming Brutal Death Metal | Countries: DE",
+      "artist": "Low Budget Amputation",
+      "title": "Bong Rips And Blast Beats [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96563",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T01:09:48.000Z",
+      "notified": false,
+      "coverUrl": "covers/YAmjlPH3xHj.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1696,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qmtc6o62lv",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 20th, 2027⬅️\n\nISVIDD - Iron Nocturne 🇸🇪💢   \n\nDebut album from Stockholm, Swedish Atmospheric/Melodic Black Metal project💢   \n\nBC➡️isvidd.bandcamp.com/track/scars-...💢*\n\n#Isvidd #IronNocturne #AtmosphericBlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qmtc6o62lv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T23:41:28.784Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreie77rhqlgit7ohgwjwkddgnkkgf7sotuw5bsqcpr2mxuy2w6qjm3y",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1685,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qmgerrx2lv",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️ \n➡️January 22nd, 2027⬅️\n\nCERTAIN DEMISE - Vicarious Sacrifice 🇧🇬💢\n\nDebut album from Sofia, Bulgarian Brutal Death Metal outfit💢\n\nYT➡️www.youtube.com/watch?v=5Cb1...💢*NT\n\n#CertainDemise #VicariousSacrifice #BrutalDeathMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qmgerrx2lv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T23:34:15.300Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibtmnrzllulqlqk4damjlnfvvs4kbbif5sj267cj4zzihixfeixpq",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1684,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qm7xwr7clv",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 22nd, 2027⬅️\n\nLIFESICK - When Brutality Becomes The Language 🇩🇰💢\n\n5th album from Fredericia, Danish Metallic Hardcore/Death Metal outfit💢   \n\nYT➡️www.youtube.com/watch?v=tgyx...💢\n\n#Lifesick #Brutality #MetalBlade #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qm7xwr7clv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T23:30:40.505Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihnjooxtp5x5rf3t5rhafo2ohe2hsawqv2os7ej72zo5nms7eba5i",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1683,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96562",
+      "text": "Fleshmower - Fleshmower [Compilation] (2026)\nBands: Fleshmower | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Fleshmower",
+      "title": "Fleshmower [Compilation] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96562",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T23:27:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/xQfN38-WtK6.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1695,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qlj4fdnclv",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 29th, 2027⬅️\n\nPTEROGLYPH - Sola 🇬🇧💢\n\n3rd album from Leeds, UK Progressive Melodic Death Metal outfit💢\n\nBC➡️pteroglyph.bandcamp.com/album/suffer💢\n\n#Pteroglyph #Sola #ProgressiveMelodicDeathMetal #SaNPRuk #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qlj4fdnclv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T23:17:53.425Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreicer5bqwo4zjn44cmuw2mg7y4njlad6n3n7y6ht2afhsitjxfv6r4",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1682,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qjb2xrqclv",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nFEEDING - Insurmountable Suffering 🇨🇦⚛️\n\nDebut album from Edmonton, Alberta, Canadian Death Metal outfit⚛️\n\nBC➡️nespitherecords.bandcamp.com/album/insurm... ⚛️\n\n#Feeding #InsurmountableSuffering #DeathMetal #DDDDec15 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qjb2xrqclv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T22:37:36.013Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreid42fwkei3yy73eucdslsd2xtvsah4xpopa44tcctwizyjyr65cd4",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1681,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4qhgq4w6klv",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nVOLCÁN - Funeral De Azufre 🇨🇴⚛️\n\nDebut album from Bogotá, Colombian Black/Thrash/Death Metal outfit⚛️\n\nBC➡️volcanmetal.bandcamp.com/album/funera... ⚛️\n\n#Volcán #FuneralDeAzufre #BlackThrashDeathMetal #VestigioRecords #DDDDec12 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4qhgq4w6klv",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-15T22:04:58.490Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreie5egslhzh2z54ys2527ezvmzdnyqqc7u5nxxtrvgj7jeubxu7a7q",
+      "createdAt": "2026-12-16T03:53:51.433Z",
+      "id": 1680,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96549",
+      "text": "Corpse Knife / Dissolved - Corpse Knife / Dissolved [Split] (2016)\nBands: Corpse Knife, Dissolved | Genres: Blackened Death Metal, Goregrind, Noise | Countries: US",
+      "artist": "Corpse Knife / Dissolved",
+      "title": "Corpse Knife / Dissolved [Split] (2016)",
+      "genres": [
+        "Blackened Death Metal",
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96549",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T21:34:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/EID10dUxCN_.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1694,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96560",
+      "text": "Liljevars Brann - Helja Kor (2024)\nBands: Liljevars Brann | Genres: Black Metal, Folk Metal | Countries: DE",
+      "artist": "Liljevars Brann",
+      "title": "Helja Kor (2024)",
+      "genres": [
+        "Black Metal",
+        "Folk Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96560",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T19:33:13.000Z",
+      "notified": false,
+      "coverUrl": "covers/TmmUgScoEq_.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1693,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96559",
+      "text": "Department Of Correction / Proletar - Department Of Correction / Proletar [Split] (2016)\nBands: Department Of Correction, Proletar | Genres: Grindcore, Deathgrind | Countries: FR, ID",
+      "artist": "Department Of Correction / Proletar",
+      "title": "Department Of Correction / Proletar [Split] (2016)",
+      "genres": [
+        "Grindcore",
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96559",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T19:13:11.000Z",
+      "notified": false,
+      "coverUrl": "covers/lMK3-Bsj_YY.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1692,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96558",
+      "text": "Monster Creamer - Libido (2026)\nBands: Monster Creamer | Genres: Goregrind | Countries: US",
+      "artist": "Monster Creamer",
+      "title": "Libido (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96558",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T19:12:19.000Z",
+      "notified": false,
+      "coverUrl": "covers/FOPI8beS-XS.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1691,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96556",
+      "text": "Shrivel Up / Born Backwards - Shrivel Up / Born Backwards [Split] (2020)\nBands: Shrivel Up, Born Backwards | Genres: Grindcore, Crust | Countries: US",
+      "artist": "Shrivel Up / Born Backwards",
+      "title": "Shrivel Up / Born Backwards [Split] (2020)",
+      "genres": [
+        "Grindcore",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96556",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T18:08:01.000Z",
+      "notified": false,
+      "coverUrl": "covers/BgTMThyPhbX.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1690,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96548",
+      "text": "Amputee Stillborn Molester - Slow Cannibalism Of Slut Meat After Hacking Her In Half (2022)\nBands: Amputee Stillborn Molester | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Amputee Stillborn Molester",
+      "title": "Slow Cannibalism Of Slut Meat After Hacking Her In Half (2022)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96548",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T16:22:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/5T3brXjks80.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1689,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96547",
+      "text": "Amputee Stillborn Molester - A Stillborn For A Sodomy Porn (2023)\nBands: Amputee Stillborn Molester | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Amputee Stillborn Molester",
+      "title": "A Stillborn For A Sodomy Porn (2023)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96547",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T16:22:34.000Z",
+      "notified": false,
+      "coverUrl": "covers/4nRhs61h5tT.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1688,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96555",
+      "text": "Anti-Tank - Only In Death Does Duty End [EP] (2026)\nBands: Anti-Tank | Genres: Death Metal | Countries: DE",
+      "artist": "Anti-Tank",
+      "title": "Only In Death Does Duty End [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96555",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T16:08:46.000Z",
+      "notified": false,
+      "coverUrl": "covers/vwMVacj9SSr.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1687,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96554",
+      "text": "Diuretic - Zero Days Without Incident [EP] (2024)\nBands: Diuretic | Genres: Grindcore | Countries: US",
+      "artist": "Diuretic",
+      "title": "Zero Days Without Incident [EP] (2024)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96554",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-15T15:48:42.000Z",
+      "notified": false,
+      "coverUrl": "covers/g57KWqRc9mI.webp",
+      "createdAt": "2026-12-16T03:53:51.844Z",
+      "source": "deathgrind",
+      "id": 1686,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96550",
       "text": "Doomed For Death - No Future (2026)\nBands: Doomed For Death | Genres: Death Metal, Doom Metal | Countries: US",
@@ -18,7 +361,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-15T07:32:27.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/AAg3F3jMvE3.webp",
+      "coverUrl": "covers/AAg3F3jMvE3.webp",
       "createdAt": "2026-12-15T08:26:32.134Z",
       "source": "deathgrind",
       "id": 1679,
