@@ -1,9 +1,28 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t3swwerkpz",
-  "updatedAt": "2026-12-17T02:52:04.800Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4u44srbcs2c",
+  "updatedAt": "2026-12-17T09:30:30.079Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96576",
+      "text": "Zaias - Dissanctified Dominion [EP] (2026)\nBands: Zaias | Genres: Death Metal | Countries: GU",
+      "artist": "Zaias",
+      "title": "Dissanctified Dominion [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96576",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T08:19:06.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/2VdSmWC7gr3.webp",
+      "createdAt": "2026-12-17T09:30:30.079Z",
+      "source": "deathgrind",
+      "id": 1713,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96574",
       "text": "Feast For Worms - Dead And Useless (2026)\nBands: Feast For Worms | Genres: Brutal Death Metal, Grindcore | Countries: RU",
@@ -18,7 +37,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-16T23:30:54.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/g4xu8jJckSa.webp",
+      "coverUrl": "covers/g4xu8jJckSa.webp",
       "createdAt": "2026-12-17T02:52:04.800Z",
       "source": "deathgrind",
       "id": 1712,
