@@ -1,9 +1,102 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4u44srbcs2c",
-  "updatedAt": "2026-12-17T09:30:30.079Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4udw4na3kce",
+  "updatedAt": "2026-12-17T16:01:46.157Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96578",
+      "text": "Catatonic Profanation - Anatomical Decay [EP] (2026)\nBands: Catatonic Profanation | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Catatonic Profanation",
+      "title": "Anatomical Decay [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96578",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T14:04:10.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/HhOqzsEYa6t.webp",
+      "createdAt": "2026-12-17T16:01:46.157Z",
+      "source": "deathgrind",
+      "id": 1718,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96577",
+      "text": "Morbidity - Cemetery Onslaught (2026)\nBands: Morbidity | Genres: Death Metal | Countries: US",
+      "artist": "Morbidity",
+      "title": "Cemetery Onslaught (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96577",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T13:55:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/Ygvpa7pkfV8.webp",
+      "createdAt": "2026-12-17T16:01:46.157Z",
+      "source": "deathgrind",
+      "id": 1717,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96575",
+      "text": "Malicious Onslaught - Brutal Gore (1994)\nBands: Malicious Onslaught | Genres: Death Metal | Countries: US",
+      "artist": "Malicious Onslaught",
+      "title": "Brutal Gore (1994)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96575",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T11:33:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/OfvcifXrpk7.webp",
+      "createdAt": "2026-12-17T16:01:46.157Z",
+      "source": "deathgrind",
+      "id": 1716,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4udsat22cce",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nSZIVILIZS - Totätänzer 🇨🇭⚛️\n\n2nd album from Bern, Swiss Black Metal outfit⚛️\n\nBC➡️dod-records.bandcamp.com/album/tot-t-...⚛️\n\n#Szivilizs #Totätänzer #BlackMetal #DominanceOfDarkness #DDDDec17 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4udsat22cce",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-17T11:10:29.077Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihvieheusklbrnn6dfageru26hvtjad3oebaftwyuskxqb3yty7k4",
+      "createdAt": "2026-12-17T16:01:45.897Z",
+      "id": 1715,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4udojtxusce",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nVEENLIJK - Waar Alle Hoop Verzuipt 🇳🇱⚛️\n\nDebut album from Amersfoort, Dutch Black Metal outfit⚛️\n\nBC➡️voidwandererproductions.bandcamp.com/album/waar-a... ⚛️\n\n#Veenlijk #WaarAlleHoopVerzuipt #BlackMetal #VWP #DDDDec17 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4udojtxusce",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-17T11:08:24.327Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreif56nmvwhipsd7r45pfqjopp6dvn4uzhieh3ridjc3rsn7gnqokze",
+      "createdAt": "2026-12-17T16:01:45.897Z",
+      "id": 1714,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96576",
       "text": "Zaias - Dissanctified Dominion [EP] (2026)\nBands: Zaias | Genres: Death Metal | Countries: GU",
@@ -17,7 +110,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-17T08:19:06.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/2VdSmWC7gr3.webp",
+      "coverUrl": "covers/2VdSmWC7gr3.webp",
       "createdAt": "2026-12-17T09:30:30.079Z",
       "source": "deathgrind",
       "id": 1713,
