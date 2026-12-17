@@ -2,8 +2,185 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4udw4na3kce",
-  "updatedAt": "2026-12-17T16:01:46.157Z",
+  "updatedAt": "2026-12-17T20:35:43.325Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96587",
+      "text": "Master - Slaves To Society [Remastered] (2022)\nBands: Master | Genres: Death Metal, Thrash Metal | Countries: US",
+      "artist": "Master",
+      "title": "Slaves To Society [Remastered] (2022)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96587",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:58:36.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/f5uDIRXcFeG.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1727,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96586",
+      "text": "Blood Red Throne - Blood Red Throne [Remastered] (2026)\nBands: Blood Red Throne | Genres: Death Metal | Countries: NO",
+      "artist": "Blood Red Throne",
+      "title": "Blood Red Throne [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96586",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:43:19.000Z",
+      "notified": false,
+      "coverUrl": "covers/7kGQcqyWJ6M.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1726,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96579",
+      "text": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma - Blood Splattered Bitches [EP] (2024)\nBands: Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma",
+      "title": "Blood Splattered Bitches [EP] (2024)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96579",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:32:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/rPCysOjdx1G.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1721,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96580",
+      "text": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma - Gorepocapypse [EP] (2024)\nBands: Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma",
+      "title": "Gorepocapypse [EP] (2024)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96580",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:32:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/CI3OqtaOYFV.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1722,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96582",
+      "text": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma - Internal Decay [EP] (2024)\nBands: Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Agonizing Excess Bowel Acid Dissolving the Intestines Causing Massive Organ Trauma",
+      "title": "Internal Decay [EP] (2024)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96582",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:32:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/BodFnIlZyTK.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1723,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96583",
+      "text": "Blood Red Throne - Affiliated With The Suffering [Remastered] (2026)\nBands: Blood Red Throne | Genres: Death Metal | Countries: NO",
+      "artist": "Blood Red Throne",
+      "title": "Affiliated With The Suffering [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96583",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:32:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/EONXo76uBVP.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1724,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96585",
+      "text": "Blood Red Throne - Brutalitarian Regime [Remastered] (2026)\nBands: Blood Red Throne | Genres: Death Metal | Countries: NO",
+      "artist": "Blood Red Throne",
+      "title": "Brutalitarian Regime [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96585",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:32:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/rr2wRw1zahf.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1725,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96584",
+      "text": "Espektro Animal - Sendero de engendros [EP] (2026)\nBands: Espektro Animal | Genres: Death Metal, Thrash Metal | Countries: CL",
+      "artist": "Espektro Animal",
+      "title": "Sendero de engendros [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96584",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T17:27:09.000Z",
+      "notified": false,
+      "coverUrl": "covers/djoaGVnUSQ9.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1720,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96581",
+      "text": "Violent Testimony - Annihilate [EP] (2026)\nBands: Violent Testimony | Genres: Deathgrind, Thrash Metal | Countries: US",
+      "artist": "Violent Testimony",
+      "title": "Annihilate [EP] (2026)",
+      "genres": [
+        "Deathgrind",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96581",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-17T16:58:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/aBUJ-Vw52vi.webp",
+      "createdAt": "2026-12-17T20:35:43.325Z",
+      "source": "deathgrind",
+      "id": 1719,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96578",
       "text": "Catatonic Profanation - Anatomical Decay [EP] (2026)\nBands: Catatonic Profanation | Genres: Brutal Death Metal | Countries: US",
@@ -17,7 +194,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-17T14:04:10.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/HhOqzsEYa6t.webp",
+      "coverUrl": "covers/HhOqzsEYa6t.webp",
       "createdAt": "2026-12-17T16:01:46.157Z",
       "source": "deathgrind",
       "id": 1718,
