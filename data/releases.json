@@ -1,9 +1,141 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4swfnwxaslv",
-  "updatedAt": "2026-12-16T22:40:22.061Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t3swwerkpz",
+  "updatedAt": "2026-12-17T02:52:04.800Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96574",
+      "text": "Feast For Worms - Dead And Useless (2026)\nBands: Feast For Worms | Genres: Brutal Death Metal, Grindcore | Countries: RU",
+      "artist": "Feast For Worms",
+      "title": "Dead And Useless (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96574",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T23:30:54.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/g4xu8jJckSa.webp",
+      "createdAt": "2026-12-17T02:52:04.800Z",
+      "source": "deathgrind",
+      "id": 1712,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96573",
+      "text": "Blessed Be - Dark Ages [EP] (2026)\nBands: Blessed Be | Genres: Death Metal, Hardcore | Countries: US",
+      "artist": "Blessed Be",
+      "title": "Dark Ages [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96573",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T23:23:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/zH0Ha5Hz4u3.webp",
+      "createdAt": "2026-12-17T02:52:04.800Z",
+      "source": "deathgrind",
+      "id": 1711,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t3swwerkpz",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️February 19th, 2027⬅️\n\nVAAKEVANDRING - Amen 🇳🇴💢\n\nDebut album from Nannestad, Norwegian Black Metal outfit💢\n\nBC➡️nordicmission.bandcamp.com/album/amen💢\n\n#Vaakevandring #Amen #BlackMetal #NordicMission #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4t3swwerkpz",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-16T23:15:02.582Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiaypclm6zvszquans4dkbs2zxaq5edzgrjxpyehondmuftgoddid4",
+      "createdAt": "2026-12-17T02:52:04.362Z",
+      "id": 1709,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96572",
+      "text": "Blessed Be - Death By A Thousand Cuts [EP] (2025)\nBands: Blessed Be | Genres: Death Metal, Hardcore | Countries: US",
+      "artist": "Blessed Be",
+      "title": "Death By A Thousand Cuts [EP] (2025)",
+      "genres": [
+        "Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96572",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-16T23:13:20.000Z",
+      "notified": false,
+      "coverUrl": "covers/u00tcnYzBtU.webp",
+      "createdAt": "2026-12-17T02:52:04.800Z",
+      "source": "deathgrind",
+      "id": 1710,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t3lxaouspz",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nBURNING CREATION - Breath Of Fire 🇵🇱⚛️\n\n2nd album from Żywiec, Silesia, Polish Melodic Death Metal outfit⚛️   \n\nBC➡️vianocturna.bandcamp.com/album/breath...⚛️\n\n#BurningCreation #BreathOfFire #MelodicDeathMetal #ViaNocturnaCom #DDDNov13 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4t3lxaouspz",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-16T23:11:08.039Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibyzhepk3lmxu7zobtlmcstitkqlktwpriwkjjrpin4mey37aikhu",
+      "createdAt": "2026-12-17T02:52:04.362Z",
+      "id": 1708,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t3grukakpz",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nFEOMATHAR - Atomic Warfare EP 🇵🇱⚛️\n\n5 Track EP from Gdynia, Polish Death Metal outfit⚛️\n\nBC➡️vianocturna.bandcamp.com/album/atomic... ⚛️\n\n#Feomathar #AtomicWarfare #DeathMetal #PolishDeathMetal #DDDOct16 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4t3grukakpz",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-16T23:08:14.626Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiag6gfbtmut3ubivqey6z47hcp4dbfyxdzb3hskoxuy3ti3vmsshy",
+      "createdAt": "2026-12-17T02:52:04.362Z",
+      "id": 1707,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4t32odrzkpz",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nNEMECIC - Endward And Southbound EP 🇫🇮⚛️\n\n7 Track EP from Jyväskylä, Finnish Melodic Death Metal outfit⚛️\n\nBC➡️nemecic.bandcamp.com/album/endwar...⚛️\n\n#Nemecic #EndwardAndSouthbound #MelodicDeathMetal #InverseRecords #DDDDec16 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4t32odrzkpz",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-16T23:01:28.278Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigwwxh2dk543gbld5jpnecfv32xlegp6xz46xnvdjvzthsachcfwu",
+      "createdAt": "2026-12-17T02:52:04.362Z",
+      "id": 1706,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96571",
       "text": "Nailgut - Distorted Perceptions Of Reality [EP] (2024)\nBands: Nailgut | Genres: Deathgrind | Countries: CA",
@@ -17,7 +149,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-16T22:35:48.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/e2lVuC5wIf4.webp",
+      "coverUrl": "covers/e2lVuC5wIf4.webp",
       "createdAt": "2026-12-16T22:40:22.061Z",
       "source": "deathgrind",
       "id": 1705,
