@@ -1,9 +1,128 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vv2p5ndr2i",
-  "updatedAt": "2026-12-18T04:51:27.556Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4wheyllxcce",
+  "updatedAt": "2026-12-18T11:03:54.315Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96598",
+      "text": "Putrid Soul - Dreams Of A Dead God [EP] (2026)\nBands: Putrid Soul | Genres: Death Metal | Countries: DE",
+      "artist": "Putrid Soul",
+      "title": "Dreams Of A Dead God [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96598",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:26:31.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/j30uAYpfeID.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1751,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96596",
+      "text": "Dread - Inherent Aggression [EP] (2025)\nBands: Dread | Genres: Deathgrind, Technical Death Metal | Countries: US",
+      "artist": "Dread",
+      "title": "Inherent Aggression [EP] (2025)",
+      "genres": [
+        "Deathgrind",
+        "Technical Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96596",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:23:06.000Z",
+      "notified": false,
+      "coverUrl": "covers/H9pC5BIypOO.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1750,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96595",
+      "text": "Karcaeri - Brides Of Deimos (2026)\nBands: Karcaeri | Genres: Brutal Death Metal, Goregrind | Countries: DE",
+      "artist": "Karcaeri",
+      "title": "Brides Of Deimos (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96595",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:22:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/7nUzs3pvOQN.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1749,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96594",
+      "text": "Carnal Excrement - Gorenoise From The Shitter (2012)\nBands: Carnal Excrement | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Carnal Excrement",
+      "title": "Gorenoise From The Shitter (2012)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96594",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:22:38.000Z",
+      "notified": false,
+      "coverUrl": "covers/oXgQUNIkr9g.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1748,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96593",
+      "text": "Echoes of Fallen - Echoes of Fallen [Demo] (2007)\nBands: Echoes of Fallen | Genres: Brutal Death Metal, Grindcore, Brutal Deathcore | Countries: US",
+      "artist": "Echoes of Fallen",
+      "title": "Echoes of Fallen [Demo] (2007)",
+      "genres": [
+        "Brutal Death Metal",
+        "Grindcore",
+        "Brutal Deathcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96593",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:22:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/cam6mfriTjb.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1747,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96597",
+      "text": "Necrofaga - Necrofaga Carna [EP] (2026)\nBands: Necrofaga | Genres: Death Metal | Countries: AR",
+      "artist": "Necrofaga",
+      "title": "Necrofaga Carna [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96597",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T08:15:23.000Z",
+      "notified": false,
+      "coverUrl": "covers/tNQK7jiXs_d.webp",
+      "createdAt": "2026-12-18T11:03:54.315Z",
+      "source": "deathgrind",
+      "id": 1746,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96592",
       "text": "Kimura Lock - Kimura Lock (2021)\nBands: Kimura Lock | Genres: Grindcore, Powerviolence | Countries: SG",
@@ -18,7 +137,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-18T04:35:06.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/mp5jW3Ru9dM.webp",
+      "coverUrl": "covers/mp5jW3Ru9dM.webp",
       "createdAt": "2026-12-18T04:51:27.556Z",
       "source": "deathgrind",
       "id": 1745,
