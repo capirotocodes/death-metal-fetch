@@ -1,9 +1,119 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4voe3pphu2d",
-  "updatedAt": "2026-12-17T23:55:53.186Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vv2p5ndr2i",
+  "updatedAt": "2026-12-18T04:51:27.556Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96592",
+      "text": "Kimura Lock - Kimura Lock (2021)\nBands: Kimura Lock | Genres: Grindcore, Powerviolence | Countries: SG",
+      "artist": "Kimura Lock",
+      "title": "Kimura Lock (2021)",
+      "genres": [
+        "Grindcore",
+        "Powerviolence"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96592",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T04:35:06.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/mp5jW3Ru9dM.webp",
+      "createdAt": "2026-12-18T04:51:27.556Z",
+      "source": "deathgrind",
+      "id": 1745,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vu62wqe42j",
+      "text": "FULL FORCE FRIDAY:🆕December 18th 2️⃣8️⃣🎧\n\nMORTICIDE - Morticide 🇺🇸⚛️\n\n3rd album release from Clifton Park, New York, U.S Death Metal outfit⚛️\n\nBC➡️morticide.bandcamp.com/album/cold-d...⚛️*Track only ATM\n\n#MorticideBand #DeathMetal #FFFDec18 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4vu62wqe42j",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-18T01:36:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreialt2z5b7sjzomztzt7ncx5nx7vlgnqfsfkya4lef6jgosn35ckh4",
+      "createdAt": "2026-12-18T04:51:26.880Z",
+      "id": 1744,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vst5cugz2d",
+      "text": "FULL FORCE FRIDAY:🆕December 18th 2️⃣5️⃣🎧\n\nDEPRECIATION - Life Downfall 🇮🇷⚛️\n\nNew album from Tehrean, Iranian Hardcore Punk/Death Metal project⚛️\n\nSPFY➡️open.spotify.com/album/3hX8ed...⚛️\n\n#Depreciation #LifeDownfall #HardcorePunk #DeathMetal #FFFDec18 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4vst5cugz2d",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-18T01:12:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreicz2f3fibasi64g33ufo2ac7hy5sxrsusm7jzsuz52sd35fyb3qye",
+      "createdAt": "2026-12-18T04:51:26.880Z",
+      "id": 1743,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vq5cfin72t",
+      "text": "FULL FORCE FRIDAY:🆕December 18th 1️⃣9️⃣🎧\n\nMARDUK - Ewig lebt der toten Tatenruhm 🇸🇪⚛️\n\n10 Track Live album from Norrköping, Swedish Black Metal legends⚛️*B.War Tribute\n\nBC➡️ marduktsi.bandcamp.com/album/ewig-l...⚛️\n\n#Marduk #EwigLebtDerTotenTatenruhm #BlackMetal #SinisterInt #FFFDec18 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4vq5cfin72t",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-18T00:24:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigl7nzoaus6jglcvfvzkqgvjtdc4ouzvvluqdqj6swca3b5sv6any",
+      "createdAt": "2026-12-18T04:51:26.880Z",
+      "id": 1742,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vpozmhke2j",
+      "text": "FULL FORCE FRIDAY:🆕December 18th 1️⃣8️⃣🎧\n\nFRAXINUS - Fraxinus EP 🇺🇸⚛️\n\n4 Track EP from Central, California, U.S Atmospheric Black Metal ⚛️\n\nBC➡️fraxinususbm.bandcamp.com/album/fraxinus ⚛️\n\n#Fraxinus #AtmosphericBlackMetal #FFFDec18 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4vpozmhke2j",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-18T00:16:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidf7hwnz3ypxhfne2x4cnutb32p7etadnjuft7yctq3u4agw75d6q",
+      "createdAt": "2026-12-18T04:51:26.880Z",
+      "id": 1741,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4vosf6xoh2t",
+      "text": "FULL FORCE FRIDAY:🆕December 18th 1️⃣6️⃣🎧\n\nCATATONIC PROFANATION - Anatomical Decay EP 🇺🇸⚛️\n\n4 Track EP from Kentucky, U.S Brutal Death Metal outfit⚛️\n\nBC➡️catatonicprofanation.bandcamp.com/album/anatom... ⚛️\n\n#CatatonicProfanation #AnatomicalDecay #BrutalDeathMetal #FFFDec18 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n4vosf6xoh2t",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidgv2jju5tvw3gxgj7rayuydaksmhgwxmbumakbw4wtfknuxarbau",
+      "createdAt": "2026-12-18T04:51:26.880Z",
+      "id": 1740,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4voe3pphu2d",
       "text": "FULL FORCE FRIDAY:🆕December 18th 1️⃣5️⃣🎧\n\nHERNE - What the Mists of Time Forever Cloak 🇬🇧⚛️\n\n2nd album (13 years on) from UK Atmospheric/Pagan Black Metal project⚛️\n\nBC➡️ herneslair.bandcamp.com/album/what-t...⚛️\n\n#Herne #WhatTheMistsOfTimeForeverCloak #PaganBlackMetal #FFFDec18 #KMäN",
@@ -53,7 +163,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-17T23:15:53.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/FOXbFkWDYi5.webp",
+      "coverUrl": "covers/FOXbFkWDYi5.webp",
       "createdAt": "2026-12-17T23:55:53.186Z",
       "source": "deathgrind",
       "id": 1739,
