@@ -2,8 +2,104 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4wheyllxcce",
-  "updatedAt": "2026-12-18T11:03:54.315Z",
+  "updatedAt": "2026-12-18T16:48:31.026Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96603",
+      "text": "Obscure Infinity - Total Complete Obscurity [Compilation] (2026)\nBands: Obscure Infinity | Genres: Death Metal | Countries: SE",
+      "artist": "Obscure Infinity",
+      "title": "Total Complete Obscurity [Compilation] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96603",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T16:40:41.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/4anUhCLTnqa.webp",
+      "createdAt": "2026-12-18T16:48:31.026Z",
+      "source": "deathgrind",
+      "id": 1756,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96602",
+      "text": "Carnal Excrement - Rank Corpse Concupiscence (2022)\nBands: Carnal Excrement | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Carnal Excrement",
+      "title": "Rank Corpse Concupiscence (2022)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96602",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T16:39:05.000Z",
+      "notified": false,
+      "coverUrl": "covers/S1TFcY_xv_L.webp",
+      "createdAt": "2026-12-18T16:48:31.026Z",
+      "source": "deathgrind",
+      "id": 1755,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96599",
+      "text": "Humatha - Praecones Ultimi Spiritus [EP] (2026)\nBands: Humatha | Genres: Deathgrind | Countries: BR",
+      "artist": "Humatha",
+      "title": "Praecones Ultimi Spiritus [EP] (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96599",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T16:02:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/9wh8bfbINsG.webp",
+      "createdAt": "2026-12-18T16:48:31.026Z",
+      "source": "deathgrind",
+      "id": 1754,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96601",
+      "text": "Mortua - The Cranial Infestation Of Carnivorous Insects [EP] (2026)\nBands: Mortua | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Mortua",
+      "title": "The Cranial Infestation Of Carnivorous Insects [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96601",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T14:33:35.000Z",
+      "notified": false,
+      "coverUrl": "covers/q2NmKnS07Sn.webp",
+      "createdAt": "2026-12-18T16:48:31.026Z",
+      "source": "deathgrind",
+      "id": 1753,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96600",
+      "text": "Satanic Black Blood - Eden Envenomed [EP] (2026)\nBands: Satanic Black Blood | Genres: Blackened Death Metal | Countries: DE",
+      "artist": "Satanic Black Blood",
+      "title": "Eden Envenomed [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96600",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T12:10:39.000Z",
+      "notified": false,
+      "coverUrl": "covers/wt7GeNSLKEw.webp",
+      "createdAt": "2026-12-18T16:48:31.026Z",
+      "source": "deathgrind",
+      "id": 1752,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96598",
       "text": "Putrid Soul - Dreams Of A Dead God [EP] (2026)\nBands: Putrid Soul | Genres: Death Metal | Countries: DE",
@@ -17,7 +113,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-18T08:26:31.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/j30uAYpfeID.webp",
+      "coverUrl": "covers/j30uAYpfeID.webp",
       "createdAt": "2026-12-18T11:03:54.315Z",
       "source": "deathgrind",
       "id": 1751,
