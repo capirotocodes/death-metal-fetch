@@ -2,8 +2,88 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4wheyllxcce",
-  "updatedAt": "2026-12-18T16:48:31.026Z",
+  "updatedAt": "2026-12-18T21:00:56.467Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96608",
+      "text": "Gnawing - Human Nature (2026)\nBands: Gnawing | Genres: Grindcore, Crust | Countries: PH",
+      "artist": "Gnawing",
+      "title": "Human Nature (2026)",
+      "genres": [
+        "Grindcore",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96608",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T19:10:24.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/QC_J7xjs0uV.webp",
+      "createdAt": "2026-12-18T21:00:56.467Z",
+      "source": "deathgrind",
+      "id": 1760,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96607",
+      "text": "Soulbreach - Soulbreach [EP] (2026)\nBands: Soulbreach | Genres: Death Metal, Thrash Metal, Hardcore | Countries: US",
+      "artist": "Soulbreach",
+      "title": "Soulbreach [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96607",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T19:00:36.000Z",
+      "notified": false,
+      "coverUrl": "covers/C9abgpTp8mP.webp",
+      "createdAt": "2026-12-18T21:00:56.467Z",
+      "source": "deathgrind",
+      "id": 1759,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96605",
+      "text": "Postmortem Gore Orgy - Diseased, Dismembered and Discarded (2023)\nBands: Postmortem Gore Orgy | Genres: Goregrind, Noise | Countries: US",
+      "artist": "Postmortem Gore Orgy",
+      "title": "Diseased, Dismembered and Discarded (2023)",
+      "genres": [
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96605",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T18:36:14.000Z",
+      "notified": false,
+      "coverUrl": "covers/3SMhXGjnlen.webp",
+      "createdAt": "2026-12-18T21:00:56.467Z",
+      "source": "deathgrind",
+      "id": 1758,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96606",
+      "text": "Whirlpool Of Blood - Antología de la perversion (2026)\nBands: Whirlpool Of Blood | Genres: Deathgrind | Countries: ES",
+      "artist": "Whirlpool Of Blood",
+      "title": "Antología de la perversion (2026)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96606",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-18T18:30:22.000Z",
+      "notified": false,
+      "coverUrl": "covers/3KOa_3BuA8t.webp",
+      "createdAt": "2026-12-18T21:00:56.467Z",
+      "source": "deathgrind",
+      "id": 1757,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96603",
       "text": "Obscure Infinity - Total Complete Obscurity [Compilation] (2026)\nBands: Obscure Infinity | Genres: Death Metal | Countries: SE",
@@ -17,7 +97,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-18T16:40:41.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/4anUhCLTnqa.webp",
+      "coverUrl": "covers/4anUhCLTnqa.webp",
       "createdAt": "2026-12-18T16:48:31.026Z",
       "source": "deathgrind",
       "id": 1756,
