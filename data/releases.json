@@ -2,8 +2,179 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ya2vo44cce",
-  "updatedAt": "2026-12-19T00:22:29.187Z",
+  "updatedAt": "2026-12-19T11:02:40.067Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96609",
+      "text": "Intrudecock - Demo 2010\nBands: Intrudecock | Genres: Brutal Death Metal | Countries: TH",
+      "artist": "Intrudecock",
+      "title": "Demo 2010",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96609",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T10:56:04.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/qmu-S6f_csh.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1775,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96617",
+      "text": "World Eaters - Hounds Of Blood (2025)\nBands: World Eaters | Genres: Death Metal | Countries: CA",
+      "artist": "World Eaters",
+      "title": "Hounds Of Blood (2025)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96617",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T10:55:37.000Z",
+      "notified": false,
+      "coverUrl": "covers/cgYMKAqV_jz.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1774,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96616",
+      "text": "Cynocephalus - Philomela [EP] (2026)\nBands: Cynocephalus | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Cynocephalus",
+      "title": "Philomela [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96616",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T10:43:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/whCPZ0NDEfD.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1773,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96615",
+      "text": "Blood Red Throne - Union Of Flesh And Machine [Remastered] (2026)\nBands: Blood Red Throne | Genres: Death Metal | Countries: NO",
+      "artist": "Blood Red Throne",
+      "title": "Union Of Flesh And Machine [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96615",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T09:06:30.000Z",
+      "notified": false,
+      "coverUrl": "covers/x267qPDGBz7.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1772,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96614",
+      "text": "Corpse Knife - Multiple Maggot Injections [EP] (2024)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Multiple Maggot Injections [EP] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96614",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T08:28:14.000Z",
+      "notified": false,
+      "coverUrl": "covers/qSnRNp3Dt1X.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1771,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96613",
+      "text": "Corpse Knife - Mansion of Murder [Demo] (2021)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Mansion of Murder [Demo] (2021)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96613",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T08:28:06.000Z",
+      "notified": false,
+      "coverUrl": "covers/R9FKh4EPFA6.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1770,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96612",
+      "text": "Corpse Knife - Beyond Disgusting and Obscene (2023)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Beyond Disgusting and Obscene (2023)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96612",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T08:27:55.000Z",
+      "notified": false,
+      "coverUrl": "covers/eE0LqaiWy_d.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1769,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96611",
+      "text": "Intrepid Corpse - Festering Subconscoius [EP] (2020)\nBands: Intrepid Corpse | Genres: Grindcore | Countries: PF",
+      "artist": "Intrepid Corpse",
+      "title": "Festering Subconscoius [EP] (2020)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96611",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T08:26:54.000Z",
+      "notified": false,
+      "coverUrl": "covers/6J9dmgNUSfU.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1768,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96610",
+      "text": "Visceral - The Tree of Venomous Fruit (2022)\nBands: Visceral | Genres: Deathgrind | Countries: PT",
+      "artist": "Visceral",
+      "title": "The Tree of Venomous Fruit (2022)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96610",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T08:26:30.000Z",
+      "notified": false,
+      "coverUrl": "covers/2CwBIzbK-JE.webp",
+      "createdAt": "2026-12-19T11:02:40.067Z",
+      "source": "deathgrind",
+      "id": 1767,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ya2vo44cce",
       "text": "FULL FORCE FRIDAY:🆕December 18th ENCORE!🎧\n\nALTAR OF I - Apotheosis 🇦🇹⚛️\n\nSecond album from Klagenfurt, Austrian Melodic Death Metal / Metalcore outfit⚛️\n\nBC➡️altarofiofficial.bandcamp.com/album/apothe... ⚛️\n\n#AltarOfI #Apotheosis #MelodicDeathMetal #Metalcore #FFFDec18 #KMäN",
@@ -127,7 +298,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-18T19:10:24.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/QC_J7xjs0uV.webp",
+      "coverUrl": "covers/QC_J7xjs0uV.webp",
       "createdAt": "2026-12-18T21:00:56.467Z",
       "source": "deathgrind",
       "id": 1760,
