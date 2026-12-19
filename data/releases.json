@@ -2,8 +2,105 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ya2vo44cce",
-  "updatedAt": "2026-12-19T15:56:33.172Z",
+  "updatedAt": "2026-12-19T19:41:02.126Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96631",
+      "text": "BxSxRx - Small Archives Of Pig [Compilation] (2019)\nBands: BxSxRx | Genres: Grindcore | Countries: NO",
+      "artist": "BxSxRx",
+      "title": "Small Archives Of Pig [Compilation] (2019)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96631",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T19:33:52.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/8G06dkhqI8K.webp",
+      "createdAt": "2026-12-19T19:41:02.126Z",
+      "source": "deathgrind",
+      "id": 1790,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96630",
+      "text": "Gnawing - Vermin Worship (2026)\nBands: Gnawing | Genres: Grindcore, Crust | Countries: PH",
+      "artist": "Gnawing",
+      "title": "Vermin Worship (2026)",
+      "genres": [
+        "Grindcore",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96630",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T18:52:52.000Z",
+      "notified": false,
+      "coverUrl": "covers/XF_R76otsbd.webp",
+      "createdAt": "2026-12-19T19:41:02.126Z",
+      "source": "deathgrind",
+      "id": 1789,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96629",
+      "text": "Gnawing - Death Absurd (2025)\nBands: Gnawing | Genres: Grindcore, Crust | Countries: PH",
+      "artist": "Gnawing",
+      "title": "Death Absurd (2025)",
+      "genres": [
+        "Grindcore",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96629",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T18:47:49.000Z",
+      "notified": false,
+      "coverUrl": "covers/lM4NxeFuwn0.webp",
+      "createdAt": "2026-12-19T19:41:02.126Z",
+      "source": "deathgrind",
+      "id": 1788,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96628",
+      "text": "Viogression - On The Eve Of Battle [EP] (2026)\nBands: Viogression | Genres: Death Metal | Countries: US",
+      "artist": "Viogression",
+      "title": "On The Eve Of Battle [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96628",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T18:01:35.000Z",
+      "notified": false,
+      "coverUrl": "covers/YTg2kCqeetT.webp",
+      "createdAt": "2026-12-19T19:41:02.126Z",
+      "source": "deathgrind",
+      "id": 1787,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96627",
+      "text": "Plague Rages / Obitto - Obitto / Plague Rages [Split] (2024)\nBands: Plague Rages, Obitto | Genres: Grindcore | Countries: BR",
+      "artist": "Plague Rages / Obitto",
+      "title": "Obitto / Plague Rages [Split] (2024)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96627",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T17:20:36.000Z",
+      "notified": false,
+      "coverUrl": "covers/8MobM-g6RNp.webp",
+      "createdAt": "2026-12-19T19:41:02.126Z",
+      "source": "deathgrind",
+      "id": 1786,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96626",
       "text": "Fetal Speedball - Fermented Mutation Consumation [Demo] (2023)\nBands: Fetal Speedball | Genres: Blackened Death Metal, Deathgrind | Countries: US",
@@ -18,7 +115,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-19T15:39:54.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/FwM7ARs9ltg.webp",
+      "coverUrl": "covers/FwM7ARs9ltg.webp",
       "createdAt": "2026-12-19T15:56:33.172Z",
       "source": "deathgrind",
       "id": 1785,
