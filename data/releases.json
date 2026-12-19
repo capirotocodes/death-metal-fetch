@@ -1,9 +1,101 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n4ya2vo44cce",
-  "updatedAt": "2026-12-19T19:41:02.126Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52iderqv2ce",
+  "updatedAt": "2026-12-19T22:35:52.202Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96633",
+      "text": "Lust Of Decay - Infesting The Exhumed [Reissue] (2026)\nBands: Lust Of Decay | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Lust Of Decay",
+      "title": "Infesting The Exhumed [Reissue] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96633",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T22:35:04.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/mTjqlYbPEX6.webp",
+      "createdAt": "2026-12-19T22:35:52.202Z",
+      "source": "deathgrind",
+      "id": 1795,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52i7sopusce",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 22nd, 2027⬅️\n\nTHROUGH MISTS - Through Mists 🇨🇦💢\n\n11th album from Montreal, Quebec, Canadian Experimental Black/Death Metal project💢\n\nBC➡️throughmists.bandcamp.com/album/throug... 💢\n\n#ThroughMists #ExperimentalBlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n52i7sopusce",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-19T21:45:37.415Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreifobmdrbbm2q6fpsa7wvdzq7t3tbjp67ry6uix56tu2upc2adedgu",
+      "createdAt": "2026-12-19T22:35:51.805Z",
+      "id": 1793,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52i226uzkce",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️March 12th, 2027⬅️\n\nSECOND TO SUN - Immortal Art 🇷🇺💢\n\n9th album from Saint Petersburg, Russian Melodic Black/Death Metal outfit💢\n\nBC➡️secondtosun.bandcamp.com/album/immort... 💢\n\n#SecondToSun #ImmortalArt #MelodicBlackDeath #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n52i226uzkce",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-19T21:42:23.958Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidkvgv6qtdgmrqaemmneqsmmtglz3aw6khtpn3zcn257tnjr6y6nu",
+      "createdAt": "2026-12-19T22:35:51.805Z",
+      "id": 1792,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52hl2psj2ce",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nLAPIDIFIED - Dark Carnal Reminiscence 🌐⚛️\n\n5 Track EP from International Brutal Death Metal outfit⚛️\n\nBC➡️rottenmusic.bandcamp.com/album/dark-c...⚛️\n\n#Lapidified #DarkCarnalReminiscence #BrutalDeathMetal #RottenMusic #DDDDec19 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n52hl2psj2ce",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-19T21:34:01.196Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiax45tc5ciiyvirln5tudj7utun53rpecrrrr27wkiykpzcg3p7gu",
+      "createdAt": "2026-12-19T22:35:51.805Z",
+      "id": 1791,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96632",
+      "text": "Parasitic Infection - The Cruel Age [EP] (2025)\nBands: Parasitic Infection | Genres: Slamming Brutal Death Metal | Countries: PK",
+      "artist": "Parasitic Infection",
+      "title": "The Cruel Age [EP] (2025)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96632",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-19T20:24:29.000Z",
+      "notified": false,
+      "coverUrl": "covers/Jbu0bwk6hc4.webp",
+      "createdAt": "2026-12-19T22:35:52.202Z",
+      "source": "deathgrind",
+      "id": 1794,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96631",
       "text": "BxSxRx - Small Archives Of Pig [Compilation] (2019)\nBands: BxSxRx | Genres: Grindcore | Countries: NO",
@@ -17,7 +109,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-19T19:33:52.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/8G06dkhqI8K.webp",
+      "coverUrl": "covers/8G06dkhqI8K.webp",
       "createdAt": "2026-12-19T19:41:02.126Z",
       "source": "deathgrind",
       "id": 1790,
