@@ -2,8 +2,127 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52lyk3pskce",
-  "updatedAt": "2026-12-20T07:01:02.159Z",
+  "updatedAt": "2026-12-20T13:12:40.078Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96639",
+      "text": "Absu - Barathrum: V.I.T.R.I.O.L. [Remastered] (2024)\nBands: Absu | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Absu",
+      "title": "Barathrum: V.I.T.R.I.O.L. [Remastered] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96639",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T13:10:12.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/vQCpmAJw_6I.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1802,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96638",
+      "text": "Incubus - Serpent Temptation (1996)\nBands: Incubus | Genres: Death Metal, Thrash Metal | Countries: US",
+      "artist": "Incubus",
+      "title": "Serpent Temptation (1996)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96638",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T13:09:47.000Z",
+      "notified": false,
+      "coverUrl": "covers/SvHiMQZ4aLR.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1801,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96641",
+      "text": "Satanic Empire / Goatkrieg - Infernal Warmaster [Split] (2024)\nBands: Satanic Empire, Goatkrieg | Genres: Black Metal, Death Metal | Countries: BR, DE",
+      "artist": "Satanic Empire / Goatkrieg",
+      "title": "Infernal Warmaster [Split] (2024)",
+      "genres": [
+        "Black Metal",
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96641",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T12:56:04.000Z",
+      "notified": false,
+      "coverUrl": "covers/pXyCsecLvz4.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1800,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96640",
+      "text": "Deviated Instinct - Scavenger Gospel [EP] (2026)\nBands: Deviated Instinct | Genres: Death Metal, Thrash Metal, Crust | Countries: GB",
+      "artist": "Deviated Instinct",
+      "title": "Scavenger Gospel [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96640",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T11:28:48.000Z",
+      "notified": false,
+      "coverUrl": "covers/ebiHIG605Pc.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1799,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96636",
+      "text": "S.N.A.K.E.S. - Harsh Tokes 4 Ugly Folks (2018)\nBands: S.N.A.K.E.S. | Genres: Grindcore, Powerviolence | Countries: US",
+      "artist": "S.N.A.K.E.S.",
+      "title": "Harsh Tokes 4 Ugly Folks (2018)",
+      "genres": [
+        "Grindcore",
+        "Powerviolence"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96636",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T08:19:11.000Z",
+      "notified": false,
+      "coverUrl": "covers/nkgUxtgwYLp.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1798,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96635",
+      "text": "Morbid Axe - Grind Up Your Ass [Limited Edition] (2007)\nBands: Morbid Axe | Genres: Deathgrind | Countries: JP",
+      "artist": "Morbid Axe",
+      "title": "Grind Up Your Ass [Limited Edition] (2007)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96635",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T08:18:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/FHtukSWmlC-.webp",
+      "createdAt": "2026-12-20T13:12:40.078Z",
+      "source": "deathgrind",
+      "id": 1797,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96634",
       "text": "Parasitic Encephalitis - A Seasons Beatings II: Frosty&apos;s Revenge [EP] (2026)\nBands: Parasitic Encephalitis | Genres: Slamming Brutal Death Metal | Countries: GB",
@@ -17,7 +136,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-20T01:56:08.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/QewzRrBzevV.webp",
+      "coverUrl": "covers/QewzRrBzevV.webp",
       "createdAt": "2026-12-20T07:01:02.159Z",
       "source": "deathgrind",
       "id": 1796,
