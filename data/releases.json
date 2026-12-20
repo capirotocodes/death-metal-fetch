@@ -2,8 +2,46 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52lyk3pskce",
-  "updatedAt": "2026-12-20T13:12:40.078Z",
+  "updatedAt": "2026-12-20T17:50:00.153Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96643",
+      "text": "Mortuary - Eradicate (1998)\nBands: Mortuary | Genres: Death Metal | Countries: FR",
+      "artist": "Mortuary",
+      "title": "Eradicate (1998)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96643",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T16:19:27.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/efrXAyuRfnc.webp",
+      "createdAt": "2026-12-20T17:50:00.153Z",
+      "source": "deathgrind",
+      "id": 1804,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96642",
+      "text": "Mordicus - Dances From Left (1993)\nBands: Mordicus | Genres: Death Metal | Countries: FI",
+      "artist": "Mordicus",
+      "title": "Dances From Left (1993)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96642",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T16:19:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/10K9VKDtpfD.webp",
+      "createdAt": "2026-12-20T17:50:00.153Z",
+      "source": "deathgrind",
+      "id": 1803,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96639",
       "text": "Absu - Barathrum: V.I.T.R.I.O.L. [Remastered] (2024)\nBands: Absu | Genres: Blackened Death Metal | Countries: US",
@@ -17,7 +55,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-20T13:10:12.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/vQCpmAJw_6I.webp",
+      "coverUrl": "covers/vQCpmAJw_6I.webp",
       "createdAt": "2026-12-20T13:12:40.078Z",
       "source": "deathgrind",
       "id": 1802,
