@@ -2,8 +2,85 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n52lyk3pskce",
-  "updatedAt": "2026-12-20T17:50:00.153Z",
+  "updatedAt": "2026-12-20T21:21:23.013Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96648",
+      "text": "Hydrocephalic Excavation - Unconventionally Reinstating Bio-Cystic Hemispheres [EP] (2026)\nBands: Hydrocephalic Excavation | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Hydrocephalic Excavation",
+      "title": "Unconventionally Reinstating Bio-Cystic Hemispheres [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96648",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T20:45:43.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/dD1sNc2f-5U.webp",
+      "createdAt": "2026-12-20T21:21:23.013Z",
+      "source": "deathgrind",
+      "id": 1808,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96647",
+      "text": "Frothing - Twin Totem Skewers [EP] (2026)\nBands: Frothing | Genres: Brutal Death Metal | Countries: DE",
+      "artist": "Frothing",
+      "title": "Twin Totem Skewers [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96647",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T20:33:47.000Z",
+      "notified": false,
+      "coverUrl": "covers/G10CgbO_0Yk.webp",
+      "createdAt": "2026-12-20T21:21:23.013Z",
+      "source": "deathgrind",
+      "id": 1807,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96646",
+      "text": "Blast Casualties - Demo 2026\nBands: Blast Casualties | Genres: Brutal Death Metal | Countries: RU",
+      "artist": "Blast Casualties",
+      "title": "Demo 2026",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96646",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T20:23:29.000Z",
+      "notified": false,
+      "coverUrl": "covers/ul8fL4kWF_Z.webp",
+      "createdAt": "2026-12-20T21:21:23.013Z",
+      "source": "deathgrind",
+      "id": 1806,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96645",
+      "text": "55Gore - Decadent Accumulation Of Decade Long Debauchery Composed In Sanguine Hue Permeating From Verses That Reek Of Shit And Piss (2026)\nBands: 55Gore | Genres: Brutal Death Metal, Goregrind | Countries: FI",
+      "artist": "55Gore",
+      "title": "Decadent Accumulation Of Decade Long Debauchery Composed In Sanguine Hue Permeating From Verses That Reek Of Shit And Piss (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96645",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-20T19:07:20.000Z",
+      "notified": false,
+      "coverUrl": "covers/-LF9N5pmJJK.webp",
+      "createdAt": "2026-12-20T21:21:23.013Z",
+      "source": "deathgrind",
+      "id": 1805,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96643",
       "text": "Mortuary - Eradicate (1998)\nBands: Mortuary | Genres: Death Metal | Countries: FR",
@@ -17,7 +94,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-20T16:19:27.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/efrXAyuRfnc.webp",
+      "coverUrl": "covers/efrXAyuRfnc.webp",
       "createdAt": "2026-12-20T17:50:00.153Z",
       "source": "deathgrind",
       "id": 1804,
