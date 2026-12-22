@@ -2,8 +2,47 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5aqwoi2ksbq",
-  "updatedAt": "2026-12-22T11:15:13.131Z",
+  "updatedAt": "2026-12-22T18:02:30.285Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96664",
+      "text": "Violent Testimony - Devastate [EP] (2024)\nBands: Violent Testimony | Genres: Deathgrind, Thrash Metal | Countries: US",
+      "artist": "Violent Testimony",
+      "title": "Devastate [EP] (2024)",
+      "genres": [
+        "Deathgrind",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96664",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-22T16:52:27.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/k4lUoDBDP5y.webp",
+      "createdAt": "2026-12-22T18:02:30.285Z",
+      "source": "deathgrind",
+      "id": 1831,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96663",
+      "text": "Rotting Slab - Desecrate The Dead [Demo] (2016)\nBands: Rotting Slab | Genres: Death Metal | Countries: US",
+      "artist": "Rotting Slab",
+      "title": "Desecrate The Dead [Demo] (2016)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96663",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-22T16:07:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/n01HBzEhpLu.webp",
+      "createdAt": "2026-12-22T18:02:30.285Z",
+      "source": "deathgrind",
+      "id": 1830,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5aqwoi2ksbq",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nHEXAVALENT - Ascension Protocol 🇺🇸⚛️\n\n3 Track EP from South Carolina, U.S. Progressive/Technical Death Metal outfit⚛️\n\nBC➡️hexavalentdeath.bandcamp.com/album/ascens... ⚛️\n\n#Hexavalent #AscensionProtocol #ProgressiveTechnicalDeathMetal #vargheist #DDDDec22 #KMäN",
@@ -71,7 +110,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-22T07:39:57.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/yYxrISx4EP7.webp",
+      "coverUrl": "covers/yYxrISx4EP7.webp",
       "createdAt": "2026-12-22T11:15:13.131Z",
       "source": "deathgrind",
       "id": 1829,
