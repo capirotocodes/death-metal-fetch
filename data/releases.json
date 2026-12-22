@@ -1,9 +1,100 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n57t2qn7h2bq",
-  "updatedAt": "2026-12-22T03:49:48.213Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5aqwoi2ksbq",
+  "updatedAt": "2026-12-22T11:15:13.131Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5aqwoi2ksbq",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nHEXAVALENT - Ascension Protocol 🇺🇸⚛️\n\n3 Track EP from South Carolina, U.S. Progressive/Technical Death Metal outfit⚛️\n\nBC➡️hexavalentdeath.bandcamp.com/album/ascens... ⚛️\n\n#Hexavalent #AscensionProtocol #ProgressiveTechnicalDeathMetal #vargheist #DDDDec22 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5aqwoi2ksbq",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-22T09:37:33.119Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiaokymkhqesff35j55cjqf6yxp5lrjpichmh3gcsrgb4qgt5pal3u",
+      "createdAt": "2026-12-22T11:15:12.590Z",
+      "id": 1828,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5apryyg7sbq",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nTHE REVIVAL.. - Ложный Свет (False Light) 🇷🇺⚛️   \n\n2nd album from Kirovo-Chepetsk, Russian Black Metal outfit⚛️\n\nBC➡️morehate.bandcamp.com/album/false-... ⚛️\n\n#TheRevival #ЛожныйСвет #FalseLight #BlackMetal #MoreHateprod #DDDDec22 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5apryyg7sbq",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-22T09:17:02.627Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigpjmmqstvhrwbiqqll6ofdyxwkhdrkgxpenytfoi5vd4pqxhtkja",
+      "createdAt": "2026-12-22T11:15:12.590Z",
+      "id": 1827,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5amrgbzbcbq",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 29th, 2027⬅️\n\nMPAK - On Fear Will Conquer Us All 🇩🇪💢\n\n12th album from Cologne, German Atmospheric Black Metal outfit💢\n\nBC➡️mrakband.bandcamp.com/album/fear-w...💢\n\n#Mpak #OnFearWillConquerUsAll #AtmosphericBlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5amrgbzbcbq",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-22T08:23:01.793Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibw52ulhxsgz2ohg3oejoah7dwqdhkdv2oyjzp32kkwjqll4rgyua",
+      "createdAt": "2026-12-22T11:15:12.590Z",
+      "id": 1826,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96662",
+      "text": "Bleed Black - Hypovolemic Exsanguination [EP] (2026)\nBands: Bleed Black | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Bleed Black",
+      "title": "Hypovolemic Exsanguination [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96662",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-22T07:39:57.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/yYxrISx4EP7.webp",
+      "createdAt": "2026-12-22T11:15:13.131Z",
+      "source": "deathgrind",
+      "id": 1829,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5abpjinesbq",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 8th, 2027⬅️\n\nILLUSION OF FATE - Exsanguination EP 🇺🇸💢\n\n3 Track EP from Milwaukee, Wisconsin, U.S. Atmospheric/Blackened Death Metal outfit💢\n\nBC➡️illusionoffate.bandcamp.com/album/exsang... 💢\n\n#IllusionOfFate #Exsanguination #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5abpjinesbq",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-22T05:05:06.887Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiaecti27ht5rr2vib75d6nfr6d4b45uoh7vbinemmv443yj3r4bmy",
+      "createdAt": "2026-12-22T11:15:12.590Z",
+      "id": 1825,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n57shwwabcbq",
       "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️ \n➡️February 19th, 2027⬅️\n\nTHE HALO EFFECT - The Sum Of Us 🇸🇪💢\n\n3rd album from Gothenburg, Swedish Melodic Death Metal outfit💢\n\nBC➡️thehaloeffectse.bandcamp.com/album/the-su...💢*NT\n\n#thehaloeffectse #TheSumOfUs #MDM #NuclearBlastAus #TheUpcomingTerror27 #KMäN",
@@ -54,7 +145,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-21T20:25:18.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/DSHluFv_6J3.webp",
+      "coverUrl": "covers/DSHluFv_6J3.webp",
       "createdAt": "2026-12-21T22:58:31.979Z",
       "source": "deathgrind",
       "id": 1823,
