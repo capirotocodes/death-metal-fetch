@@ -2,8 +2,66 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5c6gptcecqs",
-  "updatedAt": "2026-12-22T23:12:08.360Z",
+  "updatedAt": "2026-12-23T03:22:34.088Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96667",
+      "text": "Gore-Chan - Human Chunk Eaters [EP] (2026)\nBands: Gore-Chan | Genres: Slamming Brutal Death Metal | Countries: BR",
+      "artist": "Gore-Chan",
+      "title": "Human Chunk Eaters [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96667",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T01:37:36.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/lKXhtebDqdH.webp",
+      "createdAt": "2026-12-23T03:22:34.088Z",
+      "source": "deathgrind",
+      "id": 1841,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96666",
+      "text": "Cross Thy Heart - Inconsolable Lividity (2026)\nBands: Cross Thy Heart | Genres: Slamming Brutal Death Metal, Hardcore | Countries: US",
+      "artist": "Cross Thy Heart",
+      "title": "Inconsolable Lividity (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96666",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T01:08:03.000Z",
+      "notified": false,
+      "coverUrl": "covers/EpkeUFrnezs.webp",
+      "createdAt": "2026-12-23T03:22:34.088Z",
+      "source": "deathgrind",
+      "id": 1840,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96665",
+      "text": "Bluntforcemurder - Bluntforcemurder [Promo] (2026)\nBands: Bluntforcemurder | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Bluntforcemurder",
+      "title": "Bluntforcemurder [Promo] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96665",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-22T23:17:36.000Z",
+      "notified": false,
+      "coverUrl": "covers/nFJ_KuRhs7A.webp",
+      "createdAt": "2026-12-23T03:22:34.088Z",
+      "source": "deathgrind",
+      "id": 1839,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5c6gptcecqs",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nHANDFUL OF HATE - Gruesome Splendour 🇮🇹⚛️\n\n2006 4th album reissue from Lucca, Tuscany, Italian Black Metal outfit⚛️\n\nBC➡️dusktone.bandcamp.com/album/grueso... ⚛️\n\n#HandfulOfHate #GruesomeSplendour #BlackMetal #dusktone #DDDDec21 #KMäN",
@@ -144,7 +202,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-22T16:52:27.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/k4lUoDBDP5y.webp",
+      "coverUrl": "covers/k4lUoDBDP5y.webp",
       "createdAt": "2026-12-22T18:02:30.285Z",
       "source": "deathgrind",
       "id": 1831,
