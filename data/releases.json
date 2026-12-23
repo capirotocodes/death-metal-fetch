@@ -1,9 +1,45 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5c6gptcecqs",
-  "updatedAt": "2026-12-23T03:22:34.088Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5cwjpavgcqs",
+  "updatedAt": "2026-12-23T10:44:36.123Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5cwjpavgcqs",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nMISTYFATE - Deceiver 🇨🇴 🇨🇦⚛️\n\n3rd album from Montreal, Canada-based Colombian Melodic Death Metal outfit⚛️\n\nBC➡️mistyfate.bandcamp.com/album/deceiver ⚛️\n\n#MistyFate #Deceiver #MelodicDeathMetal #DeathMetal #DDDDec19 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5cwjpavgcqs",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-23T06:22:59.653Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiembm77dy7efqvxjiwunmi45k4yz3oa5rbohmqgqdwzf6nyoiifwe",
+      "createdAt": "2026-12-23T10:44:36.123Z",
+      "id": 1843,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5compxp7cqs",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️February 12th, 2027⬅️\n\nPOWER FROM HELL - Primordial Disobedience 🇧🇷💢\n\n8th album from São Paulo, Brazilian Black Metal outfit 💢\n\nBC➡️power-from-hell.bandcamp.com/album/primor...💢\n\n#PowerFromHell #Primordial #BlackMetal #hellshead666 #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5compxp7cqs",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-23T04:01:31.129Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreicgt4lrpdedp54nxjjdig242tcornrfcfve6vjacmxukntz4cnnom",
+      "createdAt": "2026-12-23T10:44:36.123Z",
+      "id": 1842,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96667",
       "text": "Gore-Chan - Human Chunk Eaters [EP] (2026)\nBands: Gore-Chan | Genres: Slamming Brutal Death Metal | Countries: BR",
