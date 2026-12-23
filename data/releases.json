@@ -1,9 +1,104 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5cwjpavgcqs",
-  "updatedAt": "2026-12-23T17:38:45.048Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
+  "updatedAt": "2026-12-23T22:15:26.293Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nSENTIENT IGNITION - Maps Of Ancient Light 🇺🇸⚛️\n\n2nd album (9 years on) from S.F, CA, U.S. Technical/Progressive Death Metal outfit⚛️\n\nBC➡️sentientignition.bandcamp.com/album/maps-o...⚛️\n\n#SentientIgnition #MapsOfAncientLight #TechnicalDeath #ProgressiveDeath #DDDDec25 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5elq65liz2n",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-23T22:15:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihv4vemjlwnl4jtaqiylgqoc4ffcp4exrna3vgnh5i6cwiww6miua",
+      "createdAt": "2026-12-23T22:15:26.186Z",
+      "id": 1848,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5ekvhvlnc2g",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nVATICIDE - Devils & Demons 🇦🇺⚛️\n\n2nd album from Sydney, Australian Thrash/Death Metal outfit⚛️\n\nBC➡️vaticide666.bandcamp.com/album/devils... ⚛️\n\n#Vaticide #DevilsAndDemons #ThrashDeathMetal #DDDDec24 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5ekvhvlnc2g",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-23T22:00:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigx5z5o7yoawen356r35ocjgfj3o3bdsfnvipcyiwuiacbc5xmif4",
+      "createdAt": "2026-12-23T22:15:26.186Z",
+      "id": 1847,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96673",
+      "text": "Hexavalent - Ascension Protocol [EP] (2026)\nBands: Hexavalent | Genres: Technical Death Metal, Progressive Death Metal | Countries: US",
+      "artist": "Hexavalent",
+      "title": "Ascension Protocol [EP] (2026)",
+      "genres": [
+        "Technical Death Metal",
+        "Progressive Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96673",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T20:07:34.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/sjNigVdmbNQ.webp",
+      "createdAt": "2026-12-23T22:15:26.293Z",
+      "source": "deathgrind",
+      "id": 1851,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96672",
+      "text": "Cadaverous Stench - Reincarnation Of Bloodlust (2026)\nBands: Cadaverous Stench | Genres: Death Metal | Countries: DE",
+      "artist": "Cadaverous Stench",
+      "title": "Reincarnation Of Bloodlust (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96672",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T19:45:30.000Z",
+      "notified": false,
+      "coverUrl": "covers/wHD4TCa_PjG.webp",
+      "createdAt": "2026-12-23T22:15:26.293Z",
+      "source": "deathgrind",
+      "id": 1850,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96671",
+      "text": "Dead Head - The Feast Begins At Dawn [Remastered] (2019)\nBands: Dead Head | Genres: Death Metal, Thrash Metal | Countries: NL",
+      "artist": "Dead Head",
+      "title": "The Feast Begins At Dawn [Remastered] (2019)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96671",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T18:14:34.000Z",
+      "notified": false,
+      "coverUrl": "covers/jHYmFsawyEE.webp",
+      "createdAt": "2026-12-23T22:15:26.293Z",
+      "source": "deathgrind",
+      "id": 1849,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96670",
       "text": "Descendent - Degeneration [Reissue] (2026)\nBands: Descendent | Genres: Death Metal | Countries: US",
@@ -17,7 +112,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-23T16:31:59.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/CJEHBQrdATk.webp",
+      "coverUrl": "covers/CJEHBQrdATk.webp",
       "createdAt": "2026-12-23T17:38:45.048Z",
       "source": "deathgrind",
       "id": 1846,
