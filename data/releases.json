@@ -2,8 +2,66 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5cwjpavgcqs",
-  "updatedAt": "2026-12-23T10:44:36.123Z",
+  "updatedAt": "2026-12-23T17:38:45.048Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96670",
+      "text": "Descendent - Degeneration [Reissue] (2026)\nBands: Descendent | Genres: Death Metal | Countries: US",
+      "artist": "Descendent",
+      "title": "Degeneration [Reissue] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96670",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T16:31:59.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/CJEHBQrdATk.webp",
+      "createdAt": "2026-12-23T17:38:45.048Z",
+      "source": "deathgrind",
+      "id": 1846,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96669",
+      "text": "Leiden - Pestregen [EP] (2026)\nBands: Leiden | Genres: Blackened Death Metal | Countries: DE",
+      "artist": "Leiden",
+      "title": "Pestregen [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96669",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T15:19:14.000Z",
+      "notified": false,
+      "coverUrl": "covers/B3O1VsHbLOg.webp",
+      "createdAt": "2026-12-23T17:38:45.048Z",
+      "source": "deathgrind",
+      "id": 1845,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96668",
+      "text": "Vaticide - Devils & Demons (2026)\nBands: Vaticide | Genres: Death Metal, Thrash Metal | Countries: AU",
+      "artist": "Vaticide",
+      "title": "Devils & Demons (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96668",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-23T11:57:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/xmuH1bkHkEU.webp",
+      "createdAt": "2026-12-23T17:38:45.048Z",
+      "source": "deathgrind",
+      "id": 1844,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5cwjpavgcqs",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nMISTYFATE - Deceiver 🇨🇴 🇨🇦⚛️\n\n3rd album from Montreal, Canada-based Colombian Melodic Death Metal outfit⚛️\n\nBC➡️mistyfate.bandcamp.com/album/deceiver ⚛️\n\n#MistyFate #Deceiver #MelodicDeathMetal #DeathMetal #DDDDec19 #KMäN",
@@ -53,7 +111,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-23T01:37:36.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/lKXhtebDqdH.webp",
+      "coverUrl": "covers/lKXhtebDqdH.webp",
       "createdAt": "2026-12-23T03:22:34.088Z",
       "source": "deathgrind",
       "id": 1841,
