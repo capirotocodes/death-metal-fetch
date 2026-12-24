@@ -2,8 +2,28 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
-  "updatedAt": "2026-12-24T02:46:23.459Z",
+  "updatedAt": "2026-12-24T10:00:42.424Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96682",
+      "text": "Sleeping Hollow - Us And Them (2026)\nBands: Sleeping Hollow | Genres: Death Metal, Thrash Metal | Countries: VN",
+      "artist": "Sleeping Hollow",
+      "title": "Us And Them (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96682",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T08:37:41.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/iFC9SMgNkxD.webp",
+      "createdAt": "2026-12-24T10:00:42.424Z",
+      "source": "deathgrind",
+      "id": 1853,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96675",
       "text": "Necroclysmic - Rotten To The Gore [EP] (2026)\nBands: Necroclysmic | Genres: Death Metal | Countries: ID",
@@ -17,7 +37,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-24T00:40:29.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/2T4pKz0hE9k.webp",
+      "coverUrl": "covers/2T4pKz0hE9k.webp",
       "createdAt": "2026-12-24T02:46:23.459Z",
       "source": "deathgrind",
       "id": 1852,
