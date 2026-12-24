@@ -2,8 +2,27 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
-  "updatedAt": "2026-12-23T22:15:26.293Z",
+  "updatedAt": "2026-12-24T02:46:23.459Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96675",
+      "text": "Necroclysmic - Rotten To The Gore [EP] (2026)\nBands: Necroclysmic | Genres: Death Metal | Countries: ID",
+      "artist": "Necroclysmic",
+      "title": "Rotten To The Gore [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96675",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T00:40:29.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/2T4pKz0hE9k.webp",
+      "createdAt": "2026-12-24T02:46:23.459Z",
+      "source": "deathgrind",
+      "id": 1852,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nSENTIENT IGNITION - Maps Of Ancient Light 🇺🇸⚛️\n\n2nd album (9 years on) from S.F, CA, U.S. Technical/Progressive Death Metal outfit⚛️\n\nBC➡️sentientignition.bandcamp.com/album/maps-o...⚛️\n\n#SentientIgnition #MapsOfAncientLight #TechnicalDeath #ProgressiveDeath #DDDDec25 #KMäN",
@@ -54,7 +73,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-23T20:07:34.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/sjNigVdmbNQ.webp",
+      "coverUrl": "covers/sjNigVdmbNQ.webp",
       "createdAt": "2026-12-23T22:15:26.293Z",
       "source": "deathgrind",
       "id": 1851,
