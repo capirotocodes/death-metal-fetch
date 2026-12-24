@@ -2,8 +2,89 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
-  "updatedAt": "2026-12-24T17:12:00.446Z",
+  "updatedAt": "2026-12-24T22:02:10.097Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96693",
+      "text": "Corpse Maggot Crew - Promo [Promo] (2026)\nBands: Corpse Maggot Crew | Genres: Slamming Brutal Death Metal | Countries: AU",
+      "artist": "Corpse Maggot Crew",
+      "title": "Promo [Promo] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96693",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T20:31:16.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/U9poVdUE33I.webp",
+      "createdAt": "2026-12-24T22:02:10.097Z",
+      "source": "deathgrind",
+      "id": 1868,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96692",
+      "text": "Mumakil / Obtuse / Third Degree - The Sick, The Dead, The Rotten Part II [Split] (2008)\nBands: Mumakil, Obtuse, Third Degree | Genres: Grindcore, Deathgrind | Countries: NL, CH, PL",
+      "artist": "Mumakil / Obtuse / Third Degree",
+      "title": "The Sick, The Dead, The Rotten Part II [Split] (2008)",
+      "genres": [
+        "Grindcore",
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96692",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T18:50:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/e8nB4S2IhJJ.webp",
+      "createdAt": "2026-12-24T22:02:10.097Z",
+      "source": "deathgrind",
+      "id": 1867,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96691",
+      "text": "Mental Phlegm / Digest! - Demos [Split] (2022)\nBands: Mental Phlegm, Digest! | Genres: Deathgrind, Death Metal, Crust, Grindcore | Countries: DE",
+      "artist": "Mental Phlegm / Digest!",
+      "title": "Demos [Split] (2022)",
+      "genres": [
+        "Deathgrind",
+        "Death Metal",
+        "Crust",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96691",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T18:03:27.000Z",
+      "notified": false,
+      "coverUrl": "covers/nad0iUrbSUi.webp",
+      "createdAt": "2026-12-24T22:02:10.097Z",
+      "source": "deathgrind",
+      "id": 1866,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96690",
+      "text": "Mental Phlegm / DFOB - Don&apos;t Slip On Mucus [Split] (2023)\nBands: Mental Phlegm, DFOB | Genres: Deathgrind, Grindcore | Countries: DE, NO",
+      "artist": "Mental Phlegm / DFOB",
+      "title": "Don&apos;t Slip On Mucus [Split] (2023)",
+      "genres": [
+        "Deathgrind",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96690",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-24T17:41:21.000Z",
+      "notified": false,
+      "coverUrl": "covers/LVyG8usoRNw.webp",
+      "createdAt": "2026-12-24T22:02:10.097Z",
+      "source": "deathgrind",
+      "id": 1865,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96689",
       "text": "Mental Phlegm - Enjoy Yourself (Become Your Own Buffet) [EP] (2025)\nBands: Mental Phlegm | Genres: Deathgrind | Countries: DE",
@@ -17,7 +98,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-24T16:48:48.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/nQz9dUVqGNM.webp",
+      "coverUrl": "covers/nQz9dUVqGNM.webp",
       "createdAt": "2026-12-24T17:12:00.446Z",
       "source": "deathgrind",
       "id": 1864,
