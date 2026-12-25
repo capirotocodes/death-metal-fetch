@@ -1,9 +1,81 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5elq65liz2n",
-  "updatedAt": "2026-12-24T22:02:10.097Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hcvnmiwu2a",
+  "updatedAt": "2026-12-25T02:37:39.808Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hc2tpmxh2s",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nWEERZIN - Zwijnenbestijger EP 🇳🇱⚛️\n\n6 Track EP from Zwolle, Dutch Black Metal-Punk duo⚛️\n\nBC➡️weerzin.bandcamp.com/album/zwijne...⚛️\n\n#Weerzin #Zwijnenbestijger #BlackMetal #BlackMetalPunk #SwarteYsselRecords #DDDDec25 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5hc2tpmxh2s",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiakm4rderjgk64rb2cfkofnncme7ruav7eait7zztjfvd5z7tpery",
+      "createdAt": "2026-12-25T02:37:39.808Z",
+      "id": 1872,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hb7zn3i22t",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nMEDENERA - La notte apre le sue porte 🇮🇹⚛️\n\n7th album from Italian solo Atmospheric Black Metal project⚛️\n\nBC➡️medenera.bandcamp.com/album/la-not... ⚛️\n\n#Medenera #LaNotteApreLeSuePorte #AtmosphericBlackMetal #DDDDec25 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5hb7zn3i22t",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-24T23:45:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreifh744wdvs62jos3pnwpjvk2yo6ijun5n6467mr3ja5xh67r26kyu",
+      "createdAt": "2026-12-25T02:37:39.808Z",
+      "id": 1871,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5haf7cffd2n",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nA SOMBER FUNERAL - May the Sky Be the Limit EP 🇩🇪⚛️\n\n4 Track EP from Kaiserslautern, German Atmospheric Black Metal outfit⚛️\n\nBC➡️asomberfuneral.bandcamp.com/album/may-th...⚛️\n\n#ASomberFuneral #MayTheSkyBeTheLimit #AtmosphericBlackMetal #DDDDec25 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5haf7cffd2n",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-24T23:30:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiakfebjgejnqt2qbao27xgsib7iqy32lut3fxyekokhjafkccp3vy",
+      "createdAt": "2026-12-25T02:37:39.808Z",
+      "id": 1870,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5h7kf6fgp2e",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nBERGGEIST - Felseneinsamkeit 🇦🇹⚛️\n\nDebut album from Austrian Epic Pagan Black Metal outfit⚛️\n\nBC➡️nachtjaeger.bandcamp.com/album/felsen... ⚛️\n\n#Berggeist #Felseneinsamkeit #EpicPaganBlackMetal #PaganBlackMetal #BlackMetal #HouseofInkantation #DDDDec25 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5h7kf6fgp2e",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-24T23:15:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreie5kboguiexcpke4xx2y2hn4bgstwffhpyixon43bl4lgozpvalhq",
+      "createdAt": "2026-12-25T02:37:39.808Z",
+      "id": 1869,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96693",
       "text": "Corpse Maggot Crew - Promo [Promo] (2026)\nBands: Corpse Maggot Crew | Genres: Slamming Brutal Death Metal | Countries: AU",
