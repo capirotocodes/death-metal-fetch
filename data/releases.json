@@ -2,8 +2,47 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hcvnmiwu2a",
-  "updatedAt": "2026-12-25T16:53:27.646Z",
+  "updatedAt": "2026-12-25T21:54:29.414Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96708",
+      "text": "Godscourge / Gagged - Slam Bells Dingin&apos; [Split] (2026)\nBands: Godscourge, Gagged | Genres: Slamming Brutal Death Metal | Countries: GB, US",
+      "artist": "Godscourge / Gagged",
+      "title": "Slam Bells Dingin&apos; [Split] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96708",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T19:55:27.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/Xj0KzpJgWzC.webp",
+      "createdAt": "2026-12-25T21:54:29.414Z",
+      "source": "deathgrind",
+      "id": 1881,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96705",
+      "text": "Voregeist - The Brood Of Bedlam [EP] (2026)\nBands: Voregeist | Genres: Blackened Death Metal, Noise | Countries: KR",
+      "artist": "Voregeist",
+      "title": "The Brood Of Bedlam [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96705",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T18:29:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/foPvpf3HIJ0.webp",
+      "createdAt": "2026-12-25T21:54:29.414Z",
+      "source": "deathgrind",
+      "id": 1880,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96703",
       "text": "Cadavrul - Enter the Morgue (2013)\nBands: Cadavrul | Genres: Death Metal | Countries: RO",
@@ -17,7 +56,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-25T14:46:57.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/3MfJgjwaJ06.webp",
+      "coverUrl": "covers/3MfJgjwaJ06.webp",
       "createdAt": "2026-12-25T16:53:27.646Z",
       "source": "deathgrind",
       "id": 1879,
