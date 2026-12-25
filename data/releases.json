@@ -2,8 +2,125 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hcvnmiwu2a",
-  "updatedAt": "2026-12-25T09:33:30.299Z",
+  "updatedAt": "2026-12-25T16:53:27.646Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96703",
+      "text": "Cadavrul - Enter the Morgue (2013)\nBands: Cadavrul | Genres: Death Metal | Countries: RO",
+      "artist": "Cadavrul",
+      "title": "Enter the Morgue (2013)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96703",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T14:46:57.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/3MfJgjwaJ06.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1879,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96694",
+      "text": "Gangrene Discharge / Golem Of Gore - Gangrene Discharge & Golem Of Gore Split Tape [Split] (2021)\nBands: Gangrene Discharge, Golem Of Gore | Genres: Goregrind, Grindcore | Countries: US, IT",
+      "artist": "Gangrene Discharge / Golem Of Gore",
+      "title": "Gangrene Discharge & Golem Of Gore Split Tape [Split] (2021)",
+      "genres": [
+        "Goregrind",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96694",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T12:24:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/xLGHukMLXSu.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1878,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96700",
+      "text": "Trench Warfare - Achtung! Destroy The Weak (2026)\nBands: Trench Warfare | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Trench Warfare",
+      "title": "Achtung! Destroy The Weak (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96700",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T11:25:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/UzP7jgvG3Ca.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1877,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96699",
+      "text": "Genophobic Perversion - Divine Excruciation (2026)\nBands: Genophobic Perversion | Genres: Brutal Death Metal, Goregrind | Countries: US",
+      "artist": "Genophobic Perversion",
+      "title": "Divine Excruciation (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96699",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T10:05:16.000Z",
+      "notified": false,
+      "coverUrl": "covers/gG_UiA_yeFw.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1876,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96698",
+      "text": "Decompossession - In Addition to Necrotic Flesh [Promo] (2026)\nBands: Decompossession | Genres: Brutal Death Metal | Countries: GB",
+      "artist": "Decompossession",
+      "title": "In Addition to Necrotic Flesh [Promo] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96698",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T10:03:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/LwCfaNK5x8J.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1875,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96697",
+      "text": "Horns Of Baphometh / Tormentum Aeternum - Desecration Of The Temple [Split] (2026)\nBands: Horns Of Baphometh, Tormentum Aeternum | Genres: Death Metal, Black Metal | Countries: EC",
+      "artist": "Horns Of Baphometh / Tormentum Aeternum",
+      "title": "Desecration Of The Temple [Split] (2026)",
+      "genres": [
+        "Death Metal",
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96697",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T09:57:04.000Z",
+      "notified": false,
+      "coverUrl": "covers/3iF7-MyIQOs.webp",
+      "createdAt": "2026-12-25T16:53:27.646Z",
+      "source": "deathgrind",
+      "id": 1874,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96695",
       "text": "Sounding - Trepanation (2017)\nBands: Sounding | Genres: Grindcore, Mathcore, Hardcore | Countries: US",
@@ -19,7 +136,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-25T09:30:29.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/Oq1rqWAYW1Y.webp",
+      "coverUrl": "covers/Oq1rqWAYW1Y.webp",
       "createdAt": "2026-12-25T09:33:30.299Z",
       "source": "deathgrind",
       "id": 1873,
