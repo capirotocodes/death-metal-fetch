@@ -2,8 +2,29 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hcvnmiwu2a",
-  "updatedAt": "2026-12-25T02:37:39.808Z",
+  "updatedAt": "2026-12-25T09:33:30.299Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96695",
+      "text": "Sounding - Trepanation (2017)\nBands: Sounding | Genres: Grindcore, Mathcore, Hardcore | Countries: US",
+      "artist": "Sounding",
+      "title": "Trepanation (2017)",
+      "genres": [
+        "Grindcore",
+        "Mathcore",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96695",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-25T09:30:29.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/Oq1rqWAYW1Y.webp",
+      "createdAt": "2026-12-25T09:33:30.299Z",
+      "source": "deathgrind",
+      "id": 1873,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hc2tpmxh2s",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nWEERZIN - Zwijnenbestijger EP 🇳🇱⚛️\n\n6 Track EP from Zwolle, Dutch Black Metal-Punk duo⚛️\n\nBC➡️weerzin.bandcamp.com/album/zwijne...⚛️\n\n#Weerzin #Zwijnenbestijger #BlackMetal #BlackMetalPunk #SwarteYsselRecords #DDDDec25 #KMäN",
@@ -89,7 +110,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-24T20:31:16.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/U9poVdUE33I.webp",
+      "coverUrl": "covers/U9poVdUE33I.webp",
       "createdAt": "2026-12-24T22:02:10.097Z",
       "source": "deathgrind",
       "id": 1868,
