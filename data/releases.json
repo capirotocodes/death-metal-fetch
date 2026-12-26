@@ -2,8 +2,125 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-26T08:43:41.230Z",
+  "updatedAt": "2026-12-26T15:21:42.663Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96718",
+      "text": "Mortuary - Agony In Red [Re-Recorded] (2025)\nBands: Mortuary | Genres: Death Metal | Countries: FR",
+      "artist": "Mortuary",
+      "title": "Agony In Red [Re-Recorded] (2025)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96718",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T13:45:41.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/2Nwqa_-DvVn.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1889,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96704",
+      "text": "Ghamorean - Terra Ruina (2011)\nBands: Ghamorean | Genres: Blackened Death Metal, Progressive Death Metal | Countries: SE",
+      "artist": "Ghamorean",
+      "title": "Terra Ruina (2011)",
+      "genres": [
+        "Blackened Death Metal",
+        "Progressive Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96704",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T12:19:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/Ymgvqd-D0R8.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1888,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96707",
+      "text": "Rotting Kingdom - A Deeper Shade of Sorrow (2020)\nBands: Rotting Kingdom | Genres: Death Metal, Doom Metal | Countries: US",
+      "artist": "Rotting Kingdom",
+      "title": "A Deeper Shade of Sorrow (2020)",
+      "genres": [
+        "Death Metal",
+        "Doom Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96707",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T12:16:44.000Z",
+      "notified": false,
+      "coverUrl": "covers/8lM9qwRPZ_a.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1887,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96716",
+      "text": "Camphora Monobromata - Crushed By Social Pressure (2026)\nBands: Camphora Monobromata | Genres: Grindcore | Countries: RU",
+      "artist": "Camphora Monobromata",
+      "title": "Crushed By Social Pressure (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96716",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T10:19:29.000Z",
+      "notified": false,
+      "coverUrl": "covers/NxvZUBC1rH9.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1886,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96715",
+      "text": "Deadly - La ruina de los miserables (2026)\nBands: Deadly | Genres: Grindcore, Crust | Countries: AR",
+      "artist": "Deadly",
+      "title": "La ruina de los miserables (2026)",
+      "genres": [
+        "Grindcore",
+        "Crust"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96715",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T10:08:15.000Z",
+      "notified": false,
+      "coverUrl": "covers/Aj2mz9q9Fhl.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1885,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96557",
+      "text": "Demoralizing - Transcending In Silent Suffering (2026)\nBands: Demoralizing | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Demoralizing",
+      "title": "Transcending In Silent Suffering (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96557",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T09:33:21.000Z",
+      "notified": false,
+      "coverUrl": "covers/Di45hcKlZZx.webp",
+      "createdAt": "2026-12-26T15:21:42.663Z",
+      "source": "deathgrind",
+      "id": 1884,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96714",
       "text": "Piles Of Flesh - Consumed By Bile (2026)\nBands: Piles Of Flesh | Genres: Old School Death Metal | Countries: US",
@@ -17,7 +134,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-26T06:32:35.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/ED5sAHL3ckH.webp",
+      "coverUrl": "covers/ED5sAHL3ckH.webp",
       "createdAt": "2026-12-26T08:43:41.230Z",
       "source": "deathgrind",
       "id": 1883,
