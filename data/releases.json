@@ -2,8 +2,27 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-26T02:08:31.724Z",
+  "updatedAt": "2026-12-26T08:43:41.230Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96714",
+      "text": "Piles Of Flesh - Consumed By Bile (2026)\nBands: Piles Of Flesh | Genres: Old School Death Metal | Countries: US",
+      "artist": "Piles Of Flesh",
+      "title": "Consumed By Bile (2026)",
+      "genres": [
+        "Old School Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96714",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T06:32:35.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/ED5sAHL3ckH.webp",
+      "createdAt": "2026-12-26T08:43:41.230Z",
+      "source": "deathgrind",
+      "id": 1883,
+      "seen": false
+    },
     {
       "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
       "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nDEMORALIZING - Transcending In Silent Suffering 🇺🇸⚛️\n\n2nd album from Pittsburgh, U.S Brutal Death Metal outfit⚛️FFO: Immo/Deeds/Suffo\n\nBC➡️lordofthesickrecordings.bandcamp.com/album/transc... ⚛️\n\n#Demoralizing #TranscendingInSilentSuffering #BrutalDeathMetal #DDDDec26 #KMäN",
@@ -35,7 +54,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-25T19:55:27.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/Xj0KzpJgWzC.webp",
+      "coverUrl": "covers/Xj0KzpJgWzC.webp",
       "createdAt": "2026-12-25T21:54:29.414Z",
       "source": "deathgrind",
       "id": 1881,
