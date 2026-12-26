@@ -1,9 +1,27 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5hcvnmiwu2a",
-  "updatedAt": "2026-12-25T21:54:29.414Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
+  "updatedAt": "2026-12-26T02:08:31.724Z",
   "releases": [
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nDEMORALIZING - Transcending In Silent Suffering 🇺🇸⚛️\n\n2nd album from Pittsburgh, U.S Brutal Death Metal outfit⚛️FFO: Immo/Deeds/Suffo\n\nBC➡️lordofthesickrecordings.bandcamp.com/album/transc... ⚛️\n\n#Demoralizing #TranscendingInSilentSuffering #BrutalDeathMetal #DDDDec26 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5jp6liosz2o",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2026-12-25T23:00:00.000Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreick57rdzxxz22kb3b62h62l5tki7bvntxgslvkbxorg4zjh3i5z34",
+      "createdAt": "2026-12-26T02:08:31.724Z",
+      "id": 1882,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96708",
       "text": "Godscourge / Gagged - Slam Bells Dingin&apos; [Split] (2026)\nBands: Godscourge, Gagged | Genres: Slamming Brutal Death Metal | Countries: GB, US",
