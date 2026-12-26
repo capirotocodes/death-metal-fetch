@@ -2,8 +2,87 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-26T15:21:42.663Z",
+  "updatedAt": "2026-12-26T19:38:08.962Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96722",
+      "text": "Culled - Psycles [EP] (2024)\nBands: Culled | Genres: Grindcore, Sludge | Countries: CA",
+      "artist": "Culled",
+      "title": "Psycles [EP] (2024)",
+      "genres": [
+        "Grindcore",
+        "Sludge"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96722",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T18:40:14.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/2yr5QXyey2m.webp",
+      "createdAt": "2026-12-26T19:38:08.962Z",
+      "source": "deathgrind",
+      "id": 1893,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96721",
+      "text": "Gorebros - Doomed By Gore (2026)\nBands: Gorebros | Genres: Goregrind, Death Metal, Doom Metal | Countries: RU",
+      "artist": "Gorebros",
+      "title": "Doomed By Gore (2026)",
+      "genres": [
+        "Goregrind",
+        "Death Metal",
+        "Doom Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96721",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T18:36:09.000Z",
+      "notified": false,
+      "coverUrl": "covers/pdyduexeRNq.webp",
+      "createdAt": "2026-12-26T19:38:08.962Z",
+      "source": "deathgrind",
+      "id": 1892,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96720",
+      "text": "Corrupted Spawn - Voidspire [EP] (2025)\nBands: Corrupted Spawn | Genres: Death Metal | Countries: FI",
+      "artist": "Corrupted Spawn",
+      "title": "Voidspire [EP] (2025)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96720",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T17:04:24.000Z",
+      "notified": false,
+      "coverUrl": "covers/CQAl53O0WaO.webp",
+      "createdAt": "2026-12-26T19:38:08.962Z",
+      "source": "deathgrind",
+      "id": 1891,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96719",
+      "text": "Corrupt Moral Altar - Luciferian Deathcult [EP] (2013)\nBands: Corrupt Moral Altar | Genres: Grindcore | Countries: GB",
+      "artist": "Corrupt Moral Altar",
+      "title": "Luciferian Deathcult [EP] (2013)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96719",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-26T16:48:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/Evob6raU8m3.webp",
+      "createdAt": "2026-12-26T19:38:08.962Z",
+      "source": "deathgrind",
+      "id": 1890,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96718",
       "text": "Mortuary - Agony In Red [Re-Recorded] (2025)\nBands: Mortuary | Genres: Death Metal | Countries: FR",
@@ -17,7 +96,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-26T13:45:41.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/2Nwqa_-DvVn.webp",
+      "coverUrl": "covers/2Nwqa_-DvVn.webp",
       "createdAt": "2026-12-26T15:21:42.663Z",
       "source": "deathgrind",
       "id": 1889,
