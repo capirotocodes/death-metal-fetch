@@ -2,8 +2,187 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-27T09:30:16.192Z",
+  "updatedAt": "2026-12-27T16:34:57.096Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96738",
+      "text": "Unholy Grave / Embalming Theatre - Ignorance / Catapult For Steaming Cadavers [Split] (2001)\nBands: Unholy Grave, Embalming Theatre | Genres: Grindcore, Deathgrind, Goregrind | Countries: JP, CH",
+      "artist": "Unholy Grave / Embalming Theatre",
+      "title": "Ignorance / Catapult For Steaming Cadavers [Split] (2001)",
+      "genres": [
+        "Grindcore",
+        "Deathgrind",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96738",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T16:20:07.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/C7YV_-LxGVy.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1909,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96737",
+      "text": "Phosgendöd - Deconstruct (2025)\nBands: Phosgendöd | Genres: Deathgrind | Countries: TR",
+      "artist": "Phosgendöd",
+      "title": "Deconstruct (2025)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96737",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:54:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/F1w4eIxY6MQ.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1908,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96736",
+      "text": "Avernal - Réquiem Para Los Rebeldes / Necrología Parte 1 (2011)\nBands: Avernal | Genres: Death Metal, Death &apos;N&apos; Roll | Countries: AR",
+      "artist": "Avernal",
+      "title": "Réquiem Para Los Rebeldes / Necrología Parte 1 (2011)",
+      "genres": [
+        "Death Metal",
+        "Death &apos;N&apos; Roll"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96736",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:37:33.000Z",
+      "notified": false,
+      "coverUrl": "covers/-LX1ZmWC3CV.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1907,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96735",
+      "text": "Avernal - La Quimera De La Perfección (2016)\nBands: Avernal | Genres: Death Metal, Death &apos;N&apos; Roll | Countries: AR",
+      "artist": "Avernal",
+      "title": "La Quimera De La Perfección (2016)",
+      "genres": [
+        "Death Metal",
+        "Death &apos;N&apos; Roll"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96735",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:30:42.000Z",
+      "notified": false,
+      "coverUrl": "covers/EYz08hzuRuZ.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1906,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96733",
+      "text": "Avernal - Ekpyrosis (2025)\nBands: Avernal | Genres: Death Metal, Death &apos;N&apos; Roll | Countries: AR",
+      "artist": "Avernal",
+      "title": "Ekpyrosis (2025)",
+      "genres": [
+        "Death Metal",
+        "Death &apos;N&apos; Roll"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96733",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:25:30.000Z",
+      "notified": false,
+      "coverUrl": "covers/0xokOdNFG6j.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1905,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96734",
+      "text": "Avernal - No Hope (2001)\nBands: Avernal | Genres: Death Metal, Death &apos;N&apos; Roll | Countries: AR",
+      "artist": "Avernal",
+      "title": "No Hope (2001)",
+      "genres": [
+        "Death Metal",
+        "Death &apos;N&apos; Roll"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96734",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:24:17.000Z",
+      "notified": false,
+      "coverUrl": "covers/Ys_5Jz-lPTb.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1904,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96726",
+      "text": "Rectal Abscess Infection Discharge - Contamination Of Corpses (2020)\nBands: Rectal Abscess Infection Discharge | Genres: Brutal Death Metal, Goregrind | Countries: US",
+      "artist": "Rectal Abscess Infection Discharge",
+      "title": "Contamination Of Corpses (2020)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96726",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T15:21:15.000Z",
+      "notified": false,
+      "coverUrl": "covers/mfiisyhMjaJ.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1903,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96732",
+      "text": "Meat Market - Complete Devastation [EP] (2026)\nBands: Meat Market | Genres: Brutal Death Metal, Goregrind | Countries: US",
+      "artist": "Meat Market",
+      "title": "Complete Devastation [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96732",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T14:46:29.000Z",
+      "notified": false,
+      "coverUrl": "covers/hehkoGgmUcK.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1902,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96731",
+      "text": "Fetid Secretion - All Death Is Bloody (2026)\nBands: Fetid Secretion | Genres: Death Metal | Countries: CO",
+      "artist": "Fetid Secretion",
+      "title": "All Death Is Bloody (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96731",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T11:25:24.000Z",
+      "notified": false,
+      "coverUrl": "covers/cWkYsNI4pLV.webp",
+      "createdAt": "2026-12-27T16:34:57.096Z",
+      "source": "deathgrind",
+      "id": 1901,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96728",
       "text": "Rectal Abscess Infection Discharge - Violating Her Rotten Caustic Cunt (2021)\nBands: Rectal Abscess Infection Discharge | Genres: Brutal Death Metal, Goregrind | Countries: US",
@@ -18,7 +197,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-27T08:52:06.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/dCW7KXxw1ev.webp",
+      "coverUrl": "covers/dCW7KXxw1ev.webp",
       "createdAt": "2026-12-27T09:30:16.192Z",
       "source": "deathgrind",
       "id": 1900,
