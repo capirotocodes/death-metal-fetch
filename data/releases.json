@@ -2,8 +2,66 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-27T16:34:57.096Z",
+  "updatedAt": "2026-12-27T21:05:19.111Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96741",
+      "text": "Unholy Grave - Inhumanity (1996)\nBands: Unholy Grave | Genres: Deathgrind | Countries: JP",
+      "artist": "Unholy Grave",
+      "title": "Inhumanity (1996)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96741",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T18:39:17.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/tH_f9y_o5tF.webp",
+      "createdAt": "2026-12-27T21:05:19.111Z",
+      "source": "deathgrind",
+      "id": 1912,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96740",
+      "text": "Corrupt Moral Altar - Whiskey Sierra [EP] (2013)\nBands: Corrupt Moral Altar | Genres: Grindcore, Sludge | Countries: GB",
+      "artist": "Corrupt Moral Altar",
+      "title": "Whiskey Sierra [EP] (2013)",
+      "genres": [
+        "Grindcore",
+        "Sludge"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96740",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T18:30:11.000Z",
+      "notified": false,
+      "coverUrl": "covers/Di_SkyQXanW.webp",
+      "createdAt": "2026-12-27T21:05:19.111Z",
+      "source": "deathgrind",
+      "id": 1911,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96739",
+      "text": "Serotonin Leakage - SBP IV (2026)\nBands: Serotonin Leakage | Genres: Goregrind | Countries: US",
+      "artist": "Serotonin Leakage",
+      "title": "SBP IV (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96739",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T17:15:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/j31P7foa2Jn.webp",
+      "createdAt": "2026-12-27T21:05:19.111Z",
+      "source": "deathgrind",
+      "id": 1910,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96738",
       "text": "Unholy Grave / Embalming Theatre - Ignorance / Catapult For Steaming Cadavers [Split] (2001)\nBands: Unholy Grave, Embalming Theatre | Genres: Grindcore, Deathgrind, Goregrind | Countries: JP, CH",
@@ -19,7 +77,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-27T16:20:07.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/C7YV_-LxGVy.webp",
+      "coverUrl": "covers/C7YV_-LxGVy.webp",
       "createdAt": "2026-12-27T16:34:57.096Z",
       "source": "deathgrind",
       "id": 1909,
