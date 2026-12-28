@@ -2,8 +2,104 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-28T08:18:33.185Z",
+  "updatedAt": "2026-12-28T19:22:12.393Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96750",
+      "text": "Limítrofe - Legado De Humilhação (2026)\nBands: Limítrofe | Genres: Grindcore | Countries: BR",
+      "artist": "Limítrofe",
+      "title": "Legado De Humilhação (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96750",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T18:04:56.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/VBHshpspqeB.webp",
+      "createdAt": "2026-12-28T19:22:12.393Z",
+      "source": "deathgrind",
+      "id": 1921,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96749",
+      "text": "Serrucho - Zombifikatum Estis [Remastered] (2013)\nBands: Serrucho | Genres: Deathgrind | Countries: ES",
+      "artist": "Serrucho",
+      "title": "Zombifikatum Estis [Remastered] (2013)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96749",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T12:23:33.000Z",
+      "notified": false,
+      "coverUrl": "covers/cKB1gs3mG0e.webp",
+      "createdAt": "2026-12-28T19:22:12.393Z",
+      "source": "deathgrind",
+      "id": 1920,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96748",
+      "text": "Chaos Synopsis - Unforgotten Shadows [EP] (2026)\nBands: Chaos Synopsis | Genres: Death Metal, Thrash Metal | Countries: BR",
+      "artist": "Chaos Synopsis",
+      "title": "Unforgotten Shadows [EP] (2026)",
+      "genres": [
+        "Death Metal",
+        "Thrash Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96748",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T12:07:35.000Z",
+      "notified": false,
+      "coverUrl": "covers/YQPCc2BQ0sh.webp",
+      "createdAt": "2026-12-28T19:22:12.393Z",
+      "source": "deathgrind",
+      "id": 1919,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96747",
+      "text": "Unholy Grave - Crucified (1995)\nBands: Unholy Grave | Genres: Deathgrind | Countries: JP",
+      "artist": "Unholy Grave",
+      "title": "Crucified (1995)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96747",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T11:29:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/yIRyXLVNGmg.webp",
+      "createdAt": "2026-12-28T19:22:12.393Z",
+      "source": "deathgrind",
+      "id": 1918,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96746",
+      "text": "Arsantiqva - Scavengers (2017)\nBands: Arsantiqva | Genres: Black Metal | Countries: US",
+      "artist": "Arsantiqva",
+      "title": "Scavengers (2017)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96746",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T08:52:59.000Z",
+      "notified": false,
+      "coverUrl": "covers/meK878VZC7M.webp",
+      "createdAt": "2026-12-28T19:22:12.393Z",
+      "source": "deathgrind",
+      "id": 1917,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96745",
       "text": "Corpse Knife - Return To The Vacant Crypt [EP] (2024)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
@@ -17,7 +113,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-28T07:51:11.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/6lIDAgVWk-C.webp",
+      "coverUrl": "covers/6lIDAgVWk-C.webp",
       "createdAt": "2026-12-28T08:18:33.185Z",
       "source": "deathgrind",
       "id": 1916,
