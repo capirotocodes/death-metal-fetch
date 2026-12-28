@@ -2,8 +2,65 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-28T01:12:53.653Z",
+  "updatedAt": "2026-12-28T08:18:33.185Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96745",
+      "text": "Corpse Knife - Return To The Vacant Crypt [EP] (2024)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Return To The Vacant Crypt [EP] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96745",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T07:51:11.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/6lIDAgVWk-C.webp",
+      "createdAt": "2026-12-28T08:18:33.185Z",
+      "source": "deathgrind",
+      "id": 1916,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96744",
+      "text": "Corpse Knife - Skull From A Junkie [EP] (2026)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Skull From A Junkie [EP] (2026)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96744",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T07:51:07.000Z",
+      "notified": false,
+      "coverUrl": "covers/UMhEoKVTh8W.webp",
+      "createdAt": "2026-12-28T08:18:33.185Z",
+      "source": "deathgrind",
+      "id": 1915,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96743",
+      "text": "Corpse Knife - Lost In The Woods (2018)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Lost In The Woods (2018)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96743",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T07:51:01.000Z",
+      "notified": false,
+      "coverUrl": "covers/88kkrrCjfx2.webp",
+      "createdAt": "2026-12-28T08:18:33.185Z",
+      "source": "deathgrind",
+      "id": 1914,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96742",
       "text": "DC - KXXX KiLLA [EP] (2026)\nBands: DC | Genres: Slamming Brutal Death Metal | Countries: JP",
@@ -17,7 +74,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-27T21:52:45.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/5KN_ADLCFd1.webp",
+      "coverUrl": "covers/5KN_ADLCFd1.webp",
       "createdAt": "2026-12-28T01:12:53.653Z",
       "source": "deathgrind",
       "id": 1913,
