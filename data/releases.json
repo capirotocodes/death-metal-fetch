@@ -1,9 +1,28 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5jp6liosz2o",
-  "updatedAt": "2026-12-27T21:05:19.111Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
+  "updatedAt": "2026-12-28T01:12:53.653Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96742",
+      "text": "DC - KXXX KiLLA [EP] (2026)\nBands: DC | Genres: Slamming Brutal Death Metal | Countries: JP",
+      "artist": "DC",
+      "title": "KXXX KiLLA [EP] (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96742",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-27T21:52:45.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/5KN_ADLCFd1.webp",
+      "createdAt": "2026-12-28T01:12:53.653Z",
+      "source": "deathgrind",
+      "id": 1913,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96741",
       "text": "Unholy Grave - Inhumanity (1996)\nBands: Unholy Grave | Genres: Deathgrind | Countries: JP",
@@ -17,7 +36,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-27T18:39:17.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/tH_f9y_o5tF.webp",
+      "coverUrl": "covers/tH_f9y_o5tF.webp",
       "createdAt": "2026-12-27T21:05:19.111Z",
       "source": "deathgrind",
       "id": 1912,
