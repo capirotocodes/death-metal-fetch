@@ -2,8 +2,28 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-29T18:06:00.759Z",
+  "updatedAt": "2026-12-29T23:43:07.319Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96768",
+      "text": "Corrupt Moral Altar - Patiently Waiting For Wonderful Things [EP] (2020)\nBands: Corrupt Moral Altar | Genres: Grindcore, Sludge | Countries: GB",
+      "artist": "Corrupt Moral Altar",
+      "title": "Patiently Waiting For Wonderful Things [EP] (2020)",
+      "genres": [
+        "Grindcore",
+        "Sludge"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96768",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T18:26:10.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/W7SURLQlAOh.webp",
+      "createdAt": "2026-12-29T23:43:07.319Z",
+      "source": "deathgrind",
+      "id": 1936,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96767",
       "text": "Cunt Pus Ingurgitator - On The Hunt To Dismember That Cunt [EP] (2022)\nBands: Cunt Pus Ingurgitator | Genres: Porngrind, Goregrind, Noise | Countries: US",
@@ -19,7 +39,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-29T17:00:35.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/8YNZablQn2D.webp",
+      "coverUrl": "covers/8YNZablQn2D.webp",
       "createdAt": "2026-12-29T18:06:00.759Z",
       "source": "deathgrind",
       "id": 1935,
