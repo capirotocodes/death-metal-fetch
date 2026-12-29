@@ -2,8 +2,183 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-29T10:04:49.670Z",
+  "updatedAt": "2026-12-29T18:06:00.759Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96767",
+      "text": "Cunt Pus Ingurgitator - On The Hunt To Dismember That Cunt [EP] (2022)\nBands: Cunt Pus Ingurgitator | Genres: Porngrind, Goregrind, Noise | Countries: US",
+      "artist": "Cunt Pus Ingurgitator",
+      "title": "On The Hunt To Dismember That Cunt [EP] (2022)",
+      "genres": [
+        "Porngrind",
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96767",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T17:00:35.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/8YNZablQn2D.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1935,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96766",
+      "text": "Piles Of Flesh - Flesh Obliteration [EP] (2026)\nBands: Piles Of Flesh | Genres: Old School Death Metal | Countries: US",
+      "artist": "Piles Of Flesh",
+      "title": "Flesh Obliteration [EP] (2026)",
+      "genres": [
+        "Old School Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96766",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T16:01:53.000Z",
+      "notified": false,
+      "coverUrl": "covers/22hKcn3yqie.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1934,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96755",
+      "text": "Vômito - The Apotheosis Of Carbunculosis (2026)\nBands: Vômito | Genres: Brutal Death Metal, Deathgrind, Goregrind | Countries: BR",
+      "artist": "Vômito",
+      "title": "The Apotheosis Of Carbunculosis (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Deathgrind",
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96755",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:21:17.000Z",
+      "notified": false,
+      "coverUrl": "covers/eImgaGzK1rX.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1933,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96756",
+      "text": "Corpse Knife - The Slaughtering Process [EP] (2021)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "The Slaughtering Process [EP] (2021)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96756",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:20:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/D6zPP1MldFg.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1932,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96757",
+      "text": "Corpse Knife - The Crimson Killer [EP] (2024)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "The Crimson Killer [EP] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96757",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:20:50.000Z",
+      "notified": false,
+      "coverUrl": "covers/6dbg1p9_XR5.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1931,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96758",
+      "text": "Corpse Knife - Gore To The World [EP] (2024)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Gore To The World [EP] (2024)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96758",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:20:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/9GdROLpzslv.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1930,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96759",
+      "text": "Corpse Knife - Axeman Returns [Demo] (2022)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Axeman Returns [Demo] (2022)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96759",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:20:38.000Z",
+      "notified": false,
+      "coverUrl": "covers/2RU0nWz2-y7.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1929,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96763",
+      "text": "Sepsis - To Make Rotten [Demo] (2019)\nBands: Sepsis | Genres: Death Metal | Countries: US",
+      "artist": "Sepsis",
+      "title": "To Make Rotten [Demo] (2019)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96763",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:20:04.000Z",
+      "notified": false,
+      "coverUrl": "covers/K0x-dIPmm1S.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1928,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96762",
+      "text": "Contagion - Subconscious Projection / Seclusion [Compilation] (2021)\nBands: Contagion | Genres: Death Metal | Countries: US",
+      "artist": "Contagion",
+      "title": "Subconscious Projection / Seclusion [Compilation] (2021)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96762",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T11:07:41.000Z",
+      "notified": false,
+      "coverUrl": "covers/0Lv_bL-xbmh.webp",
+      "createdAt": "2026-12-29T18:06:00.759Z",
+      "source": "deathgrind",
+      "id": 1927,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96761",
       "text": "Stillbirth - Survival Protocol Instrumental [Instrumental] (2026)\nBands: Stillbirth | Genres: Brutal Death Metal, Deathcore | Countries: DE",
@@ -18,7 +193,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-29T09:26:58.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/Md2iw8dyUEt.webp",
+      "coverUrl": "covers/Md2iw8dyUEt.webp",
       "createdAt": "2026-12-29T10:04:49.670Z",
       "source": "deathgrind",
       "id": 1926,
