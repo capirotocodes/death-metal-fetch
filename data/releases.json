@@ -2,8 +2,65 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-28T19:22:12.393Z",
+  "updatedAt": "2026-12-29T02:34:47.266Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96754",
+      "text": "Putrid Pile - The Pleasure In Suffering (Revisited) [Compilation] (2011)\nBands: Putrid Pile | Genres: Brutal Death Metal | Countries: US",
+      "artist": "Putrid Pile",
+      "title": "The Pleasure In Suffering (Revisited) [Compilation] (2011)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96754",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-29T01:11:15.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/xdMiPFlnw6U.webp",
+      "createdAt": "2026-12-29T02:34:47.266Z",
+      "source": "deathgrind",
+      "id": 1924,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96752",
+      "text": "Cadaveric Decay - Cadaverine Injection (2026)\nBands: Cadaveric Decay | Genres: Slamming Brutal Death Metal | Countries: RU",
+      "artist": "Cadaveric Decay",
+      "title": "Cadaverine Injection (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96752",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T23:12:24.000Z",
+      "notified": false,
+      "coverUrl": "covers/5wX_omPmPNR.webp",
+      "createdAt": "2026-12-29T02:34:47.266Z",
+      "source": "deathgrind",
+      "id": 1923,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96753",
+      "text": "Urán - 26041986 (2026)\nBands: Urán | Genres: Death Metal | Countries: HU",
+      "artist": "Urán",
+      "title": "26041986 (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96753",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-28T22:52:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/xpqnGh3nnAv.webp",
+      "createdAt": "2026-12-29T02:34:47.266Z",
+      "source": "deathgrind",
+      "id": 1922,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96750",
       "text": "Limítrofe - Legado De Humilhação (2026)\nBands: Limítrofe | Genres: Grindcore | Countries: BR",
@@ -17,7 +74,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-28T18:04:56.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/VBHshpspqeB.webp",
+      "coverUrl": "covers/VBHshpspqeB.webp",
       "createdAt": "2026-12-28T19:22:12.393Z",
       "source": "deathgrind",
       "id": 1921,
