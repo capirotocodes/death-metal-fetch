@@ -2,8 +2,105 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-29T23:43:07.319Z",
+  "updatedAt": "2026-12-30T11:41:24.158Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96774",
+      "text": "The Murder Squad T.O. - Apocalyptic Grindcore (2026)\nBands: The Murder Squad T.O. | Genres: Grindcore, Hardcore | Countries: CA",
+      "artist": "The Murder Squad T.O.",
+      "title": "Apocalyptic Grindcore (2026)",
+      "genres": [
+        "Grindcore",
+        "Hardcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96774",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T11:18:00.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/gP62JZgqqxF.webp",
+      "createdAt": "2026-12-30T11:41:24.158Z",
+      "source": "deathgrind",
+      "id": 1941,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96773",
+      "text": "Morbid Destroyer - Accursed Summoning [EP] (2023)\nBands: Morbid Destroyer | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Morbid Destroyer",
+      "title": "Accursed Summoning [EP] (2023)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96773",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T10:49:07.000Z",
+      "notified": false,
+      "coverUrl": "covers/wEnOxAgnmKS.webp",
+      "createdAt": "2026-12-30T11:41:24.158Z",
+      "source": "deathgrind",
+      "id": 1940,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96772",
+      "text": "A Man Named Onigumo - The Marrow Mirror (2026)\nBands: A Man Named Onigumo | Genres: Brutal Death Metal, Progressive Death Metal | Countries: US",
+      "artist": "A Man Named Onigumo",
+      "title": "The Marrow Mirror (2026)",
+      "genres": [
+        "Brutal Death Metal",
+        "Progressive Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96772",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T07:45:02.000Z",
+      "notified": false,
+      "coverUrl": "covers/Lb89Lu46GLY.webp",
+      "createdAt": "2026-12-30T11:41:24.158Z",
+      "source": "deathgrind",
+      "id": 1939,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96771",
+      "text": "Decapitate Hatred - Pseudocracy [Demo] (2026)\nBands: Decapitate Hatred | Genres: Brutal Death Metal | Countries: ID",
+      "artist": "Decapitate Hatred",
+      "title": "Pseudocracy [Demo] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96771",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T06:46:07.000Z",
+      "notified": false,
+      "coverUrl": "covers/vfrVK4cLXx1.webp",
+      "createdAt": "2026-12-30T11:41:24.158Z",
+      "source": "deathgrind",
+      "id": 1938,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96770",
+      "text": "Famine - Soon To Be Unleashed... [Demo] (2026)\nBands: Famine | Genres: Death Metal | Countries: IT",
+      "artist": "Famine",
+      "title": "Soon To Be Unleashed... [Demo] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96770",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T06:09:27.000Z",
+      "notified": false,
+      "coverUrl": "covers/b2rjKewQCFk.webp",
+      "createdAt": "2026-12-30T11:41:24.158Z",
+      "source": "deathgrind",
+      "id": 1937,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96768",
       "text": "Corrupt Moral Altar - Patiently Waiting For Wonderful Things [EP] (2020)\nBands: Corrupt Moral Altar | Genres: Grindcore, Sludge | Countries: GB",
@@ -18,7 +115,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-29T18:26:10.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/W7SURLQlAOh.webp",
+      "coverUrl": "covers/W7SURLQlAOh.webp",
       "createdAt": "2026-12-29T23:43:07.319Z",
       "source": "deathgrind",
       "id": 1936,
