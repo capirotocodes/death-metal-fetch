@@ -2,8 +2,48 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-30T11:41:24.158Z",
+  "updatedAt": "2026-12-30T18:45:08.472Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96769",
+      "text": "Cunt Pus Ingurgitator - Mutilated Whore Fetish (2012)\nBands: Cunt Pus Ingurgitator | Genres: Porngrind, Goregrind, Noise | Countries: US",
+      "artist": "Cunt Pus Ingurgitator",
+      "title": "Mutilated Whore Fetish (2012)",
+      "genres": [
+        "Porngrind",
+        "Goregrind",
+        "Noise"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96769",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T14:39:41.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/RLC7EX6n5UK.webp",
+      "createdAt": "2026-12-30T18:45:08.472Z",
+      "source": "deathgrind",
+      "id": 1943,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96775",
+      "text": "Lehavoth - Xurban - חורבן (2026)\nBands: Lehavoth | Genres: Death Metal | Countries: IL",
+      "artist": "Lehavoth",
+      "title": "Xurban - חורבן (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96775",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T12:00:15.000Z",
+      "notified": false,
+      "coverUrl": "covers/twT5LitLcwd.webp",
+      "createdAt": "2026-12-30T18:45:08.472Z",
+      "source": "deathgrind",
+      "id": 1942,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96774",
       "text": "The Murder Squad T.O. - Apocalyptic Grindcore (2026)\nBands: The Murder Squad T.O. | Genres: Grindcore, Hardcore | Countries: CA",
@@ -18,7 +58,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-30T11:18:00.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/gP62JZgqqxF.webp",
+      "coverUrl": "covers/gP62JZgqqxF.webp",
       "createdAt": "2026-12-30T11:41:24.158Z",
       "source": "deathgrind",
       "id": 1941,
