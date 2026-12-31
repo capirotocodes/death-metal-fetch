@@ -2,8 +2,141 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-31T00:10:53.009Z",
+  "updatedAt": "2026-12-31T06:31:21.942Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96789",
+      "text": "Goat Bleeder - Blasphemous Rituals (2012)\nBands: Goat Bleeder | Genres: Deathgrind | Countries: US",
+      "artist": "Goat Bleeder",
+      "title": "Blasphemous Rituals (2012)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96789",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T06:16:19.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/YdqLgABVPie.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1956,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96791",
+      "text": "Goat Bleeder - Incessant Funeral (2023)\nBands: Goat Bleeder | Genres: Deathgrind | Countries: US",
+      "artist": "Goat Bleeder",
+      "title": "Incessant Funeral (2023)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96791",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T06:16:12.000Z",
+      "notified": false,
+      "coverUrl": "covers/7zrcT2AM3w2.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1955,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96790",
+      "text": "Goat Bleeder - Depressive Funeral Nights (2025)\nBands: Goat Bleeder | Genres: Deathgrind | Countries: US",
+      "artist": "Goat Bleeder",
+      "title": "Depressive Funeral Nights (2025)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96790",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T06:16:08.000Z",
+      "notified": false,
+      "coverUrl": "covers/DxmbsBXzToA.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1954,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96787",
+      "text": "Obsecration - The Inheritors Of Pain [Remastered] (2026)\nBands: Obsecration | Genres: Death Metal | Countries: GR",
+      "artist": "Obsecration",
+      "title": "The Inheritors Of Pain [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96787",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T02:12:28.000Z",
+      "notified": false,
+      "coverUrl": "covers/l-VSXPf2hAR.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1953,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96786",
+      "text": "Obsecration - Seeds Of A Pervert God (20th Anniversary Edition) [Remastered] (2026)\nBands: Obsecration | Genres: Death Metal | Countries: GR",
+      "artist": "Obsecration",
+      "title": "Seeds Of A Pervert God (20th Anniversary Edition) [Remastered] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96786",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T01:51:30.000Z",
+      "notified": false,
+      "coverUrl": "covers/F7rK0S81MVa.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1952,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96785",
+      "text": "Bowelfuck - Grindverse (2026)\nBands: Bowelfuck | Genres: Grindcore | Countries: CZ",
+      "artist": "Bowelfuck",
+      "title": "Grindverse (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96785",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T01:27:45.000Z",
+      "notified": false,
+      "coverUrl": "covers/sfqjXQQo3zl.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1951,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96784",
+      "text": "Unit - Scalped [EP] (2026)\nBands: Unit | Genres: Brutal Death Metal | Countries: FI",
+      "artist": "Unit",
+      "title": "Scalped [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96784",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T00:46:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/CD-inQ6xQqj.webp",
+      "createdAt": "2026-12-31T06:31:21.942Z",
+      "source": "deathgrind",
+      "id": 1950,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96781",
       "text": "Arseperse - Recreational Pathology [EP] (2026)\nBands: Arseperse | Genres: Goregrind | Countries: FI",
@@ -17,7 +150,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-30T21:16:05.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/f6aUaIK2HhP.webp",
+      "coverUrl": "covers/f6aUaIK2HhP.webp",
       "createdAt": "2026-12-31T00:10:53.009Z",
       "source": "deathgrind",
       "id": 1949,
