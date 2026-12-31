@@ -2,8 +2,65 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-31T06:31:21.942Z",
+  "updatedAt": "2026-12-31T14:56:29.633Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/95692",
+      "text": "Golgothan - Offering (2026)\nBands: Golgothan | Genres: Death Metal | Countries: US",
+      "artist": "Golgothan",
+      "title": "Offering (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/95692",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T12:55:07.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/M7jeAkAbDVo.webp",
+      "createdAt": "2026-12-31T14:56:29.633Z",
+      "source": "deathgrind",
+      "id": 1959,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96788",
+      "text": "Anal Torture - Shit Pifter [EP] (2001)\nBands: Anal Torture | Genres: Deathgrind | Countries: BE",
+      "artist": "Anal Torture",
+      "title": "Shit Pifter [EP] (2001)",
+      "genres": [
+        "Deathgrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96788",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T09:37:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/cKjHPlQKne8.webp",
+      "createdAt": "2026-12-31T14:56:29.633Z",
+      "source": "deathgrind",
+      "id": 1958,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96782",
+      "text": "Brutal Agony - Esencia Putrefacta (2018)\nBands: Brutal Agony | Genres: Death Metal | Countries: AR",
+      "artist": "Brutal Agony",
+      "title": "Esencia Putrefacta (2018)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96782",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T09:36:34.000Z",
+      "notified": false,
+      "coverUrl": "covers/YfDN3PhNiF8.webp",
+      "createdAt": "2026-12-31T14:56:29.633Z",
+      "source": "deathgrind",
+      "id": 1957,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96789",
       "text": "Goat Bleeder - Blasphemous Rituals (2012)\nBands: Goat Bleeder | Genres: Deathgrind | Countries: US",
@@ -17,7 +74,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-31T06:16:19.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/YdqLgABVPie.webp",
+      "coverUrl": "covers/YdqLgABVPie.webp",
       "createdAt": "2026-12-31T06:31:21.942Z",
       "source": "deathgrind",
       "id": 1956,
