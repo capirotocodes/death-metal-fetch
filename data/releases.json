@@ -2,8 +2,124 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-30T18:45:08.472Z",
+  "updatedAt": "2026-12-31T00:10:53.009Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96781",
+      "text": "Arseperse - Recreational Pathology [EP] (2026)\nBands: Arseperse | Genres: Goregrind | Countries: FI",
+      "artist": "Arseperse",
+      "title": "Recreational Pathology [EP] (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96781",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T21:16:05.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/f6aUaIK2HhP.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1949,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96780",
+      "text": "Inopia - Overconfident/Retaliation (2026)\nBands: Inopia | Genres: Grindcore | Countries: CO",
+      "artist": "Inopia",
+      "title": "Overconfident/Retaliation (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96780",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T19:57:12.000Z",
+      "notified": false,
+      "coverUrl": "covers/tXo3T8FdLXb.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1948,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96779",
+      "text": "Dragged Into Obliteration / Inopia - Too Tired To Continue - Greed Outlived [Split] (2026)\nBands: Dragged Into Obliteration, Inopia | Genres: Sludge, Doom Metal, Grindcore | Countries: CO",
+      "artist": "Dragged Into Obliteration / Inopia",
+      "title": "Too Tired To Continue - Greed Outlived [Split] (2026)",
+      "genres": [
+        "Sludge",
+        "Doom Metal",
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96779",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T19:53:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/o-yY1lVEe_J.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1947,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96778",
+      "text": "Inopia / Terror Squad - Dosed To Obey [Split] (2026)\nBands: Inopia, Terror Squad | Genres: Grindcore | Countries: CO",
+      "artist": "Inopia / Terror Squad",
+      "title": "Dosed To Obey [Split] (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96778",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T19:48:47.000Z",
+      "notified": false,
+      "coverUrl": "covers/qmLy2hDWloZ.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1946,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96777",
+      "text": "Inopia - Nunca Hubo Un Mañana [EP] (2026)\nBands: Inopia | Genres: Grindcore | Countries: CO",
+      "artist": "Inopia",
+      "title": "Nunca Hubo Un Mañana [EP] (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96777",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T19:45:11.000Z",
+      "notified": false,
+      "coverUrl": "covers/88YzkMk8MJV.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1945,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96776",
+      "text": "Inopia - Worthless Existence [EP] (2026)\nBands: Inopia | Genres: Grindcore | Countries: CO",
+      "artist": "Inopia",
+      "title": "Worthless Existence [EP] (2026)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96776",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-30T19:42:52.000Z",
+      "notified": false,
+      "coverUrl": "covers/tJd6FoYDZNT.webp",
+      "createdAt": "2026-12-31T00:10:53.009Z",
+      "source": "deathgrind",
+      "id": 1944,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96769",
       "text": "Cunt Pus Ingurgitator - Mutilated Whore Fetish (2012)\nBands: Cunt Pus Ingurgitator | Genres: Porngrind, Goregrind, Noise | Countries: US",
@@ -19,7 +135,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-30T14:39:41.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/RLC7EX6n5UK.webp",
+      "coverUrl": "covers/RLC7EX6n5UK.webp",
       "createdAt": "2026-12-30T18:45:08.472Z",
       "source": "deathgrind",
       "id": 1943,
