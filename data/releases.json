@@ -2,8 +2,146 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-31T14:56:29.633Z",
+  "updatedAt": "2026-12-31T21:17:35.356Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96798",
+      "text": "S.M.E.S. - Nee Gij Kut! (2026)\nBands: S.M.E.S. | Genres: Goregrind | Countries: CA",
+      "artist": "S.M.E.S.",
+      "title": "Nee Gij Kut! (2026)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96798",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T18:29:48.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/oR6D1xVHrvC.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1966,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96797",
+      "text": "Corpse Knife - Dead And Mutilated (2022)\nBands: Corpse Knife | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Corpse Knife",
+      "title": "Dead And Mutilated (2022)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96797",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T18:06:40.000Z",
+      "notified": false,
+      "coverUrl": "covers/bDIXqPUxnli.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1965,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96796",
+      "text": "Exhumed / Nunslaughter / Traffic Death / Molder - 4 Way Split [Split] (2026)\nBands: Exhumed, Nunslaughter, Traffic Death, Molder | Genres: Goregrind, Grindcore, Hardcore, Thrash Metal, Death Metal | Countries: US",
+      "artist": "Exhumed / Nunslaughter / Traffic Death / Molder",
+      "title": "4 Way Split [Split] (2026)",
+      "genres": [
+        "Goregrind",
+        "Grindcore",
+        "Hardcore",
+        "Thrash Metal",
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96796",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T17:49:43.000Z",
+      "notified": false,
+      "coverUrl": "covers/lvtSiPmt2F0.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1964,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96795",
+      "text": "Ghouldozer - Killdozer [EP] (2026)\nBands: Ghouldozer | Genres: Death Metal | Countries: FR",
+      "artist": "Ghouldozer",
+      "title": "Killdozer [EP] (2026)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96795",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T17:27:59.000Z",
+      "notified": false,
+      "coverUrl": "covers/bGimw9xjigP.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1963,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96794",
+      "text": "Impure - Ancient Sin [EP] (2027)\nBands: Impure | Genres: Blackened Death Metal | Countries: US",
+      "artist": "Impure",
+      "title": "Ancient Sin [EP] (2027)",
+      "genres": [
+        "Blackened Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96794",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T17:14:00.000Z",
+      "notified": false,
+      "coverUrl": "covers/rpJ0Iqph7Zw.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1962,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96793",
+      "text": "Troglith - Primal Beating (2027)\nBands: Troglith | Genres: Death Metal | Countries: US",
+      "artist": "Troglith",
+      "title": "Primal Beating (2027)",
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96793",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T16:40:10.000Z",
+      "notified": false,
+      "coverUrl": "covers/XxXev7molp2.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1961,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96792",
+      "text": "Cock And Ball Torture - Egoleech [Reissue] (2023)\nBands: Cock And Ball Torture | Genres: Goregrind, Porngrind | Countries: DE",
+      "artist": "Cock And Ball Torture",
+      "title": "Egoleech [Reissue] (2023)",
+      "genres": [
+        "Goregrind",
+        "Porngrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96792",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2026-12-31T16:25:56.000Z",
+      "notified": false,
+      "coverUrl": "covers/KLxLs4kIQhR.webp",
+      "createdAt": "2026-12-31T21:17:35.356Z",
+      "source": "deathgrind",
+      "id": 1960,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/95692",
       "text": "Golgothan - Offering (2026)\nBands: Golgothan | Genres: Death Metal | Countries: US",
@@ -17,7 +155,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-31T12:55:07.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/M7jeAkAbDVo.webp",
+      "coverUrl": "covers/M7jeAkAbDVo.webp",
       "createdAt": "2026-12-31T14:56:29.633Z",
       "source": "deathgrind",
       "id": 1959,
