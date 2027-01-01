@@ -2,8 +2,27 @@
   "version": 1,
   "handle": "kmanriffs.bsky.social",
   "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2026-12-31T21:17:35.356Z",
+  "updatedAt": "2027-01-01T02:02:29.800Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96811",
+      "text": "Wiggavisceration - Tha Rezurrected Wiggaz (2026)\nBands: Wiggavisceration | Genres: Slamming Brutal Death Metal | Countries: US",
+      "artist": "Wiggavisceration",
+      "title": "Tha Rezurrected Wiggaz (2026)",
+      "genres": [
+        "Slamming Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96811",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T01:25:56.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/HvfU_5hfgZt.webp",
+      "createdAt": "2027-01-01T02:02:29.800Z",
+      "source": "deathgrind",
+      "id": 1967,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96798",
       "text": "S.M.E.S. - Nee Gij Kut! (2026)\nBands: S.M.E.S. | Genres: Goregrind | Countries: CA",
@@ -17,7 +36,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2026-12-31T18:29:48.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/oR6D1xVHrvC.webp",
+      "coverUrl": "covers/oR6D1xVHrvC.webp",
       "createdAt": "2026-12-31T21:17:35.356Z",
       "source": "deathgrind",
       "id": 1966,
