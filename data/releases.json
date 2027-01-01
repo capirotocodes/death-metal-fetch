@@ -1,9 +1,430 @@
 {
   "version": 1,
   "handle": "kmanriffs.bsky.social",
-  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5oq4cvp7w2g",
-  "updatedAt": "2027-01-01T02:02:29.800Z",
+  "lastSeenUri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n625h5qfjcfu",
+  "updatedAt": "2027-01-01T18:00:55.560Z",
   "releases": [
+    {
+      "uri": "https://deathgrind.club/posts/96818",
+      "text": "Vaginal Diarrhö - Vaginal Diarrhö (2020)\nBands: Vaginal Diarrhö | Genres: Goregrind | Countries: DE",
+      "artist": "Vaginal Diarrhö",
+      "title": "Vaginal Diarrhö (2020)",
+      "genres": [
+        "Goregrind"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96818",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T17:24:00.000Z",
+      "notified": false,
+      "coverUrl": "https://cdn.deathgrind.club/s/n0NssV3Rb-E.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1990,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96817",
+      "text": "Lumat - Pulverised Posthumanity [EP] (2026)\nBands: Lumat | Genres: Brutal Death Metal | Countries: MY",
+      "artist": "Lumat",
+      "title": "Pulverised Posthumanity [EP] (2026)",
+      "genres": [
+        "Brutal Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96817",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T13:15:19.000Z",
+      "notified": false,
+      "coverUrl": "covers/luV0KGsIQpU.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1989,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96816",
+      "text": "Paragon Belial - Necrophobic Rituals [Reissue] (2020)\nBands: Paragon Belial | Genres: Black Metal | Countries: DE",
+      "artist": "Paragon Belial",
+      "title": "Necrophobic Rituals [Reissue] (2020)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96816",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T12:35:31.000Z",
+      "notified": false,
+      "coverUrl": "covers/wKVX-dGgMd5.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1988,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96815",
+      "text": "Paragon Belial - F.M.M.S. (2025)\nBands: Paragon Belial | Genres: Black Metal | Countries: DE",
+      "artist": "Paragon Belial",
+      "title": "F.M.M.S. (2025)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96815",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T12:27:57.000Z",
+      "notified": false,
+      "coverUrl": "covers/jA1Xty28mwC.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1987,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96814",
+      "text": "Attalû - Inner Chasm (2026)\nBands: Attalû | Genres: Black Metal | Countries: PL",
+      "artist": "Attalû",
+      "title": "Inner Chasm (2026)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96814",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T12:18:51.000Z",
+      "notified": false,
+      "coverUrl": "covers/ROko4Hq_b5b.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1986,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96813",
+      "text": "Leviathan - Die To This (2026)\nBands: Leviathan | Genres: Black Metal | Countries: US",
+      "artist": "Leviathan",
+      "title": "Die To This (2026)",
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96813",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T12:13:22.000Z",
+      "notified": false,
+      "coverUrl": "covers/kt52YT8CC5W.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1985,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n625cutxosfu",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 29th, 2027⬅️\n\nSVEDERNA - Phantasia Morbum 🇸🇪💢\n\n4th album from Värmland, Swedish Black Metal outfit💢\n\nBC➡️svederna.bandcamp.com/album/phanta...💢\n\n#Svederna #PhantasiaMorbum #BlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n625cutxosfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:55:40.815Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihiw6xwfswawtwv57dmc54ok3uo35357rj5bduh4ifovlzk2padaq",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1983,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n6253sf5asfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nA FOREST OF DREAMS - Lua Negra 🇵🇹💢\n\n5th album from Portuguese Atmospheric Black Metal outfit💢\n\nBC➡️afod.bandcamp.com/album/lua-negra💢\n\n#AForestOfDreams #LuaNegra #AtmosphericBlackMetal #BlackMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n6253sf5asfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:51:43.351Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidw37brj4ttep6mkhkknk2o3ybjezovnxdshxphwhvsyu33ez5npi",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1982,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n624whc6z2fu",
+      "text": "2⃣0⃣2⃣7⃣: THE UPCOMING TERROR ⚔️\n➡️January 29th, 2027⬅️\n\nOUTRE-TOMBE - Fléau des âmes 🇨🇦💢\n\n4th album from QC, Québec, Canadian Death Metal outfit💢\n\nBC➡️dyingvictimsproductions.bandcamp.com/album/fl-au-...💢*New Trk!\n\n#OutreTombe #FleauDesAmes #DeathMetal #DyingVictimsProductions #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n624whc6z2fu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:48:43.948Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidp7uuilsnuh3zpjcxqlkzpexv7ioto4cu372ipuy2bfbbmkxj76i",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1981,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n624roliycfu",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️February 5th, 2027⬅️\n\nNECRO CHAOS - Inhaling Death Exhaling Chaos 🇵🇹💢\n\nDebut album from Porto, Portuguese Death Metal outfit💢\n\nBC➡️archaic-sound.bandcamp.com/album/inhali...💢\n\n#NecroChaos #InhalingDeathExhalingChaos #DeathMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n624roliycfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:46:03.821Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiauourwki6txsysmduqaxjztghdjren3o3faxnhu6uzovrv3kmsw4",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1980,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n624jtbbgcfu",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️January 29th, 2027⬅️\n\nDESCENSION - Vindicte EP 🇨🇦💢\n\n4 Track debut EP from Canadian Doom/Melancholic Black Metal entity 💢\n\nBC➡️dusktone.bandcamp.com/album/vindicte💢\n\n#Descension #Vindicte #dusktone #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n624jtbbgcfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:41:40.293Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreiemjf2vi36gi3ctvqt3yo7by7klnpwf2zcf5w3h43rkpmbaf7xaeu",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1979,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n623zsaqd2fu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nNATURMACHT PRODUCTIONS - Naturmacht Compilation 2026 🇩🇪⚛️\n\n18-Track compilation from German Black Metal/Atmospheric Black Metal label⚛️\n\nBC➡️naturmachtproductions.bandcamp.com/album/naturm... ⚛️*NYP!!\n\n#Naturmacht_Prod #NaturmachtCompilation2026 #AtmosphericBlack #DDDDec30 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n623zsaqd2fu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:32:42.356Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreifktpytks5l7qpn52e5spk7f5ctdhhniunmr4bwdjpu63zjalqjoq",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1978,
+      "seen": false
+    },
+    {
+      "uri": "https://deathgrind.club/posts/96812",
+      "text": "Denature - Organic Foundation [EP] (2027)\nBands: Denature | Genres: Grindcore | Countries: US",
+      "artist": "Denature",
+      "title": "Organic Foundation [EP] (2027)",
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://deathgrind.club/posts/96812",
+      "authorHandle": "deathgrind.club",
+      "postedAt": "2027-01-01T11:16:53.000Z",
+      "notified": false,
+      "coverUrl": "covers/f3IWQi2_NTy.webp",
+      "createdAt": "2027-01-01T18:00:55.560Z",
+      "source": "deathgrind",
+      "id": 1984,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n622ztqcmcfu",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️February 26th, 2027⬅️\n\nZMYRNA - Bene Valete 🇨🇿💢\n\nDebut album from Prague-based international Black Metal outfit via Antiq💢\n\nYT➡️'Canticum Quartum' youtu.be/ttMXoWiUYVw... 💢*\n\n#Zmyrna #BeneValete #BlackMetal #Antiq #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n622ztqcmcfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:14:50.173Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreid2guwdumwvins7h2fsdhr7legsgbxzltv5orqpkpixyt62wottra",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1977,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n622m5wsvkfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nBOWELFUCK - Grindverse 🇨🇿⚛️\n\n5th album from Prague, Czechian Grindcore outfit⚛️\n\nBC➡️bizarreleprous.bandcamp.com/album/grindv...⚛️\n\n#Bowelfuck #Grindverse #Grindcore #DDDDec31 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Grindcore"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n622m5wsvkfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:07:11.110Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreigggcastioago43kfaymh4ectdv6yv6ybxji4lkzzqthq75zuuhf4",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1976,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n622h2y6qcfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nANXIETY COLLAPSE - Delusional Machine EP 🇭🇺💢\n\n6-track EP from Tamási, Hungarian Thrash / Death Metal outfit💢\n\nBC➡️anxietycollapse1.bandcamp.com/album/delusi... 💢\n\n#AnxietyCollapse #DelusionalMachine #ThrashMetal #DeathMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n622h2y6qcfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T11:04:20.237Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreid6fbgk2id56ypui5oa4m5e5oqgtwc2p7r37e45tcgp44a27qxahe",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1975,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zzzj53x2fu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nGOLGOTHAN - Offering 🇺🇸⚛️\n\n2nd album from Lafayette, Louisiana, U.S. Death Metal outfit⚛️\n\nBC➡️laceratedenemyrecords.bandcamp.com/album/golgot...⚛️\n\n#Golgothan #Offering #DeathMetal #USMetal #LERecords666 #DDDDec31 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zzzj53x2fu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:56:45.316Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreibrvr3xvovanovsea7gesyybk2iezklrh3lneldyjayasxppekpx4",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1974,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zzsdmim2fu",
+      "text": "2️⃣0️⃣2️⃣7️⃣: THE UPCOMING TERROR ⚔️\n➡️March 5th, 2027⬅️\n\nFAIDRA - Epiphaneia 🇸🇪💢\n\n3rd album from Swedish Atmospheric/Orthodox Black Metal solo project💢\n\nBC➡️faidra-northernsilence.bandcamp.com/album/epipha... 💢\n\n#Faidra #Epiphaneia #AtmosphericBlackMetal #OrthodoxBlackMetal #TheUpcomingTerror27 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zzsdmim2fu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:52:44.648Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreia7f2uiprynrwwlie7hncztxell2y4dlmep43wkhl33ptd2ywqte4",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1973,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zyogioecfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nTROGLITH - Primal Beating EP 🇺🇸💢\n\n7-track EP from Bellingham, Washington, U.S. Caveman Death Metal outfit💢\n\nBC➡️troglith.bandcamp.com/album/primal...💢\n\n#Troglith #PrimalBeating #CavemanDeathMetal #DeathMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zyogioecfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:32:39.709Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreifdikuza3gcnlwpigpninqytqw2s5fa764zfdruuppvbleto4qu5e",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1972,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zyivmoakfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nDEVOURING FAMINE - The Spiral of Living and Dying 🇺🇸💢\n\n8th album from California, U.S. Black Metal project💢\n\nBC➡️devouringfamine.bandcamp.com/album/the-sp...💢\n\n#DevouringFamine #TheSpiralOfLivingAndDying #BlackMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zyivmoakfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:29:34.242Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreidjxowlghiwocd22aq3rjb4kafv2fwowyegiz6tq5h7al5bd35tyy",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1971,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zy6oeoq2fu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nBOG BEAST - Dirt Road Dismemberment 🇺🇸💢\n\n2nd album from Oregon, U.S. Backwoods Banjo Death/Brutal Death Metal outfit💢\n\nBC➡️diirecords.bandcamp.com/album/dirt-r...💢\n\n#BogBeast #DirtRoadDismemberment #BackwoodsBanjoDeath #BrutalDeathMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Death Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zy6oeoq2fu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:23:51.096Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreifz7vblptmig7mp4rgeg72ln2l5uccdvkbf4spak5rpo334cihtsq",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1970,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zxqzcrvkfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nEIBON - Cinder of the Empyrean 🇸🇬💢\n\n4th album from Singaporean Atmospheric Black Metal outfit💢\n\nBC➡️eibonsgp.bandcamp.com/album/cinder... 💢\n\n#Eibon #CinderOfTheEmpyrean #AtmosphericBlackMetal #BlackMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zxqzcrvkfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:16:12.806Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreids5duces2u3kqt4xsrsx2hk6aqmtxljl7add7bgn6w6q3lmdo2fy",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1969,
+      "seen": false
+    },
+    {
+      "uri": "at://did:plc:owo6xj5jlftohcjyqdu7bdxo/app.bsky.feed.post/3n5zxj4eywcfu",
+      "text": "DETH DEKK DOMINIONS:🎧🆕🎧\n\nUZLAGA - Ultramarine 🇬🇧💢\n\n4th album from Bristol, UK Atmospheric Black Metal project💢\n\nBC➡️uzlaga.bandcamp.com/album/ultram...💢\n\n#Uzlaga #Ultramarine #AtmosphericBlackMetal #DDDJan1 #KMäN",
+      "artist": null,
+      "title": null,
+      "genres": [
+        "Black Metal"
+      ],
+      "hasReleaseCue": true,
+      "bskyUrl": "https://bsky.app/profile/kmanriffs.bsky.social/post/3n5zxj4eywcfu",
+      "authorHandle": "kmanriffs.bsky.social",
+      "postedAt": "2027-01-01T10:11:47.589Z",
+      "notified": true,
+      "coverUrl": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:owo6xj5jlftohcjyqdu7bdxo/bafkreihggfbmrapuxbvjra2hho56ewcet62vyhdgsau5jcbhg6ccd6zlku",
+      "createdAt": "2027-01-01T18:00:55.441Z",
+      "id": 1968,
+      "seen": false
+    },
     {
       "uri": "https://deathgrind.club/posts/96811",
       "text": "Wiggavisceration - Tha Rezurrected Wiggaz (2026)\nBands: Wiggavisceration | Genres: Slamming Brutal Death Metal | Countries: US",
@@ -17,7 +438,7 @@
       "authorHandle": "deathgrind.club",
       "postedAt": "2027-01-01T01:25:56.000Z",
       "notified": false,
-      "coverUrl": "https://cdn.deathgrind.club/s/HvfU_5hfgZt.webp",
+      "coverUrl": "covers/HvfU_5hfgZt.webp",
       "createdAt": "2027-01-01T02:02:29.800Z",
       "source": "deathgrind",
       "id": 1967,
